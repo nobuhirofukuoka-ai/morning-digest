@@ -1,243 +1,248 @@
 window.DIGEST_DATA = {
-  "issue_date": "2026/12/07",
-  "generated_at": "2026-12-07T02:09:14.613Z",
+  "issue_date": "2026/12/09",
+  "generated_at": "2026-12-09T05:12:19.170Z",
   "latest_research": [
     {
       "id": "r001",
       "category": "Athletic Training / ACL Prevention",
-      "title": "青少年バレーボール選手における神経筋トレーニングの二重のメリット：膝の怪我予防と競技パフォーマンスの共通の基礎",
+      "title": "思春期バレーボール選手における神経筋トレーニングの二重のメリット：膝の怪我予防とアスリートのパフォーマンスが共通のメカニズム的基盤を共有する",
       "source": "Frontiers",
       "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNaDhRNEEweVdjdjdHRW9tLTFqeEU4RDVlWjhLdGpnekxJek00QXJZdTliZnRyQ0hrQVQyQklJUUlpa2syZFo4SVBlYVJDcTM2ZHFKQWI3LUk3TjhqWXlfVHMzS1dES1hwUkJvV2JoNmRmSEpRQ0dzWXQtY1FpODFYRU1aTm9Qa3h5NFJRb0VjU1RacFNfTlVQUmdCdEd4cmhGQTg3WA?oc=5",
-      "abstract": "本研究は、青少年バレーボール選手を対象に神経筋トレーニングの効果を構造化されたナラティブレビュー形式で検証した。その結果、膝の怪我予防とアスレチックパフォーマンスの向上には共通のメカニズム的基盤が存在することが明らかになった。",
-      "insight": "傷害予防とパフォーマンス向上を同時に狙えるため、日常的なウォームアップやトレーニングプログラムに神経筋運動を統合することが推奨される。",
+      "abstract": "思春期バレーボール選手を対象に、神経筋トレーニングが膝の障害予防と競技パフォーマンス向上に果たすメカニズムを構造的ナラティブレビューで検証した。その結果、両者は共通の神経筋基盤に基づいており、同時並行的な向上が可能であることが示された。",
+      "insight": "予防プログラムとパフォーマンス向上ドリルを切り離さず、統合したウォーミングアップとして日常的に導入することが推奨される。",
       "published_at": "2026-05-04T11:36:16.000Z"
     },
     {
       "id": "r002",
       "category": "Biomechanics / Exercise Science",
-      "title": "エリートランナーが楽そうに見える理由：その効率性の科学と模倣方法",
+      "title": "エリートランナーの効率的な走りの背後にある科学：効率的なフォームの秘密とアマチュアへの応用",
       "source": "Runner's World",
       "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOUVRsbl9WMVpqVi05UVFBNkxOd0xERGtUOWNKSDlKVjNuUGxISWlXdU9uMDRFaWlxY2x1WGJhSTc4Tmh6T1JReC1ZeUpCZ1h1MnQza1hFTFRldHlOR1BwdGJKLU82UnJaTHBFU1RLM2JrUkJmN3lOZWwxcHBDbkdSRnpHR1V5d3VjLVBMVA?oc=5",
-      "abstract": "エリートランナーの走行動作に見られる「省エネで楽そうな動き」の背後にあるバイオメカニクス的効率性を科学的に分析した。ランニングエコノミーを高めるためのフォームや着地の特徴を解説している。",
-      "insight": "一般ランナーも接地時間やピッチ、体幹の安定性を意識することで、トップランナーの効率的な動きを取り入れることができる。",
-      "published_at": "2026-07-07T07:00:00.000Z"
+      "pubDate": "Tue, 07 Jul 2026 07:00:00 GMT",
+      "published_at": "2026-07-07T07:00:00.000Z",
+      "abstract": "エリートランナーが見せる無駄のない滑らかな走りの力学的特徴を解説した記事。エネルギーの蓄積と放出のメカニズムを分析し、一般ランナーがエコノミー（経済性）を改善するための実践的アプローチを紹介している。",
+      "insight": "接地時の重心位置やストライドの見直しにより、エネルギーロスを抑えた効率的な走行フォームの獲得に活用できる。",
+      "insight_en": "Utilize this to review center of mass upon ground contact and stride length, helping to acquire an efficient running form with minimal energy loss."
     },
     {
       "id": "r003",
       "category": "Sports Medicine / Orthopedics",
-      "title": "ペプチド：医師が解説するその効果、リスク、そしてFDAの懸念",
-      "source": "UCHealth",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1HQjg3ejNxRFdxckdEWXhDbHQ3b2Z3dEMyZ3JHbWx5YVpSS2xpUlFYYjhVcTJHSUllRFRFSzJzX1p1VVMxLXNKdjNQT1N4eHR6RlZtNjFma1JBVTJGNEh0eGZnQklqM1k4R19pMWlZS3JjcmZsMVR5dGF0ZGQ?oc=5",
-      "abstract": "スポーツ医療やリカバリーの現場で注目を集めるペプチド製剤について、医師がその潜在的な効果や副作用、法規制や安全性に関するFDAの懸念をまとめた。医療およびアンチ・ドーピング上のリスクに焦点を当てている。",
-      "insight": "アスリートや指導者は、ペプチドの使用がもたらす健康リスクやアンチ・ドーピング規定違反の可能性を十分に理解する必要がある。",
-      "published_at": "2026-07-24T07:00:00.000Z"
+      "title": "一次前十字靭帯（ACL）再建術における長腓骨筋腱とハムストリング腱自家移植の比較：システマティックレビューとメタ分析",
+      "source": "Cureus",
+      "url": "https://news.google.com/rss/articles/CBMimwJBVV95cUxOWVZ1NUFoR21oR1F4Q3gtblFhUTRBTWNuZXNnWGVqLVZiRWhGbVFQWjM3Ri1XRGJTTGxfVGVqT3E1Y3R5RDAzVEJCblRRN2d5RkQ3d0d5Vk41Y184eW5iOFhjX01vOXVNYWhJN0VrRnd5aTRsVXFBWW05OGktQm1HQjhqbXBVSDdYdTV2SWdPZV9wT1c4cnB1b0o4QUtrRUhqS0pEVmM5ZFZsenRZaFNpUVlKRlAyS2UweUlWbE1lVS1sNTZQSERJakRMcFJKeHZreDNGeXBETlktakk3ZHh3anZXNGJRVlprWURGb1NpNEF5STVYMlYzZVZvMGQ0WDBkYnF1cXU5UVgzNGpGZ2E5M3dadU80cnpZNFl3?oc=5",
+      "abstract": "ACL再建術におけるグラフト選択肢として、長腓骨筋腱移植と従来のハムストリング腱移植の臨床成績を比較評価した。メタ分析の結果、両者の有効性と安全性に及ぼす影響を明らかにしている。",
+      "insight": "術後のドナーサイトの morbidity（合併症）や機能回復を考慮した個別化されたグラフト選択の意思決定に役立つ。",
+      "published_at": "2026-03-27T07:00:00.000Z"
     },
     {
       "id": "r004",
       "category": "Rehabilitation / Physical Therapy",
-      "title": "急性ハムストリング肉離れアスリートの復帰時間と再受傷率に対するリハビリテーション介入の効果",
+      "title": "急性ハムストリング肉離れアスリートにおけるリハビリ介入が競技復帰までの期間と再受傷率に及ぼす影響",
       "source": "Nature",
       "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1iYVAxSTRnN05zRUd5U3ZNem1WOGQtTG1LSmU4T3B3cWJ1dVlRY3VIcXoxTlQ1b3d5djQ5dWJJeVlxdHdRcHBYY3RJQWRaSW9Mc0E2Yzl0MHQwWWtVc3ZB?oc=5",
-      "pubDate": "2026-10-05T07:00:00.000Z",
-      "abstract": "急性ハムストリング肉離れを受傷したアスリートを対象に、特定のリハビリテーション介入がプレイ復帰までの期間および再受傷率に与える影響を検証した。適切な負荷管理と段階的プログラムが予後を改善することを示している。",
-      "insight": "復帰時期の早さだけでなく、再受傷を防ぐためのエキセントリック収縮を含む段階的負荷の導入が極めて重要である。",
+      "abstract": "急性ハムストリング肉離れを受傷したアスリートを対象に、特定のリハビリテーション介入が競技復帰（RTP）の早期化と再受傷リスク低減に与える効果を科学的に検証した。",
+      "insight": "段階的な負荷設定とエキセントリック運動を組み合わせたリハビリプログラムの設計基準として活用できる。",
       "published_at": "2026-10-05T07:00:00.000Z"
     },
     {
       "id": "r005",
       "category": "Oriental Medicine / Acupuncture",
-      "title": "女性サッカー選手の反復性後方肩関節脱臼による疼痛コントロールに対する鍼灸併用療法：症例報告",
-      "source": "Cureus",
-      "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxOY2lQZlNDVE1DYUpSM1B5RGlpTHFoT1A2OGVsek9HM3dDc2R0b1pHSm1mWGEzWnhLYmdydmxBeGdURk5FN0h2TGxmOWlsdjFueEFYa2QwazdkYWVtTHpGT3NBLU9VMmh4b296RU1OTi1acnBQNkxCQnl2ZXlFQVgyZFZqUGZDaXFxWU13X3R0SlpEd1hnTzROa1FDakNRTFI0TEhZaEhFM0U4ZHVrb05XWHhTQTJaejBucmE2SGJiQVZxdUxQcndhSGw3WndjTVZhRHBOam5qQnZfMm0xWUt3X0c5blhadjVXcnNoRmNadDZJTnI0dkpjNXNzY29uWVJHYWduQmFKcEoyR2xBQjRv?oc=5",
-      "abstract": "反復性の後方肩関節脱臼に伴う激しい疼痛に悩む女性サッカー選手に対し、西洋医学的治療に鍼灸治療を併用した症例を報告した。疼痛の軽減と機能回復において補助的な有効性が確認された。",
-      "insight": "難治性の関節痛やスポーツ外傷後の疼痛管理において、東洋医学的アプローチが有効な選択肢となり得る。",
-      "published_at": "2026-03-18T07:00:00.000Z"
+      "title": "アスリートの疼痛管理における西洋医学的鍼治療の技術：システマティックレビューとメタ分析",
+      "source": "Frontiers",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNQkRoT05aLS1kYXNsSzlTUGRFLW5wbXpWSGZoRUFyOEs0VDRIaVFGVG1CSjg4WkZJTG9IeFZjckZxaVcwMjk5eGdrNm9jMkk4Y3ZIY0pGcWpULUVhWERjOW9OejJFZHpXT0VfbGN4WkNXZUNsVGtNTzdOM0JIYzhJSnkzbjlDdlV6NlpFYlJn?oc=5",
+      "pubDate": "2026-02-03T18:00:13.000Z",
+      "abstract": "アスリート特有の筋骨格系疼痛に対する西洋医学的鍼治療（ドライニードリング等）の鎮痛効果を検証した。複数の臨床試験データを統合し、疼痛緩和と機能回復への有効性を評価している。",
+      "insight": "競技者のコンディショニングやオーバートレーニングに起因する筋緊張の緩和・鎮痛プロトコルに組み込むことができる。",
+      "published_at": "2026-02-03T18:00:13.000Z"
     },
     {
       "id": "r006",
       "category": "Nutrition / Supplements / Recovery",
-      "title": "信頼できるクレアチンサプリメントの見極め方：管理栄養士がノイズを断つ",
-      "source": "Women's Health",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5hODBRdVlwc3FKVExNMkRvaU5OWk1ORGYwSS1mWXJabGZJYm1iRGxPQ2labXJqaXYyV3RsSHBqRDFzbW5MQmtFSHlYXzFZSUgxZmdEMmpKOEpzdmluMERvVnRkUnV0TUFEblllalA1cWZkZw?oc=5",
-      "abstract": "数多くのスポーツサプリメントが存在する中で、特にクレアチンの品質や安全性、効果的な選び方について管理栄養士が解説した。市場にあふれる誤った情報やマーケティングのノイズを整理している。",
-      "insight": "第三者機関の認証（NSFやInformed-Choiceなど）を受けた製品を選ぶことで、安全性と純度を担保できる。",
-      "published_at": "2026-11-12T08:00:00.000Z"
+      "title": "ワークアウトパフォーマンスを向上させる可能性のある5つのサプリメント",
+      "source": "Verywell Health",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPTTJOY3dDZ2ZVLTB6TS1XNFJfTFNSZXN1TGRhQ2FuOGhyUmx1NEdBLWdnMkZZS1AtYXJDdTdlY2NXNWR3b0V0SklvWjExOHJQQ2p3Y0pDdHhMMU9oSjdnempPdmVCYUZKOHJKTmNvOHhvdVVlT0NkWE1mLUxSU1lSMldGVQ?oc=5",
+      "pubDate": "2026-09-30T07:00:00.000Z",
+      "abstract": "トレーニング強度や持久力の向上、疲労軽減に科学的裏付けのある主要なスポーツサプリメントを厳選し、それぞれの作用機序とエビデンスを解説した。",
+      "insight": "安全性が高くエビデンスの確かなサプリメントを選手の目的に応じて正しく選択・指導する際の指針となる。",
+      "published_at": "2026-09-30T07:00:00.000Z"
     },
     {
       "id": "r007",
       "category": "Pediatric Exercise / Youth Development",
-      "title": "アスリート健康パフォーマンスセンターがユースサッカーにおける相対年齢効果を検証",
-      "source": "ECNL",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNZl9tYnZYRDhEckRjUkNydXpWZXQxUnJIV05IRXJKSWF6TzBpTUpHX3hubkZzLXl0MERyanBTSU15VkFCUG9wNEdUbm0zTnZiUFQ5SzE0a2puTFc0NEVjdS1KSUFMRm1vR19GQ2FUdmlEaTBQNTZiZmY4eWREcFo2V1pSVFdZSGtXZWlidmFiNHZJQkpDdmFLX3ZtYmVzZ3MyNE1CbjJZVUlLMU01bDZvdmRfa3dqTnRRM18yeGZBbWlFdF9qUS1tTDVPaEFiQQ?oc=5",
-      "abstract": "ユースサッカー選手を対象に、生まれ月による身体的・心理的発達の差が選抜や育成に影響を与える「相対年齢効果（RAE）」について調査した。育成年代における公平な評価の重要性を指摘している。",
-      "insight": "指導者は生まれ月による一時的な発達の差を考慮し、長期的な視点で選手の潜在能力を見極める必要がある。",
-      "published_at": "2026-08-03T07:00:00.000Z"
+      "title": "若いアスリートにおける横紋筋融解症：親や指導者が無視してはならない危険信号",
+      "source": "Children's Health Hub",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1ndlZ2cG1sMFVTN3A2RnhpajQzOVBkbUt2elZNX3E3RnhVeWY0WDNNS1NRdTJlZjR5MzlKeXllUk15VTFtYVdLbVpuVHF5b05JbUFoZUdGbjRocXljc05jRGgwbl9VUkwy?oc=5",
+      "pubDate": "2026-11-11T08:00:00.000Z",
+      "abstract": "成長期の青少年アスリートにおいて発生リスクのある横紋筋融解症の初期症状、過度な負荷による危険性、および保護者や指導者が把握すべき予防策について解説している。",
+      "insight": "過酷な筋力トレーニングや暑熱環境下での練習における水分・負荷管理の徹底に活かせる。",
+      "published_at": "2026-11-11T08:00:00.000Z"
     },
     {
       "id": "r008",
       "category": "Sleep Science / Mental Performance",
-      "title": "アスリートのリカバリー最適化：リカバリー戦略と睡眠がスポーツパフォーマンスに与える影響",
-      "source": "Frontiers",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPWTVXNUcybmQxVC04S01qazFGVndkbkowR3F5R011Wm1qbnpVOW1vM1hzc3hDQXMzeWF4ZXhHZVhldVp5Z1ppazVXM21GZHZ4ZmJvQmNRbjNtZlFkbWJnMnhHellEd3JDTWFTczhOMDZ1T01LbjdoSFhSWnoyaXQ2bjJQdHBPQ19MVGZGTVo3dFpMMlNkekE5aVBMUGFOMFdNNVVJRQ?oc=5",
-      "abstract": "アスリートのパフォーマンス向上における適切なリカバリー戦略と睡眠の役割を体系的にまとめた。睡眠不足が心身の回復や競技力低下に直結することをエビデンスとともに示している。",
-      "insight": "トレーニング量だけでなく、睡眠の質と量の確保をリカバリー計画の最優先事項として位置付けるべきである。",
-      "published_at": "2026-04-08T10:40:51.000Z"
+      "title": "アスリートと睡眠：睡眠がアスリートのパフォーマンスに与える影響",
+      "source": "Sleep Foundation",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQODQydjRaaGJOdERraVljNk5QV010dGZrc0JPYWkxdkpXRnVaenBib2FPVEpISXFkQUhSZHZhakZaS1A4d1M2VVJubHRaSU9iZUhTeklncmFXN3ZJYnRkUWR2N0JEbVVIRHZpTFFVWmlNOS1vY1FzMlN6dXJMQ0pvYzAxMGRlUGs?oc=5",
+      "pubDate": "2026-09-15T07:00:00.000Z",
+      "abstract": "睡眠の質と量が競技パフォーマンス、認知機能、怪我のリスク、および疲労回復プロセスに及ぼす影響をまとめた。睡眠不足がもたらす身体的・精神的弊害を強調している。",
+      "insight": "トレーニングスケジュールだけでなく、遠征や試合期を含めた睡眠環境の最適化を指導計画に組み込む重要性を示している。",
+      "published_at": "2026-09-15T07:00:00.000Z"
     }
   ],
   "japan_news": [
     {
       "id": "j001",
-      "category": "政治",
-      "source": "時事ドットコム",
-      "title": "野党党首が組閣報告 ネタニヤフ氏退陣の公算―イスラエル",
-      "summary": "イスラエルで野党党首が組閣の動向を報告し、長期政権を率いてきたネタニヤフ氏が退陣する公算が大きくなっている。今後の政局や中東情勢への影響が注目されている。",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE0wV0l1X0wzR2tFMUM5aEZnMWV2ak1Bbjk3cEoyZWlFR2VSUE9XekRlUWhZaS16Z2VDSHNBYWUwVUlQMWc3U2lGMXZqRUE5d3FGZTB0aTJpZ3FtSk8zVS1MTTlJSQ?oc=5",
-      "published_at": "2026-12-07T00:34:00.000Z"
+      "category": "社会",
+      "source": "Yahoo!ニュース",
+      "title": "【速報】「拳銃で撃たれた」広島市の歯科医院で2人死亡 殺人事件として警察が捜査 現場で拳銃のようなもの発見 広島県警が周囲300メートルを規制（RCC中国放送）",
+      "summary": "広島市の歯科医院で銃撃事件が発生し、2人が死亡しました。警察は殺人事件として捜査を開始し、現場周辺を規制して状況を確認しています。",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5PYzd4ZVVpemhSbG90dXBlZU1Jck5acXRtMmlScVhfc0thT1JSdTJENWx4SmlTSHhOSnExaHRTc3RDRHdLc213cWNaWDRkUHRXdkg5NWhvVWN4dDBxOXVMaEprNVpkbFhfQzM4QThhaHpLdEJ0OFdlc0xKelVFTWM?oc=5",
+      "published_at": "2026-12-09T02:06:18.000Z"
     },
     {
       "id": "j002",
-      "category": "社会",
-      "source": "読売新聞",
-      "title": "福岡県議会のドン、ハワイ２８万円ホテルは議員側事情で変更…キャンセル料は公費負担",
-      "summary": "福岡県議会の有力議員が絡むハワイ出張のホテル変更をめぐり、議員側の都合で変更されたにもかかわらず、高額なキャンセル料が公費から負担されていたことが判明した。",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFB3ZUJMb1VwZkQyQWdad3ZXempoM3N6WlZkdzUzUnhGaloyQXhBN1pqN1pHaHNVclFtTWg3NXktaF9ZVTUyRlJFOWNodThHVW5SeUdXS203Mjg0Y3lfZzZsQS1WVGhjZw?oc=5",
-      "published_at": "2026-12-06T20:00:00.000Z"
+      "category": "国際",
+      "source": "Yahoo!ニュース",
+      "title": "ドイツの州で極右政権誕生 第2次世界大戦後初 街では抗議活動相次ぐ 宣誓式が一時中断するトラブルも",
+      "summary": "ドイツの州議会で第二次世界大戦後初となる極右政権が誕生しました。これに反発する市民による抗議活動が相次ぎ、宣誓式が一時中断する混乱が生じています。",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBjdndjT0lDWTFwWjVPcWRQS2lZWkpvc09WcWVFOG11SWIwbXpzX3lhY0RxX1NhU1o3STk1dVRvV05mVjR0a2Jlby1CdHRjSXN5YzFhUEJUSnowdHI3YTZCcmx6b0dIUTkwTkplOGRSdzV2UzUzV0JiZVNQMnd5MXM?oc=5",
+      "published_at": "2026-12-08T21:47:19.000Z"
     },
     {
       "id": "j003",
-      "category": "社会",
-      "source": "Yahoo!ニュース",
-      "title": "強盗殺人疑い男再逮捕へ 駐輪場で男性刺殺 福岡市（FNNプライムオンライン（フジテレビ系））",
-      "summary": "福岡市で発生した駐輪場での男性刺殺事件をめぐり、警察は強盗殺人の疑いで男を再逮捕する方針を固めた。詳細な犯行の経緯について捜査が進められている。",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBJRjRDUVlNYlBMWWVaZkhnX0ZiWEFkRUM4Z3dyMk5hS21VYkJlNHhCMkFnRkYxdG5ZQ0V6TmVJVGhGdnp4SGg3UGFxOC1iRTFwbUhGRUtzaWhtR2xYU0FFUmV4RGoyY1NIRUdXTEF4MGRXOGFDSEFhNmh5Y0NZdUk?oc=5",
-      "published_at": "2026-12-06T21:32:45.000Z"
+      "category": "政治",
+      "source": "時事ドットコム",
+      "title": "与党「逆転可決」の構え 委員会軽視と野党批判―消費減税法案：時事ドットコム",
+      "summary": "消費減税法案をめぐり、与党側が国会での逆転可決の構えを見せています。野党側は審議を軽視しているとして強く反発し、国会運営を巡る攻防が続いています。",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5Ydk5FRUp0MklGUmxTV1RLdHlnVDNWOE54VVM3dV9UOUdGUk9LSkE1MDhEcGJJbDhFN3RaQjVhOG03SXdZbFRteVFRRUEtZFRYTHRtWFRIMElpZHhRWlJUTEdIbw?oc=5",
+      "published_at": "2026-12-08T22:05:00.000Z"
     },
     {
       "id": "j004",
-      "category": "社会",
-      "source": "毎日新聞",
-      "title": "「なりすまし」で血縁ない子が出生 父がクリニックを提訴",
-      "summary": "生殖医療の現場において、なりすましによって血縁関係のない子どもが出生する事態が発生した。父親が医療ミスや管理体制の不備を問う形でクリニックを提訴している。",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1CckRwckdWckVDUXhrMWlDYXZyNFc0NjkyMmFRUmxUZGhnTWlUdmNsMnlhWmNBa09rTVV1WlgtU2VYeWtQWkJSYVZKUmIzdE9rbV9WdTRWY1hGUnp3a2Y4Q3p0bWVtWHlq?oc=5",
-      "published_at": "2026-12-06T20:00:00.000Z"
+      "category": "国際",
+      "source": "Yahoo!ニュース",
+      "title": "フーシ派 サウジ高層ビルに攻撃か",
+      "summary": "イエメンの反政府勢力フーシ派によるものとみられる攻撃が、サウジアラビアの高層ビルに対して行われた模様です。中東情勢のさらなる緊張が懸念されています。",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE52bXR5T1RmaDNIQ0Q1b01mTGJJZXZXWkNYVlFxQjNsTU1FVUFEcVlSYnRRanAwV1ZHZVYweFpaYWRwUklucXFBN3pfUTBsOEx4?oc=5",
+      "published_at": "2026-12-09T02:07:41.000Z"
     },
     {
       "id": "j005",
-      "category": "国際",
-      "source": "47NEWS",
-      "title": "【速報】墜落F16戦闘機、別の米軍機が誤って捕捉",
-      "summary": "墜落事故を起こしたF16戦闘機に関して、別の米軍機が誤って目標として捕捉していたことが明らかになった。フレンドリーファイヤ（味方撃ち）の可能性も含めて調査が行われている。",
-      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE45X2t3aVpaemh6aEFzcGh4LVdPLWhnMElwcE53US04clMzYlZFZ0R5akc4eVFjTmhPU3RnWDVPR09Sd2dwc1NwN3VCOA?oc=5",
-      "published_at": "2026-12-06T21:05:37.000Z"
+      "category": "社会",
+      "source": "信濃毎日新聞デジタル",
+      "title": "｢放任されてきた｣と内部から疑問の声 松本市での私的訓練で自衛官死亡､幹部が明かす実態",
+      "summary": "長野県松本市での私的訓練中に自衛官が死亡した事故をめぐり、組織内のガバナンスや放任主義的な実態に対して内部から疑問の声が上がっています。",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBuZjNjdmJMSWlvTkVueU5qaGJxSGtDLTJZa25XWk1UOGxLMUZITWQtZGFLYzdHVVd5WVVtbnpMNm9pQ0Jobl9pdW1UUVFwR2ROMFRiWkZ0aDFYdHZ3TTdXOXFQeVkxRVFMX3FJNTlEaDQ?oc=5",
+      "published_at": "2026-12-08T21:05:00.000Z"
     },
     {
       "id": "j006",
       "category": "政治",
       "source": "時事ドットコム",
-      "title": "野党党首が組閣報告 ネタニヤフ氏退陣の公算―イスラエル",
-      "summary": "イスラエル政治において政権交代の現実味が増している。野党指導者による組閣の動きが進み、長年政権を維持してきたネタニヤフ氏の退陣が確実視される状況となっている。",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE0wV0l1X0wzR2tFMUM5aEZnMWV2ak1Bbjk3cEoyZWlFR2VSUE9XekRlUWhZaS16Z2VDSHNBYWUwVUlQMWc3U2lGMXZqRUE5d3FGZTB0aTJpZ3FtSk8zVS1MTTlJSQ?oc=5",
-      "published_at": "2026-12-07T00:34:00.000Z"
+      "title": "与党「逆転可決」の構え 委員会軽視と野党批判",
+      "summary": "国会における法案採決をめぐり、与野党間の対立が激化しています。委員会の審議プロセスを巡る与野党の主張の食い違いが浮き彫りになっています。",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5Ydk5FRUp0MklGUmxTV1RLdHlnVDNWOE54VVM3dV9UOUdGUk9LSkE1MDhEcGJJbDhFN3RaQjVhOG03SXdZbFRteVFRRUEtZFRYTHRtWFRIMElpZHhRWlJUTEdIbw?oc=5",
+      "published_at": "2026-12-08T22:05:00.000Z"
     },
     {
       "id": "j007",
       "category": "社会",
-      "source": "読売新聞",
-      "title": "福岡県議会のドン、ハワイ２８万円ホテルは議員側事情で変更…キャンセル料は公費負担",
-      "summary": "地方議会の重鎮による海外出張をめぐる不適切な公費支出が発覚した。私的な都合によるホテル変更に伴うキャンセル料が公金から支払われていたことで批判が集まっている。",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFB3ZUJMb1VwZkQyQWdad3ZXempoM3N6WlZkdzUzUnhGaloyQXhBN1pqN1pHaHNVclFtTWg3NXktaF9ZVTUyRlJFOWNodThHVW5SeUdXS203Mjg0Y3lfZzZsQS1WVGhjZw?oc=5",
-      "published_at": "2026-12-06T20:00:00.000Z"
+      "source": "Yahoo!ニュース",
+      "title": "ドイツの州で極右政権誕生 第2次世界大戦後初",
+      "summary": "ドイツ国内での政治動向として、戦後初めて極右政権が成立したことが国内外に大きな波紋を広げています。",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBjdndjT0lDWTFwWjVPcWRQS2lZWkpvc09WcWVFOG11SWIwbXpzX3lhY0RxX1NhU1o3STk1dVRvV05mVjR0a2Jlby1CdHRjSXN5YzFhUEJUSnowdHI3YTZCcmx6b0dIUTkwTkplOGRSdzV2UzUzV0JiZVNQMnd5MXM?oc=5",
+      "published_at": "2026-12-08T21:47:19.000Z"
     },
     {
       "id": "j008",
       "category": "社会",
-      "source": "Yahoo!ニュース",
-      "title": "強盗殺人疑い男再逮捕へ 駐輪場で男性刺殺 福岡市（FNNプライムオンライン（フジテレビ系））",
-      "summary": "福岡市で起きた男性殺害事件に関与した疑いで、警察は男を強盗殺人容疑で再逮捕する方針を固めた。事件の全容解明に向けた取り調べが続けられている。",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBJRjRDUVlNYlBMWWVaZkhnX0ZiWEFkRUM4Z3dyMk5hS21VYkJlNHhCMkFnRkYxdG5ZQ0V6TmVJVGhGdnp4SGg3UGFxOC1iRTFwbUhGRUtzaWhtR2xYU0FFUmV4RGoyY1NIRUdXTEF4MGRXOGFDSEFhNmh5Y0NZdUk?oc=5",
-      "published_at": "2026-12-06T21:32:45.000Z"
+      "source": "RCC中国放送",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5PYzd4ZVVpemhSbG90dXBlZU1Jck5acXRtMmlScVhfc0thT1JSdTJENWx4SmlTSHhOSnExaHRTc3RDRHdLc213cWNaWDRkUHRXdkg5NWhvVWN4dDBxOXVMaEprNVpkbFhfQzM4QThhaHpLdEJ0OFdlc0xKelVFTWM?oc=5",
+      "title": "広島市歯科医院銃撃事件における警察の対応と現場規制の状況",
+      "summary": "広島市内の歯科医院で発生した銃撃事件を受け、警察が周辺の交通規制や聞き込みを行い、事件の全容解明に向けた捜査を本格化させています。",
+      "published_at": "2026-12-09T02:06:18.000Z"
     }
   ],
   "global_news": [
     {
       "id": "g001",
       "category": "Politics",
-      "region": "Middle East",
+      "region": "US",
       "source": "The New York Times",
-      "title": "ガディ・アイゼンコット氏、イスラエルでの新政権発足の準備ができていると表明",
-      "summary": "イスラエルの政治家ガディ・アイゼンコット氏が新政権を立ち上げる準備が整ったと表明した。ネタニヤフ政権の退陣が現実味を帯びる中、今後の政権運営の行方に注目が集まっている。",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOWlNFaG9jcmVPSnBPUXFXNlJ0aDVBajN2QnA4VUNGc1FxelNlZ0JYYlFJTXlXVW5yT0dMSlFFa3ZERUFhRWRpcXVkWnd0RjJ2TENuVUNDWVZ3cmF5OWR1ckVXZDQ3WjJRaTdZeFlXNkRQRTJ0UGtBaXBTN3NJMjFyYll3cjhOMnE0UXp3MFpDVWh1dGtxUndsTUFhVVc2V3JzbWpKX0xXYXZkZ3ZvRXFMMWFaZw?oc=5",
-      "published_at": "2026-12-06T23:14:56.000Z"
+      "title": "AOCがなぜ大統領選ではなく上院選出馬を決断したのか",
+      "summary": "米国の有力政治家アレクサンドリア・オカシオ＝コルテス（AOC）氏が、大統領選ではなく上院議員選挙への出馬を決断した背景や政治的計算について報じています。",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNdFk1eXlHenJzYUFHUTRtSWczRnNOdk5HLTRTQTFtRWxUUXdTbURJSENEVk81U0RtT3VUOXVsRHZDWkpvdUJTNC04ZDJ1Q3k0enEycEtEQm5rM0lxbDNoYUJKTXRUTTFIUjYydkxfbHZ4VGM4a3dUVzExNkpBNzBXdmlQeU4zOVZBeFFaRHJHdw?oc=5",
+      "published_at": "2026-12-09T02:04:06.000Z"
     },
     {
       "id": "g002",
       "category": "Politics",
       "region": "US",
-      "source": "CNN",
-      "title": "チャック・シューマー氏の動向：民主党上院リーダーが2028年の引退計画を発表し演説",
-      "summary": "アメリカ上院の民主党トップであるチャック・シューマー氏が、2028年での政界引退計画を正式に発表した。その後の演説で今後の政治キャリアに対する決意を語っている。",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOV2lPSF9rcXN1dWYwRXprY2tQR2c2LTBvZkhpTzJXMGppQklTWmx1VFJjbDV0c05ZTHUyamdfd3JpcmgzNnRrc2ZmWUc1anEwVmdQMFlvQkRHNXU4MnNZSkF3b2hJcXRwV0hETUM3dk51NUo1WkwtZ1hnaU5WV0hSaHQwcjJ1MGs?oc=5",
-      "published_at": "2026-12-06T22:05:00.000Z"
+      "source": "Politico",
+      "title": "上院共和党、下院の予算強行採決に対抗する新たな繋ぎ予算案を発表",
+      "summary": "米上院共和党は、下院が主導する予算案の「ジャム（強行）」戦術を回避するため、新たな独自の一時資金拠出（パッチ）案を打ち出し、予算協議の行方が注目されています。",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNNUtvS1JkbkQ3OGdXQkFoM3M2QWJrY0ktQ0x2RzVBTXloTXpHYUJIejB0cUFWRWtfWFFxazVZdGU5Tl82UmtzUGNYNEVVNjh6a2oyb0lRR29Yb1ItSWVRZmR6enlxaldQaUhzeV9tLWZRdnhQS0tSOUF6bHM4ZVdsZnFmTTkxZnJESWZyZktmMllnRThxZW94NjlLT3hZbGhEeUlwY0s5WnJsOFpobVNpZjJpWGdqb2JXWl80?oc=5",
+      "published_at": "2026-12-09T03:05:17.000Z"
     },
     {
       "id": "g003",
-      "category": "Culture",
-      "region": "US",
-      "source": "NBC News",
-      "title": "ダニエル・デイ・キム、ニューヨーク市地下鉄で暴行を受け死亡したシェフを哀悼",
-      "summary": "ニューヨーク市の地下鉄内でシェフが暴行を受けて死亡した事件を受け、俳優のダニエル・デイ・キム氏が哀悼の意を表明した。治安悪化や暴力事件に対する懸念が再び高まっている。",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQV3MwWnBVeUJPbXo5YmlOTXFDMk1IM2lhZVd1ZkZUSXU1S3dFVWs4OURwWE4wM0F1dkxjUkhWMGNxWkdFU2hmcF9rcmx2ZlhIUjhZZ1RSSDNXdGUyZkVyQ3VyV1FwN0FEU2RIT0xBWGxKcU94bUZVVUg3My0xOC1iT0tZNENUbDJ1b1pEb1BrZllRT2QxRzZmU0JsVVh6NFJjdDZScHJR?oc=5",
-      "published_at": "2026-12-06T17:14:20.000Z"
+      "category": "Economy",
+      "region": "Middle East",
+      "source": "Reuters",
+      "title": "ベッセント米財務長官候補、石油輸送を狙った新制裁によりイラン経済が崩壊しつつあると指摘",
+      "summary": "イランの石油輸送を標的とした新たな経済制裁が発動される中、イラン経済が深刻な崩壊の危機に直面していると米財務当局が言及しました。",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQUzU1QkpLWmhfNFNMSUl3QXhOdktjNHVWX2ZqZ3BlQmFxM3VzX3FQellUTWpaalJTZFoxcE4tR1Y5M3pGVTNDYmZXbkxOLXE0RUY3cTJLZWNoVHJBYko1dnJvMlBvOVVPWWNWTDlDc2ZlS0lPRXBiQ1o0T2RuQ3JhY1lqSlMwaXBwa2tJUg?oc=5",
+      "published_at": "2026-12-08T20:54:29.000Z"
     },
     {
       "id": "g004",
-      "category": "Conflict",
+      "category": "Politics",
       "region": "US",
-      "source": "The Independent",
-      "title": "ピート・ヘグセス氏、兵士にニダル・ハサンの処刑をSNS投稿用に撮影するよう指示したとの報道",
-      "summary": "報道によると、ピート・ヘグセス氏が一部の兵士に対し、ニダル・ハサンの処刑をソーシャルメディア用の投稿目的で撮影するよう指示していたとされる。軍の倫理や情報管理をめぐる議論が広がっている。",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPZ0VRaVl4Nm1ZakhSQ1BLT1htSlhya0xNVXNXY2dOM3hCVlRqVjhNZVdXSXBIX3VEaFNDYmltNkpZM2RSaFJqbkwtdVNMUkdFLUEzVE5PLUhIcW1OaGl6YU81a0FfZHdlVno5Q2l1UmFFQ3ZaRWJqT0lsWTRMdFU5dmNLU3Bfb25pVVNVN1pYcmpHWDJta3RmajJMdVBQclU0dEl0QWIxTFp5UXVVQkpxN1puMjN3dHBZeEZOdmpseGRkZw?oc=5",
-      "published_at": "2026-12-06T15:51:00.000Z"
+      "source": "NPR",
+      "title": "連邦最高裁、別の連邦投票権法の解体へ向かう動きを見せる",
+      "summary": "米連邦最高裁判所が、投票権に関する法律に対してさらなる見直しや制限を加える方向へ進んでおり、今後の選挙制度に大きな影響を与える可能性があります。",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOWk4xVU4zY1NPMDNWejg2cEV0eUtGTUlYVjlyT1ZpZHNDaXQxdXI0bWFRZ0tyVE1pcC03ZWRDVXhyY24zUnc1R01Vd2t4bDNFcWQ3NzJNcXh5cFpDUzBuUTl1MVYwT1M3SHJXdWhUMEZzeXF2RWxCWC04ZjJ3TmNSbi1SQlo2bnZQc0hOS3FxM2ZraTBjMlFqSC1JbU41Z3dhdGl1dUF4YVFyMWZ2cXNxUnVjVVEtVTZiWEFpVldRZUtKUVlpNGc?oc=5",
+      "published_at": "2026-12-08T22:56:49.000Z"
     },
     {
       "id": "g005",
-      "category": "Conflict",
-      "region": "Middle East",
-      "source": "BBC",
-      "title": "ホルムズ海峡近海で墜落した米軍戦闘機は友軍誤射による事故と判明",
-      "summary": "ホルムズ海峡付近で墜落したアメリカ軍の戦闘機について、事故の原因が友軍による誤射（フレンドリーファイヤ）であったことが確認された。中東地域での緊張が高まる中の偶発的事故として調査が進められている。",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5YWDlMeUNTNlhEMnFTRFpadTIxdDBTamdTSlUzck5UQWNJTnU1cUVReXhXdG4zR1l5c1FTS0ZiQnY5STFLSGwtdDdjUlIyRWh0a2lQS3ROX1Q4blk?oc=5",
-      "published_at": "2026-12-07T00:45:21.000Z"
+      "category": "Politics",
+      "region": "US",
+      "source": "The Washington Post",
+      "title": "トランプ氏の強気な広報担当ディレクター、スティーブン・チャン氏が退任へ",
+      "summary": "トランプ陣営や政権で攻撃的な広報戦略を率いてきたスティーブン・チャン通信部長が職を辞することが明らかになり、メディアや政治関係者の間で話題となっています。",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPemJ6VVhhbFA1d0I5d2xCWGZxODlHRDg0aHNzU3lmQ0drSlRRa1dKU0JmMlFSVkdURUJzekRGc253S0FQOS1zbWpXZnJwUE9CdlBBT09rTkJPbkVVNGV0RlNGazNWb0JpRGJQU0U3ZHVnaUk4ei1EMHgtRGNFUjg0MVZMRkFZVW5La2xJRA?oc=5",
+      "published_at": "2026-12-09T03:22:10.000Z"
     },
     {
       "id": "g006",
       "category": "Politics",
-      "region": "Middle East",
-      "source": "The New York Times",
-      "title": "ガディ・アイゼンコット氏、イスラエルでの新政権発足に向けた意欲を表明",
-      "summary": "イスラエル国内で次期政権の枠組みをめぐる動きが加速している。アイゼンコット氏が新政権樹立へ向けた準備ができていると述べ、政界のパワーバランスに変化が生じている。",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOWlNFaG9jcmVPSnBPUXFXNlJ0aDVBajN2QnA4VUNGc1FxelNlZ0JYYlFJTXlXVW5yT0dMSlFFa3ZERUFhRWRpcXVkWnd0RjJ2TENuVUNDWVZ3cmF5OWR1ckVXZDQ3WjJRaTdZeFlXNkRQRTJ0UGtBaXBTN3NJMjFyYll3cjhOMnE0UXp3MFpDVWh1dGtxUndsTUFhVVc2V3JzbWpKX0xXYXZkZ3ZvRXFMMWFaZw?oc=5",
-      "published_at": "2026-12-06T23:14:56.000Z"
+      "region": "US",
+      "source": "Politico",
+      "title": "上下院の予算を巡る対立と新たな法案交渉",
+      "summary": "米国議会において、政府閉鎖を防ぐための繋ぎ予算を巡り、共和党指導部と下院メンバー間での調整が急ピッチで進められています。",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNNUtvS1JkbkQ3OGdXQkFoM3M2QWJrY0ktQ0x2RzVBTXloTXpHYUJIejB0cUFWRWtfWFFxazVZdGU5Tl82UmtzUGNYNEVVNjh6a2oyb0lRR29Yb1ItSWVRZmR6enlxaldQaUhzeV9tLWZRdnhQS0tSOUF6bHM4ZVdsZnFmTTkxZnJESWZyZktmMllnRThxZW94NjlLT3hZbGhEeUlwY0s5WnJsOFpobVNpZjJpWGdqb2JXWl80?oc=5",
+      "published_at": "2026-12-09T03:05:17.000Z"
     },
     {
       "id": "g007",
-      "category": "Politics",
-      "region": "US",
-      "source": "CNN",
-      "title": "米上院民主党リーダーのチャック・シューマー氏、2028年での引退を表明",
-      "summary": "アメリカ議会の重鎮であるチャック・シューマー上院議員が、2028年の任期満了に伴う政界引退の意向を明らかにした。今後の党内リーダーシップの継承に向けた動きが注目される。",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOV2lPSF9rcXN1dWYwRXprY2tQR2c2LTBvZkhpTzJXMGppQklTWmx1VFJjbDV0c05ZTHUyamdfd3JpcmgzNnRrc2ZmWUc1anEwVmdQMFlvQkRHNXU4MnNZSkF3b2hJcXRwV0hETUM3dk51NUo1WkwtZ1hnaU5WV0hSaHQwcjJ1MGs?oc=5",
-      "published_at": "2026-12-06T22:05:00.000Z"
+      "category": "Economy",
+      "region": "Middle East",
+      "source": "Reuters",
+      "title": "イラン向け石油制裁強化と経済への打撃",
+      "summary": "国際社会によるイランの石油輸出に対する取り締まりが一段と強化され、同国のマクロ経済全般に深刻な影響を及ぼしています。",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQUzU1QkpLWmhfNFNMSUl3QXhOdktjNHVWX2ZqZ3BlQmFxM3VzX3FQellUTWpaalJTZFoxcE4tR1Y5M3pGVTNDYmZXbkxOLXE0RUY3cTJLZWNoVHJBYko1dnJvMlBvOVVPWWNWTDlDc2ZlS0lPRXBiQ1o0T2RuQ3JhY1lqSlMwaXBwa2tJUg?oc=5",
+      "published_at": "2026-12-08T20:54:29.000Z"
     },
     {
       "id": "g008",
-      "category": "Conflict",
-      "region": "Middle East",
-      "source": "BBC",
-      "title": "ホルムズ海峡近海での米軍機墜落、原因は友軍による誤射と確認",
-      "summary": "ホルムズ海峡付近で墜落した米軍戦闘機に関して、公式に友軍の誤射によるインシデントであったことが発表された。緊密化する地域情勢における軍事オペレーションの安全管理に波紋を広げている。",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5YWDlMeUNTNlhEMnFTRFpadTIxdDBTamdTSlUzck5UQWNJTnU1cUVReXhXdG4zR1l5c1FTS0ZiQnY5STFLSGwtdDdjUlIyRWh0a2lQS3ROX1Q4blk?oc=5",
-      "published_at": "2026-12-07T00:45:21.000Z"
+      "category": "Politics",
+      "region": "US",
+      "source": "The New York Times",
+      "title": "党内指名争いを見据えた米政治家たちの戦略的転換",
+      "summary": "次期選挙を見据え、米国の主要政治家たちが自身のキャリアパスや選挙区の情勢を考慮し、出馬ポストを再調整する動きが広がっています。",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNdFk1eXlHenJzYUFHUTRtSWczRnNOdk5HLTRTQTFtRWxUUXdTbURJSENEVk81U0RtT3VUOXVsRHZDWkpvdUJTNC04ZDJ1Q3k0enEycEtEQm5rM0lxbDNoYUJKTXRUTTFIUjYydkxfbHZ4VGM4a3dUVzExNkpBNzBXdmlQeU4zOVZBeFFaRHJHdw?oc=5",
+      "published_at": "2026-12-09T02:04:06.000Z"
     }
   ],
   "weekly_top20": [
@@ -245,161 +250,160 @@ window.DIGEST_DATA = {
       "rank": 1,
       "origin_tab": "latest_research",
       "category": "Athletic Training / ACL Prevention",
-      "title": "青少年バレーボール選手における神経筋トレーニングの二重のメリット：膝の怪我予防と競技パフォーマンスの共通の基礎",
-      "summary": "本研究は、青少年バレーボール選手を対象に神経筋トレーニングの効果を構造化されたナラティブレビュー形式で検証した。その結果、膝の怪我予防とアスレチックパフォーマンスの向上には共通のメカニズム的基盤が存在することが明らかになった。",
+      "title": "思春期バレーボール選手における神経筋トレーニングの二重のメリット：膝の怪我予防とアスリートのパフォーマンスが共通のメカニズム的基盤を共有する",
+      "summary": "思春期バレーボール選手を対象に、神経筋トレーニングが膝の障害予防と競技パフォーマンス向上に果たすメカニズムを構造的ナラティブレビューで検証した。その結果、両者は共通の神経筋基盤に基づいており、同時並行的な向上が可能であることが示された。",
       "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNaDhRNEEweVdjdjdHRW9tLTFqeEU4RDVlWjhLdGpnekxJek00QXJZdTliZnRyQ0hrQVQyQklJUUlpa2syZFo4SVBlYVJDcTM2ZHFKQWI3LUk3TjhqWXlfVHMzS1dES1hwUkJvV2JoNmRmSEpRQ0dzWXQtY1FpODFYRU1aTm9Qa3h5NFJRb0VjU1RacFNfTlVQUmdCdEd4cmhGQTg3WA?oc=5"
     },
     {
       "rank": 2,
       "origin_tab": "latest_research",
       "category": "Biomechanics / Exercise Science",
-      "title": "エリートランナーが楽そうに見える理由：その効率性の科学と模倣方法",
-      "summary": "エリートランナーの走行動作に見られる「省エネで楽そうな動き」の背後にあるバイオメカニクス的効率性を科学的に分析した。ランニングエコノミーを高めるためのフォームや着地の特徴を解説している。",
+      "title": "エリートランナーの効率的な走りの背後にある科学：効率的なフォームの秘密とアマチュアへの応用",
+      "summary": "エリートランナーが見せる無駄のない滑らかな走りの力学的特徴を解説した記事。エネルギーの蓄積と放出のメカニズムを分析し、一般ランナーがエコノミー（経済性）を改善するための実践的アプローチを紹介している。",
       "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOUVRsbl9WMVpqVi05UVFBNkxOd0xERGtUOWNKSDlKVjNuUGxISWlXdU9uMDRFaWlxY2x1WGJhSTc4Tmh6T1JReC1ZeUpCZ1h1MnQza1hFTFRldHlOR1BwdGJKLU82UnJaTHBFU1RLM2JrUkJmN3lOZWwxcHBDbkdSRnpHR1V5d3VjLVBMVA?oc=5"
     },
     {
       "rank": 3,
       "origin_tab": "latest_research",
       "category": "Sports Medicine / Orthopedics",
-      "title": "ペプチド：医師が解説するその効果、リスク、そしてFDAの懸念",
-      "summary": "スポーツ医療やリカバリーの現場で注目を集めるペプチド製剤について、医師がその潜在的な効果や副作用、法規制や安全性に関するFDAの懸念をまとめた。医療およびアンチ・ドーピング上のリスクに焦点を当てている。",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1HQjg3ejNxRFdxckdEWXhDbHQ3b2Z3dEMyZ3JHbWx5YVpSS2xpUlFYYjhVcTJHSUllRFRFSzJzX1p1VVMxLXNKdjNQT1N4eHR6RlZtNjFma1JBVTJGNEh0eGZnQklqM1k4R19pMWlZS3JjcmZsMVR5dGF0ZGQ?oc=5"
+      "title": "一次前十字靭帯（ACL）再建術における長腓骨筋腱とハムストリング腱自家移植の比較：システマティックレビューとメタ分析",
+      "summary": "ACL再建術におけるグラフト選択肢として、長腓骨筋腱移植と従来のハムストリング腱移植の臨床成績を比較評価した。メタ分析の結果、両者の有効性と安全性に及ぼす影響を明らかにしている。",
+      "url": "https://news.google.com/rss/articles/CBMimwJBVV95cUxOWVZ1NUFoR21oR1F4Q3gtblFhUTRBTWNuZXNnWGVqLVZiRWhGbVFQWjM3Ri1XRGJTTGxfVGVqT3E1Y3R5RDAzVEJCblRRN2d5RkQ3d0d5Vk41Y184eW5iOFhjX01vOXVNYWhJN0VrRnd5aTRsVXFBWW05OGktQm1HQjhqbXBVSDdYdTV2SWdPZV9wT1c4cnB1b0o4QUtrRUhqS0pEVmM5ZFZsenRZaFNpUVlKRlAyS2UweUlWbE1lVS1sNTZQSERJakRMcFJKeHZreDNGeXBETlktakk3ZHh3anZXNGJRVlprWURGb1NpNEF5STVYMlYzZVZvMGQ0WDBkYnF1cXU5UVgzNGpGZ2E5M3dadU80cnpZNFl3?oc=5"
     },
     {
       "rank": 4,
       "origin_tab": "latest_research",
       "category": "Rehabilitation / Physical Therapy",
-      "title": "急性ハムストリング肉離れアスリートの復帰時間と再受傷率に対するリハビリテーション介入の効果",
-      "summary": "急性ハムストリング肉離れを受傷したアスリートを対象に、特定のリハビリテーション介入がプレイ復帰までの期間および再受傷率に与える影響を検証した。適切な負荷管理と段階的プログラムが予後を改善することを示している。",
+      "title": "急性ハムストリング肉離れアスリートにおけるリハビリ介入が競技復帰までの期間と再受傷率に及ぼす影響",
+      "summary": "急性ハムストリング肉離れを受傷したアスリートを対象に、特定のリハビリテーション介入が競技復帰（RTP）の早期化と再受傷リスク低減に与える効果を科学的に検証した。",
       "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1iYVAxSTRnN05zRUd5U3ZNem1WOGQtTG1LSmU4T3B3cWJ1dVlRY3VIcXoxTlQ1b3d5djQ5dWJJeVlxdHdRcHBYY3RJQWRaSW9Mc0E2Yzl0MHQwWWtVc3ZB?oc=5"
     },
     {
       "rank": 5,
       "origin_tab": "latest_research",
       "category": "Oriental Medicine / Acupuncture",
-      "title": "女性サッカー選手の反復性後方肩関節脱臼による疼痛コントロールに対する鍼灸併用療法：症例報告",
-      "summary": "反復性の後方肩関節脱臼に伴う激しい疼痛に悩む女性サッカー選手に対し、西洋医学的治療に鍼灸治療を併用した症例を報告した。疼痛の軽減と機能回復において補助的な有効性が確認された。",
-      "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxOY2lQZlNDVE1DYUpSM1B5RGlpTHFoT1A2OGVsek9HM3dDc2R0b1pHSm1mWGEzWnhLYmdydmxBeGdURk5FN0h2TGxmOWlsdjFueEFYa2QwazdkYWVtTHpGT3NBLU9VMmh4b296RU1OTi1acnBQNkxCQnl2ZXlFQVgyZFZqUGZDaXFxWU13X3R0SlpEd1hnTzROa1FDakNRTFI0TEhZaEhFM0U4ZHVrb05XWHhTQTJaejBucmE2SGJiQVZxdUxQcndhSGw3WndjTVZhRHBOam5qQnZfMm0xWUt3X0c5blhadjVXcnNoRmNadDZJTnI0dkpjNXNzY29uWVJHYWduQmFKcEoyR2xBQjRv?oc=5"
+      "title": "アスリートの疼痛管理における西洋医学的鍼治療の技術：システマティックレビューとメタ分析",
+      "summary": "アスリート特有の筋骨格系疼痛に対する西洋医学的鍼治療（ドライニードリング等）の鎮痛効果を検証した。複数の臨床試験データを統合し、疼痛緩和と機能回復への有効性を評価している。",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNQkRoT05aLS1kYXNsSzlTUGRFLW5wbXpWSGZoRUFyOEs0VDRIaVFGVG1CSjg4WkZJTG9IeFZjckZxaVcwMjk5eGdrNm9jMkk4Y3ZIY0pGcWpULUVhWERjOW9OejJFZHpXT0VfbGN4WkNXZUNsVGtNTzdOM0JIYzhJSnkzbjlDdlV6NlpFYlJn?oc=5"
     },
     {
       "rank": 6,
       "origin_tab": "latest_research",
       "category": "Nutrition / Supplements / Recovery",
-      "title": "信頼できるクレアチンサプリメントの見極め方：管理栄養士がノイズを断つ",
-      "summary": "数多くのスポーツサプリメントが存在する中で、特にクレアチンの品質や安全性、効果的な選び方について管理栄養士が解説した。市場にあふれる誤った情報やマーケティングのノイズを整理している。",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5hODBRdVlwc3FKVExNMkRvaU5OWk1ORGYwSS1mWXJabGZJYm1iRGxPQ2labXJqaXYyV3RsSHBqRDFzbW5MQmtFSHlYXzFZSUgxZmdEMmpKOEpzdmluMERvVnRkUnV0TUFEblllalA1cWZkZw?oc=5"
+      "title": "ワークアウトパフォーマンスを向上させる可能性のある5つのサプリメント",
+      "summary": "トレーニング強度や持久力の向上、疲労軽減に科学的裏付けのある主要なスポーツサプリメントを厳選し、それぞれの作用機序とエビデンスを解説した。",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPTTJOY3dDZ2ZVLTB6TS1XNFJfTFNSZXN1TGRhQ2FuOGhyUmx1NEdBLWdnMkZZS1AtYXJDdTdlY2NXNWR3b0V0SklvWjExOHJQQ2p3Y0pDdHhMMU9oSjdnempPdmVCYUZKOHJKTmNvOHhvdVVlT0NkWE1mLUxSU1lSMldGVQ?oc=5"
     },
     {
       "rank": 7,
       "origin_tab": "latest_research",
       "category": "Pediatric Exercise / Youth Development",
-      "title": "アスリート健康パフォーマンスセンターがユースサッカーにおける相対年齢効果を検証",
-      "summary": "ユースサッカー選手を対象に、生まれ月による身体的・心理的発達の差が選抜や育成に影響を与える「相対年齢効果（RAE）」について調査した。育成年代における公平な評価の重要性を指摘している。",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNZl9tYnZYRDhEckRjUkNydXpWZXQxUnJIV05IRXJKSWF6TzBpTUpHX3hubkZzLXl0MERyanBTSU15VkFCUG9wNEdUbm0zTnZiUFQ5SzE0a2puTFc0NEVjdS1KSUFMRm1vR19GQ2FUdmlEaTBQNTZiZmY4eWREcFo2V1pSVFdZSGtXZWlidmFiNHZJQkpDdmFLX3ZtYmVzZ3MyNE1CbjJZVUlLMU01bDZvdmRfa3dqTnRRM18yeGZBbWlFdF9qUS1tTDVPaEFiQQ?oc=5"
+      "title": "若いアスリートにおける横紋筋融解症：親や指導者が無視してはならない危険信号",
+      "summary": "成長期の青少年アスリートにおいて発生リスクのある横紋筋融解症の初期症状、過度な負荷による危険性、および保護者や指導者が把握すべき予防策について解説している。",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1ndlZ2cG1sMFVTN3A2RnhpajQzOVBkbUt2elZNX3E3RnhVeWY0WDNNS1NRdTJlZjR5MzlKeXllUk15VTFtYVdLbVpuVHF5b05JbUFoZUdGbjRocXljc05jRGgwbl9VUkwy?oc=5"
     },
     {
       "rank": 8,
       "origin_tab": "latest_research",
       "category": "Sleep Science / Mental Performance",
-      "title": "アスリートのリカバリー最適化：リカバリー戦略と睡眠がスポーツパフォーマンスに与える影響",
-      "summary": "アスリートのパフォーマンス向上における適切なリカバリー戦略と睡眠の役割を体系的にまとめた。睡眠不足が心身の回復や競技力低下に直結することをエビデンスとともに示している。",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPWTVXNUcybmQxVC04S01qazFGVndkbkowR3F5R011Wm1qbnpVOW1vM1hzc3hDQXMzeWF4ZXhHZVhldVp5Z1ppazVXM21GZHZ4ZmJvQmNRbjNtZlFkbWJnMnhHellEd3JDTWFTczhOMDZ1T01LbjdoSFhSWnoyaXQ2bjJQdHBPQ19MVGZGTVo3dFpMMlNkekE5aVBMUGFOMFdNNVVJRQ?oc=5"
+      "title": "アスリートと睡眠：睡眠がアスリートのパフォーマンスに与える影響",
+      "summary": "睡眠の質と量が競技パフォーマンス、認知機能、怪我のリスク、および疲労回復プロセスに及ぼす影響をまとめた。睡眠不足がもたらす身体的・精神的弊害を強調している。",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQODQydjRaaGJOdERraVljNk5QV010dGZrc0JPYWkxdkpXRnVaenBib2FPVEpISXFkQUhSZHZhakZaS1A4d1M2VVJubHRaSU9iZUhTeklncmFXN3ZJYnRkUWR2N0JEbVVIRHZpTFFVWmlNOS1vY1FzMlN6dXJMQ0pvYzAxMGRlUGs?oc=5"
     },
     {
       "rank": 9,
       "origin_tab": "japan_news",
-      "category": "政治",
-      "title": "野党党首が組閣報告 ネタニヤフ氏退陣の公算―イスラエル",
-      "summary": "イスラエルで野党党首が組閣の動向を報告し、長期政権を率いてきたネタニヤフ氏が退陣する公算が大きくなっている。今後の政局や中東情勢への影響が注目されている。",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE0wV0l1X0wzR2tFMUM5aEZnMWV2ak1Bbjk3cEoyZWlFR2VSUE9XekRlUWhZaS16Z2VDSHNBYWUwVUlQMWc3U2lGMXZqRUE5d3FGZTB0aTJpZ3FtSk8zVS1MTTlJSQ?oc=5"
+      "category": "社会",
+      "title": "【速報】「拳銃で撃たれた」広島市の歯科医院で2人死亡 殺人事件として警察が捜査 現場で拳銃のようなもの発見 広島県警が周囲300メートルを規制（RCC中国放送）",
+      "summary": "広島市の歯科医院で銃撃事件が発生し、2人が死亡しました。警察は殺人事件として捜査を開始し、現場周辺を規制して状況を確認しています。",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5PYzd4ZVVpemhSbG90dXBlZU1Jck5acXRtMmlScVhfc0thT1JSdTJENWx4SmlTSHhOSnExaHRTc3RDRHdLc213cWNaWDRkUHRXdkg5NWhvVWN4dDBxOXVMaEprNVpkbFhfQzM4QThhaHpLdEJ0OFdlc0xKelVFTWM?oc=5"
     },
     {
       "rank": 10,
       "origin_tab": "japan_news",
-      "category": "社会",
-      "title": "福岡県議会のドン、ハワイ２８万円ホテルは議員側事情で変更…キャンセル料は公費負担",
-      "summary": "福岡県議会の有力議員が絡むハワイ出張のホテル変更をめぐり、議員側の都合で変更されたにもかかわらず、高額なキャンセル料が公費から負担されていたことが判明した。",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFB3ZUJMb1VwZkQyQWdad3ZXempoM3N6WlZkdzUzUnhGaloyQXhBN1pqN1pHaHNVclFtTWg3NXktaF9ZVTUyRlJFOWNodThHVW5SeUdXS203Mjg0Y3lfZzZsQS1WVGhjZw?oc=5"
+      "category": "国際",
+      "title": "ドイツの州で極右政権誕生 第2次世界大戦後初 街では抗議活動相次ぐ 宣誓式が一時中断するトラブルも",
+      "summary": "ドイツの州議会で第二次世界大戦後初となる極右政権が誕生しました。これに反発する市民による抗議活動が相次ぎ、宣誓式が一時中断する混乱が生じています。",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBjdndjT0lDWTFwWjVPcWRQS2lZWkpvc09WcWVFOG11SWIwbXpzX3lhY0RxX1NhU1o3STk1dVRvV05mVjR0a2Jlby1CdHRjSXN5YzFhUEJUSnowdHI3YTZCcmx6b0dIUTkwTkplOGRSdzV2UzUzV0JiZVNQMnd5MXM?oc=5"
     },
     {
       "rank": 11,
       "origin_tab": "japan_news",
-      "category": "社会",
-      "title": "強盗殺人疑い男再逮捕へ 駐輪場で男性刺殺 福岡市（FNNプライムオンライン（フジテレビ系））",
-      "summary": "福岡市で発生した駐輪場での男性刺殺事件をめぐり、警察は強盗殺人の疑いで男を再逮捕する方針を固めた。詳細な犯行の経緯について捜査が進められている。",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBJRjRDUVlNYlBMWWVaZkhnX0ZiWEFkRUM4Z3dyMk5hS21VYkJlNHhCMkFnRkYxdG5ZQ0V6TmVJVGhGdnp4SGg3UGFxOC1iRTFwbUhGRUtzaWhtR2xYU0FFUmV4RGoyY1NIRUdXTEF4MGRXOGFDSEFhNmh5Y0NZdUk?oc=5"
+      "category": "政治",
+      "title": "与党「逆転可決」の構え 委員会軽視と野党批判―消費減税法案：時事ドットコム",
+      "summary": "消費減税法案をめぐり、与党側が国会での逆転可決の構えを見せています。野党側は審議を軽視しているとして強く反発し、国会運営を巡る攻防が続いています。",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5Ydk5FRUp0MklGUmxTV1RLdHlnVDNWOE54VVM3dV9UOUdGUk9LSkE1MDhEcGJJbDhFN3RaQjVhOG03SXdZbFRteVFRRUEtZFRYTHRtWFRIMElpZHhRWlJUTEdIbw?oc=5"
     },
     {
       "rank": 12,
       "origin_tab": "japan_news",
-      "category": "社会",
-      "title": "「なりすまし」で血縁ない子が出生 父がクリニックを提訴",
-      "summary": "生殖医療の現場において、なりすましによって血縁関係のない子どもが出生する事態が発生した。父親が医療ミスや管理体制の不備を問う形でクリニックを提訴している。",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1CckRwckdWckVDUXhrMWlDYXZyNFc0NjkyMmFRUmxUZGhnTWlUdmNsMnlhWmNBa09rTVV1WlgtU2VYeWtQWkJSYVZKUmIzdE9rbV9WdTRWY1hGUnp3a2Y4Q3p0bWVtWHlq?oc=5"
+      "category": "国際",
+      "title": "フーシ派 サウジ高層ビルに攻撃か",
+      "summary": "イエメンの反政府勢力フーシ派によるものとみられる攻撃が、サウジアラビアの高層ビルに対して行われた模様です。中東情勢のさらなる緊張が懸念されています。",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE52bXR5T1RmaDNIQ0Q1b01mTGJJZXZXWkNYVlFxQjNsTU1FVUFEcVlSYnRRanAwV1ZHZVYweFpaYWRwUklucXFBN3pfUTBsOEx4?oc=5"
     },
     {
       "rank": 13,
       "origin_tab": "japan_news",
-      "category": "国際",
-      "title": "【速報】墜落F16戦闘機、別の米軍機が誤って捕捉",
-      "summary": "墜落事故を起こしたF16戦闘機に関して、別の米軍機が誤って目標として捕捉していたことが明らかになった。フレンドリーファイヤ（味方撃ち）の可能性も含めて調査が行われている。",
-      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE45X2t3aVpaemh6aEFzcGh4LVdPLWhnMElwcE53US04clMzYlZFZ0R5akc4eVFjTmhPU3RnWDVPR09Sd2dwc1NwN3VCOA?oc=5"
+      "category": "社会",
+      "title": "｢放任されてきた｣と内部から疑問の声 松本市での私的訓練で自衛官死亡､幹部が明かす実態",
+      "summary": "長野県松本市での私的訓練中に自衛官が死亡した事故をめぐり、組織内のガバナンスや放任主義的な実態に対して内部から疑問の声が上がっています。",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBuZjNjdmJMSWlvTkVueU5qaGJxSGtDLTJZa25XWk1UOGxLMUZITWQtZGFLYzdHVVd5WVVtbnpMNm9pQ0Jobl9pdW1UUVFwR2ROMFRiWkZ0aDFYdHZ3TTdXOXFQeVkxRVFMX3FJNTlEaDQ?oc=5"
     },
     {
       "rank": 14,
-      "origin_tab": "global_news",
-      "category": "Politics",
-      "title": "ガディ・アイゼンコット氏、イスラエルでの新政権発足の準備ができていると表明",
-      "summary": "イスラエルの政治家ガディ・アイゼンコット氏が新政権を立ち上げる準備が整ったと表明した。ネタニヤフ政権の退陣が現実味を帯びる中、今後の政権運営の行方に注目が集まっている。",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOWlNFaG9jcmVPSnBPUXFXNlJ0aDVBajN2QnA4VUNGc1FxelNlZ0JYYlFJTXlXVW5yT0dMSlFFa3ZERUFhRWRpcXVkWnd0RjJ2TENuVUNDWVZ3cmF5OWR1ckVXZDQ3WjJRaTdZeFlXNkRQRTJ0UGtBaXBTN3NJMjFyYll3cjhOMnE0UXp3MFpDVWh1dGtxUndsTUFhVVc2V3JzbWpKX0xXYXZkZ3ZvRXFMMWFaZw?oc=5"
+      "origin_tab": "japan_news",
+      "category": "政治",
+      "title": "与党「逆転可決」の構え 委員会軽視と野党批判",
+      "summary": "国会における法案採決をめぐり、与野党間の対立が激化しています。委員会の審議プロセスを巡る与野党の主張の食い違いが浮き彫りになっています。",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5Ydk5FRUp0MklGUmxTV1RLdHlnVDNWOE54VVM3dV9UOUdGUk9LSkE1MDhEcGJJbDhFN3RaQjVhOG03SXdZbFRteVFRRUEtZFRYTHRtWFRIMElpZHhRWlJUTEdIbw?oc=5"
     },
     {
       "rank": 15,
-      "origin_tab": "global_news",
-      "category": "Politics",
-      "title": "チャック・シューマー氏の動向：民主党上院リーダーが2028年の引退計画を発表し演説",
-      "summary": "アメリカ上院の民主党トップであるチャック・シューマー氏が、2028年での政界引退計画を正式に発表した。その後の演説で今後の政治キャリアに対する決意を語っている。",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOV2lPSF9rcXN1dWYwRXprY2tQR2c2LTBvZkhpTzJXMGppQklTWmx1VFJjbDV0c05ZTHUyamdfd3JpcmgzNnRrc2ZmWUc1anEwVmdQMFlvQkRHNXU4MnNZSkF3b2hJcXRwV0hETUM3dk51NUo1WkwtZ1hnaU5WV0hSaHQwcjJ1MGs?oc=5"
+      "origin_tab": "japan_news",
+      "category": "社会",
+      "title": "ドイツの州で極右政権誕生 第2次世界大戦後初",
+      "summary": "ドイツ国内での政治動向として、戦後初めて極右政権が成立したことが国内外に大きな波紋を広げています。",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBjdndjT0lDWTFwWjVPcWRQS2lZWkpvc09WcWVFOG11SWIwbXpzX3lhY0RxX1NhU1o3STk1dVRvV05mVjR0a2Jlby1CdHRjSXN5YzFhUEJUSnowdHI3YTZCcmx6b0dIUTkwTkplOGRSdzV2UzUzV0JiZVNQMnd5MXM?oc=5"
     },
     {
       "rank": 16,
-      "origin_tab": "global_news",
-      "category": "Culture",
-      "title": "ダニエル・デイ・キム、ニューヨーク市地下鉄で暴行を受け死亡したシェフを哀悼",
-      "summary": "ニューヨーク市の地下鉄内でシェフが暴行を受けて死亡した事件を受け、俳優のダニエル・デイ・キム氏が哀悼の意を表明した。治安悪化や暴力事件に対する懸念が再び高まっている。",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQV3MwWnBVeUJPbXo5YmlOTXFDMk1IM2lhZVd1ZkZUSXU1S3dFVWs4OURwWE4wM0F1dkxjUkhWMGNxWkdFU2hmcF9rcmx2ZlhIUjhZZ1RSSDNXdGUyZkVyQ3VyV1FwN0FEU2RIT0xBWGxKcU94bUZVVUg3My0xOC1iT0tZNENUbDJ1b1pEb1BrZllRT2QxRzZmU0JsVVh6NFJjdDZScHJR?oc=5"
+      "origin_tab": "japan_news",
+      "category": "社会",
+      "title": "広島市歯科医院銃撃事件における警察の対応と現場規制の状況",
+      "summary": "広島市内の歯科医院で発生した銃撃事件を受け、警察が周辺の交通規制や聞き込みを行い、事件の全容解明に向けた捜査を本格化させています。"
     },
     {
       "rank": 17,
       "origin_tab": "global_news",
-      "category": "Conflict",
-      "title": "ピート・ヘグセス氏、兵士にニダル・ハサンの処刑をSNS投稿用に撮影するよう指示したとの報道",
-      "summary": "報道によると、ピート・ヘグセス氏が一部の兵士に対し、ニダル・ハサンの処刑をソーシャルメディア用の投稿目的で撮影するよう指示していたとされる。軍の倫理や情報管理をめぐる議論が広がっている。",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPZ0VRaVl4Nm1ZakhSQ1BLT1htSlhya0xNVXNXY2dOM3hCVlRqVjhNZVdXSXBIX3VEaFNDYmltNkpZM2RSaFJqbkwtdVNMUkdFLUEzVE5PLUhIcW1OaGl6YU81a0FfZHdlVno5Q2l1UmFFQ3ZaRWJqT0lsWTRMdFU5dmNLU3Bfb25pVVNVN1pYcmpHWDJta3RmajJMdVBQclU0dEl0QWIxTFp5UXVVQkpxN1puMjN3dHBZeEZOdmpseGRkZw?oc=5"
+      "category": "Politics",
+      "title": "AOCがなぜ大統領選ではなく上院選出馬を決断したのか",
+      "summary": "米国の有力政治家アレクサンドリア・オカシオ＝コルテス（AOC）氏が、大統領選ではなく上院議員選挙への出馬を決断した背景や政治的計算について報じています。",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNdFk1eXlHenJzYUFHUTRtSWczRnNOdk5HLTRTQTFtRWxUUXdTbURJSENEVk81U0RtT3VUOXVsRHZDWkpvdUJTNC04ZDJ1Q3k0enEycEtEQm5rM0lxbDNoYUJKTXRUTTFIUjYydkxfbHZ4VGM4a3dUVzExNkpBNzBXdmlQeU4zOVZBeFFaRHJHdw?oc=5"
     },
     {
       "rank": 18,
       "origin_tab": "global_news",
-      "category": "Conflict",
-      "title": "ホルムズ海峡近海で墜落した米軍戦闘機は友軍誤射による事故と判明",
-      "summary": "ホルムズ海峡付近で墜落したアメリカ軍の戦闘機について、事故の原因が友軍による誤射（フレンドリーファイヤ）であったことが確認された。中東地域での緊張が高まる中の偶発的事故として調査が進められている。",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5YWDlMeUNTNlhEMnFTRFpadTIxdDBTamdTSlUzck5UQWNJTnU1cUVReXhXdG4zR1l5c1FTS0ZiQnY5STFLSGwtdDdjUlIyRWh0a2lQS3ROX1Q4blk?oc=5"
+      "category": "Politics",
+      "title": "上院共和党、下院の予算強行採決に対抗する新たな繋ぎ予算案を発表",
+      "summary": "米上院共和党は、下院が主導する予算案の「ジャム（強行）」戦術を回避するため、新たな独自の一時資金拠出（パッチ）案を打ち出し、予算協議の行方が注目されています。",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNNUtvS1JkbkQ3OGdXQkFoM3M2QWJrY0ktQ0x2RzVBTXloTXpHYUJIejB0cUFWRWtfWFFxazVZdGU5Tl82UmtzUGNYNEVVNjh6a2oyb0lRR29Yb1ItSWVRZmR6enlxaldQaUhzeV9tLWZRdnhQS0tSOUF6bHM4ZVdsZnFmTTkxZnJESWZyZktmMllnRThxZW94NjlLT3hZbGhEeUlwY0s5WnJsOFpobVNpZjJpWGdqb2JXWl80?oc=5"
     },
     {
       "rank": 19,
       "origin_tab": "global_news",
-      "category": "Politics",
-      "title": "ガディ・アイゼンコット氏、イスラエルでの新政権発足に向けた意欲を表明",
-      "summary": "イスラエル国内で次期政権の枠組みをめぐる動きが加速している。アイゼンコット氏が新政権樹立へ向けた準備ができていると述べ、政界のパワーバランスに変化が生じている。",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOWlNFaG9jcmVPSnBPUXFXNlJ0aDVBajN2QnA4VUNGc1FxelNlZ0JYYlFJTXlXVW5yT0dMSlFFa3ZERUFhRWRpcXVkWnd0RjJ2TENuVUNDWVZ3cmF5OWR1ckVXZDQ3WjJRaTdZeFlXNkRQRTJ0UGtBaXBTN3NJMjFyYll3cjhOMnE0UXp3MFpDVWh1dGtxUndsTUFhVVc2V3JzbWpKX0xXYXZkZ3ZvRXFMMWFaZw?oc=5"
+      "category": "Economy",
+      "title": "ベッセント米財務長官候補、石油輸送を狙った新制裁によりイラン経済が崩壊しつつあると指摘",
+      "summary": "イランの石油輸送を標的とした新たな経済制裁が発動される中、イラン経済が深刻な崩壊の危機に直面していると米財務当局が言及しました。",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQUzU1QkpLWmhfNFNMSUl3QXhOdktjNHVWX2ZqZ3BlQmFxM3VzX3FQellUTWpaalJTZFoxcE4tR1Y5M3pGVTNDYmZXbkxOLXE0RUY3cTJLZWNoVHJBYko1dnJvMlBvOVVPWWNWTDlDc2ZlS0lPRXBiQ1o0T2RuQ3JhY1lqSlMwaXBwa2tJUg?oc=5"
     },
     {
       "rank": 20,
       "origin_tab": "global_news",
       "category": "Politics",
-      "title": "米上院民主党リーダーのチャック・シューマー氏、2028年での引退を表明",
-      "summary": "アメリカ議会の重鎮であるチャック・シューマー上院議員が、2028年の任期満了に伴う政界引退の意向を明らかにした。今後の党内リーダーシップの継承に向けた動きが注目される。",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOV2lPSF9rcXN1dWYwRXprY2tQR2c2LTBvZkhpTzJXMGppQklTWmx1VFJjbDV0c05ZTHUyamdfd3JpcmgzNnRrc2ZmWUc1anEwVmdQMFlvQkRHNXU4MnNZSkF3b2hJcXRwV0hETUM3dk51NUo1WkwtZ1hnaU5WV0hSaHQwcjJ1MGs?oc=5"
+      "title": "連邦最高裁、別の連邦投票権法の解体へ向かう動きを見せる",
+      "summary": "米連邦最高裁判所が、投票権に関する法律に対してさらなる見直しや制限を加える方向へ進んでおり、今後の選挙制度に大きな影響を与える可能性があります。",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOWk4xVU4zY1NPMDNWejg2cEV0eUtGTUlYVjlyT1ZpZHNDaXQxdXI0bWFRZ0tyVE1pcC03ZWRDVXhyY24zUnc1R01Vd2t4bDNFcWQ3NzJNcXh5cFpDUzBuUTl1MVYwT1M3SHJXdWhUMEZzeXF2RWxCWC04ZjJ3TmNSbi1SQlo2bnZQc0hOS3FxM2ZraTBjMlFqSC1JbU41Z3dhdGl1dUF4YVFyMWZ2cXNxUnVjVVEtVTZiWEFpVldRZUtKUVlpNGc?oc=5"
     }
   ],
   "monthly_top20": [
@@ -407,161 +411,160 @@ window.DIGEST_DATA = {
       "rank": 1,
       "origin_tab": "latest_research",
       "category": "Athletic Training / ACL Prevention",
-      "title": "青少年バレーボール選手における神経筋トレーニングの二重のメリット：膝の怪我予防と競技パフォーマンスの共通の基礎",
-      "summary": "本研究は、青少年バレーボール選手を対象に神経筋トレーニングの効果を構造化されたナラティブレビュー形式で検証した。その結果、膝の怪我予防とアスレチックパフォーマンスの向上には共通のメカニズム的基盤が存在することが明らかになった。",
+      "title": "思春期バレーボール選手における神経筋トレーニングの二重のメリット：膝の怪我予防とアスリートのパフォーマンスが共通のメカニズム的基盤を共有する",
+      "summary": "思春期バレーボール選手を対象に、神経筋トレーニングが膝の障害予防と競技パフォーマンス向上に果たすメカニズムを構造的ナラティブレビューで検証した。その結果、両者は共通の神経筋基盤に基づいており、同時並行的な向上が可能であることが示された。",
       "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNaDhRNEEweVdjdjdHRW9tLTFqeEU4RDVlWjhLdGpnekxJek00QXJZdTliZnRyQ0hrQVQyQklJUUlpa2syZFo4SVBlYVJDcTM2ZHFKQWI3LUk3TjhqWXlfVHMzS1dES1hwUkJvV2JoNmRmSEpRQ0dzWXQtY1FpODFYRU1aTm9Qa3h5NFJRb0VjU1RacFNfTlVQUmdCdEd4cmhGQTg3WA?oc=5"
     },
     {
       "rank": 2,
       "origin_tab": "latest_research",
       "category": "Biomechanics / Exercise Science",
-      "title": "エリートランナーが楽そうに見える理由：その効率性の科学と模倣方法",
-      "summary": "エリートランナーの走行動作に見られる「省エネで楽そうな動き」の背後にあるバイオメカニクス的効率性を科学的に分析した。ランニングエコノミーを高めるためのフォームや着地の特徴を解説している。",
+      "title": "エリートランナーの効率的な走りの背後にある科学：効率的なフォームの秘密とアマチュアへの応用",
+      "summary": "エリートランナーが見せる無駄のない滑らかな走りの力学的特徴を解説した記事。エネルギーの蓄積と放出のメカニズムを分析し、一般ランナーがエコノミー（経済性）を改善するための実践的アプローチを紹介している。",
       "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOUVRsbl9WMVpqVi05UVFBNkxOd0xERGtUOWNKSDlKVjNuUGxISWlXdU9uMDRFaWlxY2x1WGJhSTc4Tmh6T1JReC1ZeUpCZ1h1MnQza1hFTFRldHlOR1BwdGJKLU82UnJaTHBFU1RLM2JrUkJmN3lOZWwxcHBDbkdSRnpHR1V5d3VjLVBMVA?oc=5"
     },
     {
       "rank": 3,
       "origin_tab": "latest_research",
       "category": "Sports Medicine / Orthopedics",
-      "title": "ペプチド：医師が解説するその効果、リスク、そしてFDAの懸念",
-      "summary": "スポーツ医療やリカバリーの現場で注目を集めるペプチド製剤について、医師がその潜在的な効果や副作用、法規制や安全性に関するFDAの懸念をまとめた。医療およびアンチ・ドーピング上のリスクに焦点を当てている。",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1HQjg3ejNxRFdxckdEWXhDbHQ3b2Z3dEMyZ3JHbWx5YVpSS2xpUlFYYjhVcTJHSUllRFRFSzJzX1p1VVMxLXNKdjNQT1N4eHR6RlZtNjFma1JBVTJGNEh0eGZnQklqM1k4R19pMWlZS3JjcmZsMVR5dGF0ZGQ?oc=5"
+      "title": "一次前十字靭帯（ACL）再建術における長腓骨筋腱とハムストリング腱自家移植の比較：システマティックレビューとメタ分析",
+      "summary": "ACL再建術におけるグラフト選択肢として、長腓骨筋腱移植と従来のハムストリング腱移植の臨床成績を比較評価した。メタ分析の結果、両者の有効性と安全性に及ぼす影響を明らかにしている。",
+      "url": "https://news.google.com/rss/articles/CBMimwJBVV95cUxOWVZ1NUFoR21oR1F4Q3gtblFhUTRBTWNuZXNnWGVqLVZiRWhGbVFQWjM3Ri1XRGJTTGxfVGVqT3E1Y3R5RDAzVEJCblRRN2d5RkQ3d0d5Vk41Y184eW5iOFhjX01vOXVNYWhJN0VrRnd5aTRsVXFBWW05OGktQm1HQjhqbXBVSDdYdTV2SWdPZV9wT1c4cnB1b0o4QUtrRUhqS0pEVmM5ZFZsenRZaFNpUVlKRlAyS2UweUlWbE1lVS1sNTZQSERJakRMcFJKeHZreDNGeXBETlktakk3ZHh3anZXNGJRVlprWURGb1NpNEF5STVYMlYzZVZvMGQ0WDBkYnF1cXU5UVgzNGpGZ2E5M3dadU80cnpZNFl3?oc=5"
     },
     {
       "rank": 4,
       "origin_tab": "latest_research",
       "category": "Rehabilitation / Physical Therapy",
-      "title": "急性ハムストリング肉離れアスリートの復帰時間と再受傷率に対するリハビリテーション介入の効果",
-      "summary": "急性ハムストリング肉離れを受傷したアスリートを対象に、特定のリハビリテーション介入がプレイ復帰までの期間および再受傷率に与える影響を検証した。適切な負荷管理と段階的プログラムが予後を改善することを示している。",
+      "title": "急性ハムストリング肉離れアスリートにおけるリハビリ介入が競技復帰までの期間と再受傷率に及ぼす影響",
+      "summary": "急性ハムストリング肉離れを受傷したアスリートを対象に、特定のリハビリテーション介入が競技復帰（RTP）の早期化と再受傷リスク低減に与える効果を科学的に検証した。",
       "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1iYVAxSTRnN05zRUd5U3ZNem1WOGQtTG1LSmU4T3B3cWJ1dVlRY3VIcXoxTlQ1b3d5djQ5dWJJeVlxdHdRcHBYY3RJQWRaSW9Mc0E2Yzl0MHQwWWtVc3ZB?oc=5"
     },
     {
       "rank": 5,
       "origin_tab": "latest_research",
       "category": "Oriental Medicine / Acupuncture",
-      "title": "女性サッカー選手の反復性後方肩関節脱臼による疼痛コントロールに対する鍼灸併用療法：症例報告",
-      "summary": "反復性の後方肩関節脱臼に伴う激しい疼痛に悩む女性サッカー選手に対し、西洋医学的治療に鍼灸治療を併用した症例を報告した。疼痛の軽減と機能回復において補助的な有効性が確認された。",
-      "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxOY2lQZlNDVE1DYUpSM1B5RGlpTHFoT1A2OGVsek9HM3dDc2R0b1pHSm1mWGEzWnhLYmdydmxBeGdURk5FN0h2TGxmOWlsdjFueEFYa2QwazdkYWVtTHpGT3NBLU9VMmh4b296RU1OTi1acnBQNkxCQnl2ZXlFQVgyZFZqUGZDaXFxWU13X3R0SlpEd1hnTzROa1FDakNRTFI0TEhZaEhFM0U4ZHVrb05XWHhTQTJaejBucmE2SGJiQVZxdUxQcndhSGw3WndjTVZhRHBOam5qQnZfMm0xWUt3X0c5blhadjVXcnNoRmNadDZJTnI0dkpjNXNzY29uWVJHYWduQmFKcEoyR2xBQjRv?oc=5"
+      "title": "アスリートの疼痛管理における西洋医学的鍼治療の技術：システマティックレビューとメタ分析",
+      "summary": "アスリート特有の筋骨格系疼痛に対する西洋医学的鍼治療（ドライニードリング等）の鎮痛効果を検証した。複数の臨床試験データを統合し、疼痛緩和と機能回復への有効性を評価している。",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNQkRoT05aLS1kYXNsSzlTUGRFLW5wbXpWSGZoRUFyOEs0VDRIaVFGVG1CSjg4WkZJTG9IeFZjckZxaVcwMjk5eGdrNm9jMkk4Y3ZIY0pGcWpULUVhWERjOW9OejJFZHpXT0VfbGN4WkNXZUNsVGtNTzdOM0JIYzhJSnkzbjlDdlV6NlpFYlJn?oc=5"
     },
     {
       "rank": 6,
       "origin_tab": "latest_research",
       "category": "Nutrition / Supplements / Recovery",
-      "title": "信頼できるクレアチンサプリメントの見極め方：管理栄養士がノイズを断つ",
-      "summary": "数多くのスポーツサプリメントが存在する中で、特にクレアチンの品質や安全性、効果的な選び方について管理栄養士が解説した。市場にあふれる誤った情報やマーケティングのノイズを整理している。",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5hODBRdVlwc3FKVExNMkRvaU5OWk1ORGYwSS1mWXJabGZJYm1iRGxPQ2labXJqaXYyV3RsSHBqRDFzbW5MQmtFSHlYXzFZSUgxZmdEMmpKOEpzdmluMERvVnRkUnV0TUFEblllalA1cWZkZw?oc=5"
+      "title": "ワークアウトパフォーマンスを向上させる可能性のある5つのサプリメント",
+      "summary": "トレーニング強度や持久力の向上、疲労軽減に科学的裏付けのある主要なスポーツサプリメントを厳選し、それぞれの作用機序とエビデンスを解説した。",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPTTJOY3dDZ2ZVLTB6TS1XNFJfTFNSZXN1TGRhQ2FuOGhyUmx1NEdBLWdnMkZZS1AtYXJDdTdlY2NXNWR3b0V0SklvWjExOHJQQ2p3Y0pDdHhMMU9oSjdnempPdmVCYUZKOHJKTmNvOHhvdVVlT0NkWE1mLUxSU1lSMldGVQ?oc=5"
     },
     {
       "rank": 7,
       "origin_tab": "latest_research",
       "category": "Pediatric Exercise / Youth Development",
-      "title": "アスリート健康パフォーマンスセンターがユースサッカーにおける相対年齢効果を検証",
-      "summary": "ユースサッカー選手を対象に、生まれ月による身体的・心理的発達の差が選抜や育成に影響を与える「相対年齢効果（RAE）」について調査した。育成年代における公平な評価の重要性を指摘している。",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNZl9tYnZYRDhEckRjUkNydXpWZXQxUnJIV05IRXJKSWF6TzBpTUpHX3hubkZzLXl0MERyanBTSU15VkFCUG9wNEdUbm0zTnZiUFQ5SzE0a2puTFc0NEVjdS1KSUFMRm1vR19GQ2FUdmlEaTBQNTZiZmY4eWREcFo2V1pSVFdZSGtXZWlidmFiNHZJQkpDdmFLX3ZtYmVzZ3MyNE1CbjJZVUlLMU01bDZvdmRfa3dqTnRRM18yeGZBbWlFdF9qUS1tTDVPaEFiQQ?oc=5"
+      "title": "若いアスリートにおける横紋筋融解症：親や指導者が無視してはならない危険信号",
+      "summary": "成長期の青少年アスリートにおいて発生リスクのある横紋筋融解症の初期症状、過度な負荷による危険性、および保護者や指導者が把握すべき予防策について解説している。",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1ndlZ2cG1sMFVTN3A2RnhpajQzOVBkbUt2elZNX3E3RnhVeWY0WDNNS1NRdTJlZjR5MzlKeXllUk15VTFtYVdLbVpuVHF5b05JbUFoZUdGbjRocXljc05jRGgwbl9VUkwy?oc=5"
     },
     {
       "rank": 8,
       "origin_tab": "latest_research",
       "category": "Sleep Science / Mental Performance",
-      "title": "アスリートのリカバリー最適化：リカバリー戦略と睡眠がスポーツパフォーマンスに与える影響",
-      "summary": "アスリートのパフォーマンス向上における適切なリカバリー戦略と睡眠の役割を体系的にまとめた。睡眠不足が心身の回復や競技力低下に直結することをエビデンスとともに示している。",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPWTVXNUcybmQxVC04S01qazFGVndkbkowR3F5R011Wm1qbnpVOW1vM1hzc3hDQXMzeWF4ZXhHZVhldVp5Z1ppazVXM21GZHZ4ZmJvQmNRbjNtZlFkbWJnMnhHellEd3JDTWFTczhOMDZ1T01LbjdoSFhSWnoyaXQ2bjJQdHBPQ19MVGZGTVo3dFpMMlNkekE5aVBMUGFOMFdNNVVJRQ?oc=5"
+      "title": "アスリートと睡眠：睡眠がアスリートのパフォーマンスに与える影響",
+      "summary": "睡眠の質と量が競技パフォーマンス、認知機能、怪我のリスク、および疲労回復プロセスに及ぼす影響をまとめた。睡眠不足がもたらす身体的・精神的弊害を強調している。",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQODQydjRaaGJOdERraVljNk5QV010dGZrc0JPYWkxdkpXRnVaenBib2FPVEpISXFkQUhSZHZhakZaS1A4d1M2VVJubHRaSU9iZUhTeklncmFXN3ZJYnRkUWR2N0JEbVVIRHZpTFFVWmlNOS1vY1FzMlN6dXJMQ0pvYzAxMGRlUGs?oc=5"
     },
     {
       "rank": 9,
       "origin_tab": "japan_news",
-      "category": "政治",
-      "title": "野党党首が組閣報告 ネタニヤフ氏退陣の公算―イスラエル",
-      "summary": "イスラエルで野党党首が組閣の動向を報告し、長期政権を率いてきたネタニヤフ氏が退陣する公算が大きくなっている。今後の政局や中東情勢への影響が注目されている。",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE0wV0l1X0wzR2tFMUM5aEZnMWV2ak1Bbjk3cEoyZWlFR2VSUE9XekRlUWhZaS16Z2VDSHNBYWUwVUlQMWc3U2lGMXZqRUE5d3FGZTB0aTJpZ3FtSk8zVS1MTTlJSQ?oc=5"
+      "category": "社会",
+      "title": "【速報】「拳銃で撃たれた」広島市の歯科医院で2人死亡 殺人事件として警察が捜査 現場で拳銃のようなもの発見 広島県警が周囲300メートルを規制（RCC中国放送）",
+      "summary": "広島市の歯科医院で銃撃事件が発生し、2人が死亡しました。警察は殺人事件として捜査を開始し、現場周辺を規制して状況を確認しています。",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5PYzd4ZVVpemhSbG90dXBlZU1Jck5acXRtMmlScVhfc0thT1JSdTJENWx4SmlTSHhOSnExaHRTc3RDRHdLc213cWNaWDRkUHRXdkg5NWhvVWN4dDBxOXVMaEprNVpkbFhfQzM4QThhaHpLdEJ0OFdlc0xKelVFTWM?oc=5"
     },
     {
       "rank": 10,
       "origin_tab": "japan_news",
-      "category": "社会",
-      "title": "福岡県議会のドン、ハワイ２８万円ホテルは議員側事情で変更…キャンセル料は公費負担",
-      "summary": "福岡県議会の有力議員が絡むハワイ出張のホテル変更をめぐり、議員側の都合で変更されたにもかかわらず、高額なキャンセル料が公費から負担されていたことが判明した。",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFB3ZUJMb1VwZkQyQWdad3ZXempoM3N6WlZkdzUzUnhGaloyQXhBN1pqN1pHaHNVclFtTWg3NXktaF9ZVTUyRlJFOWNodThHVW5SeUdXS203Mjg0Y3lfZzZsQS1WVGhjZw?oc=5"
+      "category": "国際",
+      "title": "ドイツの州で極右政権誕生 第2次世界大戦後初 街では抗議活動相次ぐ 宣誓式が一時中断するトラブルも",
+      "summary": "ドイツの州議会で第二次世界大戦後初となる極右政権が誕生しました。これに反発する市民による抗議活動が相次ぎ、宣誓式が一時中断する混乱が生じています。",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBjdndjT0lDWTFwWjVPcWRQS2lZWkpvc09WcWVFOG11SWIwbXpzX3lhY0RxX1NhU1o3STk1dVRvV05mVjR0a2Jlby1CdHRjSXN5YzFhUEJUSnowdHI3YTZCcmx6b0dIUTkwTkplOGRSdzV2UzUzV0JiZVNQMnd5MXM?oc=5"
     },
     {
       "rank": 11,
       "origin_tab": "japan_news",
-      "category": "社会",
-      "title": "強盗殺人疑い男再逮捕へ 駐輪場で男性刺殺 福岡市（FNNプライムオンライン（フジテレビ系））",
-      "summary": "福岡市で発生した駐輪場での男性刺殺事件をめぐり、警察は強盗殺人の疑いで男を再逮捕する方針を固めた。詳細な犯行の経緯について捜査が進められている。",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBJRjRDUVlNYlBMWWVaZkhnX0ZiWEFkRUM4Z3dyMk5hS21VYkJlNHhCMkFnRkYxdG5ZQ0V6TmVJVGhGdnp4SGg3UGFxOC1iRTFwbUhGRUtzaWhtR2xYU0FFUmV4RGoyY1NIRUdXTEF4MGRXOGFDSEFhNmh5Y0NZdUk?oc=5"
+      "category": "政治",
+      "title": "与党「逆転可決」の構え 委員会軽視と野党批判―消費減税法案：時事ドットコム",
+      "summary": "消費減税法案をめぐり、与党側が国会での逆転可決の構えを見せています。野党側は審議を軽視しているとして強く反発し、国会運営を巡る攻防が続いています。",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5Ydk5FRUp0MklGUmxTV1RLdHlnVDNWOE54VVM3dV9UOUdGUk9LSkE1MDhEcGJJbDhFN3RaQjVhOG03SXdZbFRteVFRRUEtZFRYTHRtWFRIMElpZHhRWlJUTEdIbw?oc=5"
     },
     {
       "rank": 12,
       "origin_tab": "japan_news",
-      "category": "社会",
-      "title": "「なりすまし」で血縁ない子が出生 父がクリニックを提訴",
-      "summary": "生殖医療の現場において、なりすましによって血縁関係のない子どもが出生する事態が発生した。父親が医療ミスや管理体制の不備を問う形でクリニックを提訴している。",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1CckRwckdWckVDUXhrMWlDYXZyNFc0NjkyMmFRUmxUZGhnTWlUdmNsMnlhWmNBa09rTVV1WlgtU2VYeWtQWkJSYVZKUmIzdE9rbV9WdTRWY1hGUnp3a2Y4Q3p0bWVtWHlq?oc=5"
+      "category": "国際",
+      "title": "フーシ派 サウジ高層ビルに攻撃か",
+      "summary": "イエメンの反政府勢力フーシ派によるものとみられる攻撃が、サウジアラビアの高層ビルに対して行われた模様です。中東情勢のさらなる緊張が懸念されています。",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE52bXR5T1RmaDNIQ0Q1b01mTGJJZXZXWkNYVlFxQjNsTU1FVUFEcVlSYnRRanAwV1ZHZVYweFpaYWRwUklucXFBN3pfUTBsOEx4?oc=5"
     },
     {
       "rank": 13,
       "origin_tab": "japan_news",
-      "category": "国際",
-      "title": "【速報】墜落F16戦闘機、別の米軍機が誤って捕捉",
-      "summary": "墜落事故を起こしたF16戦闘機に関して、別の米軍機が誤って目標として捕捉していたことが明らかになった。フレンドリーファイヤ（味方撃ち）の可能性も含めて調査が行われている。",
-      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE45X2t3aVpaemh6aEFzcGh4LVdPLWhnMElwcE53US04clMzYlZFZ0R5akc4eVFjTmhPU3RnWDVPR09Sd2dwc1NwN3VCOA?oc=5"
+      "category": "社会",
+      "title": "｢放任されてきた｣と内部から疑問の声 松本市での私的訓練で自衛官死亡､幹部が明かす実態",
+      "summary": "長野県松本市での私的訓練中に自衛官が死亡した事故をめぐり、組織内のガバナンスや放任主義的な実態に対して内部から疑問の声が上がっています。",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBuZjNjdmJMSWlvTkVueU5qaGJxSGtDLTJZa25XWk1UOGxLMUZITWQtZGFLYzdHVVd5WVVtbnpMNm9pQ0Jobl9pdW1UUVFwR2ROMFRiWkZ0aDFYdHZ3TTdXOXFQeVkxRVFMX3FJNTlEaDQ?oc=5"
     },
     {
       "rank": 14,
-      "origin_tab": "global_news",
-      "category": "Politics",
-      "title": "ガディ・アイゼンコット氏、イスラエルでの新政権発足の準備ができていると表明",
-      "summary": "イスラエルの政治家ガディ・アイゼンコット氏が新政権を立ち上げる準備が整ったと表明した。ネタニヤフ政権の退陣が現実味を帯びる中、今後の政権運営の行方に注目が集まっている。",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOWlNFaG9jcmVPSnBPUXFXNlJ0aDVBajN2QnA4VUNGc1FxelNlZ0JYYlFJTXlXVW5yT0dMSlFFa3ZERUFhRWRpcXVkWnd0RjJ2TENuVUNDWVZ3cmF5OWR1ckVXZDQ3WjJRaTdZeFlXNkRQRTJ0UGtBaXBTN3NJMjFyYll3cjhOMnE0UXp3MFpDVWh1dGtxUndsTUFhVVc2V3JzbWpKX0xXYXZkZ3ZvRXFMMWFaZw?oc=5"
+      "origin_tab": "japan_news",
+      "category": "政治",
+      "title": "与党「逆転可決」の構え 委員会軽視と野党批判",
+      "summary": "国会における法案採決をめぐり、与野党間の対立が激化しています。委員会の審議プロセスを巡る与野党の主張の食い違いが浮き彫りになっています。",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5Ydk5FRUp0MklGUmxTV1RLdHlnVDNWOE54VVM3dV9UOUdGUk9LSkE1MDhEcGJJbDhFN3RaQjVhOG03SXdZbFRteVFRRUEtZFRYTHRtWFRIMElpZHhRWlJUTEdIbw?oc=5"
     },
     {
       "rank": 15,
-      "origin_tab": "global_news",
-      "category": "Politics",
-      "title": "チャック・シューマー氏の動向：民主党上院リーダーが2028年の引退計画を発表し演説",
-      "summary": "アメリカ上院の民主党トップであるチャック・シューマー氏が、2028年での政界引退計画を正式に発表した。その後の演説で今後の政治キャリアに対する決意を語っている。",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOV2lPSF9rcXN1dWYwRXprY2tQR2c2LTBvZkhpTzJXMGppQklTWmx1VFJjbDV0c05ZTHUyamdfd3JpcmgzNnRrc2ZmWUc1anEwVmdQMFlvQkRHNXU4MnNZSkF3b2hJcXRwV0hETUM3dk51NUo1WkwtZ1hnaU5WV0hSaHQwcjJ1MGs?oc=5"
+      "origin_tab": "japan_news",
+      "category": "社会",
+      "title": "ドイツの州で極右政権誕生 第2次世界大戦後初",
+      "summary": "ドイツ国内での政治動向として、戦後初めて極右政権が成立したことが国内外に大きな波紋を広げています。",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBjdndjT0lDWTFwWjVPcWRQS2lZWkpvc09WcWVFOG11SWIwbXpzX3lhY0RxX1NhU1o3STk1dVRvV05mVjR0a2Jlby1CdHRjSXN5YzFhUEJUSnowdHI3YTZCcmx6b0dIUTkwTkplOGRSdzV2UzUzV0JiZVNQMnd5MXM?oc=5"
     },
     {
       "rank": 16,
-      "origin_tab": "global_news",
-      "category": "Culture",
-      "title": "ダニエル・デイ・キム、ニューヨーク市地下鉄で暴行を受け死亡したシェフを哀悼",
-      "summary": "ニューヨーク市の地下鉄内でシェフが暴行を受けて死亡した事件を受け、俳優のダニエル・デイ・キム氏が哀悼の意を表明した。治安悪化や暴力事件に対する懸念が再び高まっている。",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQV3MwWnBVeUJPbXo5YmlOTXFDMk1IM2lhZVd1ZkZUSXU1S3dFVWs4OURwWE4wM0F1dkxjUkhWMGNxWkdFU2hmcF9rcmx2ZlhIUjhZZ1RSSDNXdGUyZkVyQ3VyV1FwN0FEU2RIT0xBWGxKcU94bUZVVUg3My0xOC1iT0tZNENUbDJ1b1pEb1BrZllRT2QxRzZmU0JsVVh6NFJjdDZScHJR?oc=5"
+      "origin_tab": "japan_news",
+      "category": "社会",
+      "title": "広島市歯科医院銃撃事件における警察の対応と現場規制の状況",
+      "summary": "広島市内の歯科医院で発生した銃撃事件を受け、警察が周辺の交通規制や聞き込みを行い、事件の全容解明に向けた捜査を本格化させています。"
     },
     {
       "rank": 17,
       "origin_tab": "global_news",
-      "category": "Conflict",
-      "title": "ピート・ヘグセス氏、兵士にニダル・ハサンの処刑をSNS投稿用に撮影するよう指示したとの報道",
-      "summary": "報道によると、ピート・ヘグセス氏が一部の兵士に対し、ニダル・ハサンの処刑をソーシャルメディア用の投稿目的で撮影するよう指示していたとされる。軍の倫理や情報管理をめぐる議論が広がっている。",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPZ0VRaVl4Nm1ZakhSQ1BLT1htSlhya0xNVXNXY2dOM3hCVlRqVjhNZVdXSXBIX3VEaFNDYmltNkpZM2RSaFJqbkwtdVNMUkdFLUEzVE5PLUhIcW1OaGl6YU81a0FfZHdlVno5Q2l1UmFFQ3ZaRWJqT0lsWTRMdFU5dmNLU3Bfb25pVVNVN1pYcmpHWDJta3RmajJMdVBQclU0dEl0QWIxTFp5UXVVQkpxN1puMjN3dHBZeEZOdmpseGRkZw?oc=5"
+      "category": "Politics",
+      "title": "AOCがなぜ大統領選ではなく上院選出馬を決断したのか",
+      "summary": "米国の有力政治家アレクサンドリア・オカシオ＝コルテス（AOC）氏が、大統領選ではなく上院議員選挙への出馬を決断した背景や政治的計算について報じています。",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNdFk1eXlHenJzYUFHUTRtSWczRnNOdk5HLTRTQTFtRWxUUXdTbURJSENEVk81U0RtT3VUOXVsRHZDWkpvdUJTNC04ZDJ1Q3k0enEycEtEQm5rM0lxbDNoYUJKTXRUTTFIUjYydkxfbHZ4VGM4a3dUVzExNkpBNzBXdmlQeU4zOVZBeFFaRHJHdw?oc=5"
     },
     {
       "rank": 18,
       "origin_tab": "global_news",
-      "category": "Conflict",
-      "title": "ホルムズ海峡近海で墜落した米軍戦闘機は友軍誤射による事故と判明",
-      "summary": "ホルムズ海峡付近で墜落したアメリカ軍の戦闘機について、事故の原因が友軍による誤射（フレンドリーファイヤ）であったことが確認された。中東地域での緊張が高まる中の偶発的事故として調査が進められている。",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5YWDlMeUNTNlhEMnFTRFpadTIxdDBTamdTSlUzck5UQWNJTnU1cUVReXhXdG4zR1l5c1FTS0ZiQnY5STFLSGwtdDdjUlIyRWh0a2lQS3ROX1Q4blk?oc=5"
+      "category": "Politics",
+      "title": "上院共和党、下院の予算強行採決に対抗する新たな繋ぎ予算案を発表",
+      "summary": "米上院共和党は、下院が主導する予算案の「ジャム（強行）」戦術を回避するため、新たな独自の一時資金拠出（パッチ）案を打ち出し、予算協議の行方が注目されています。",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNNUtvS1JkbkQ3OGdXQkFoM3M2QWJrY0ktQ0x2RzVBTXloTXpHYUJIejB0cUFWRWtfWFFxazVZdGU5Tl82UmtzUGNYNEVVNjh6a2oyb0lRR29Yb1ItSWVRZmR6enlxaldQaUhzeV9tLWZRdnhQS0tSOUF6bHM4ZVdsZnFmTTkxZnJESWZyZktmMllnRThxZW94NjlLT3hZbGhEeUlwY0s5WnJsOFpobVNpZjJpWGdqb2JXWl80?oc=5"
     },
     {
       "rank": 19,
       "origin_tab": "global_news",
-      "category": "Politics",
-      "title": "ガディ・アイゼンコット氏、イスラエルでの新政権発足に向けた意欲を表明",
-      "summary": "イスラエル国内で次期政権の枠組みをめぐる動きが加速している。アイゼンコット氏が新政権樹立へ向けた準備ができていると述べ、政界のパワーバランスに変化が生じている。",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOWlNFaG9jcmVPSnBPUXFXNlJ0aDVBajN2QnA4VUNGc1FxelNlZ0JYYlFJTXlXVW5yT0dMSlFFa3ZERUFhRWRpcXVkWnd0RjJ2TENuVUNDWVZ3cmF5OWR1ckVXZDQ3WjJRaTdZeFlXNkRQRTJ0UGtBaXBTN3NJMjFyYll3cjhOMnE0UXp3MFpDVWh1dGtxUndsTUFhVVc2V3JzbWpKX0xXYXZkZ3ZvRXFMMWFaZw?oc=5"
+      "category": "Economy",
+      "title": "ベッセント米財務長官候補、石油輸送を狙った新制裁によりイラン経済が崩壊しつつあると指摘",
+      "summary": "イランの石油輸送を標的とした新たな経済制裁が発動される中、イラン経済が深刻な崩壊の危機に直面していると米財務当局が言及しました。",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQUzU1QkpLWmhfNFNMSUl3QXhOdktjNHVWX2ZqZ3BlQmFxM3VzX3FQellUTWpaalJTZFoxcE4tR1Y5M3pGVTNDYmZXbkxOLXE0RUY3cTJLZWNoVHJBYko1dnJvMlBvOVVPWWNWTDlDc2ZlS0lPRXBiQ1o0T2RuQ3JhY1lqSlMwaXBwa2tJUg?oc=5"
     },
     {
       "rank": 20,
       "origin_tab": "global_news",
       "category": "Politics",
-      "title": "米上院民主党リーダーのチャック・シューマー氏、2028年での引退を表明",
-      "summary": "アメリカ議会の重鎮であるチャック・シューマー上院議員が、2028年の任期満了に伴う政界引退の意向を明らかにした。今後の党内リーダーシップの継承に向けた動きが注目される。",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOV2lPSF9rcXN1dWYwRXprY2tQR2c2LTBvZkhpTzJXMGppQklTWmx1VFJjbDV0c05ZTHUyamdfd3JpcmgzNnRrc2ZmWUc1anEwVmdQMFlvQkRHNXU4MnNZSkF3b2hJcXRwV0hETUM3dk51NUo1WkwtZ1hnaU5WV0hSaHQwcjJ1MGs?oc=5"
+      "title": "連邦最高裁、別の連邦投票権法の解体へ向かう動きを見せる",
+      "summary": "米連邦最高裁判所が、投票権に関する法律に対してさらなる見直しや制限を加える方向へ進んでおり、今後の選挙制度に大きな影響を与える可能性があります。",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOWk4xVU4zY1NPMDNWejg2cEV0eUtGTUlYVjlyT1ZpZHNDaXQxdXI0bWFRZ0tyVE1pcC03ZWRDVXhyY24zUnc1R01Vd2t4bDNFcWQ3NzJNcXh5cFpDUzBuUTl1MVYwT1M3SHJXdWhUMEZzeXF2RWxCWC04ZjJ3TmNSbi1SQlo2bnZQc0hOS3FxM2ZraTBjMlFqSC1JbU41Z3dhdGl1dUF4YVFyMWZ2cXNxUnVjVVEtVTZiWEFpVldRZUtKUVlpNGc?oc=5"
     }
   ]
 };
