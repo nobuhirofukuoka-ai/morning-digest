@@ -1,47 +1,47 @@
 window.DIGEST_DATA = {
-  "issue_date": "2026/12/19",
-  "generated_at": "2026-12-18T23:59:03.010Z",
+  "issue_date": "2026/12/20",
+  "generated_at": "2026-12-19T23:38:00.411Z",
   "latest_research": [
     {
       "id": "r001",
       "category": "Athletic Training / ACL Prevention",
-      "title": "思春期バレーボール選手における神経筋トレーニングの二重のメリット：膝の怪我予防とアスレチックパフォーマンスの共通基盤",
+      "title": "バレーボール選手における神経筋トレーニングの二重の恩恵：膝の怪我予防と競技パフォーマンスの共通メカニズム",
       "source": "Frontiers",
       "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNaDhRNEEweVdjdjdHRW9tLTFqeEU4RDVlWjhLdGpnekxJek00QXJZdTliZnRyQ0hrQVQyQklJUUlpa2syZFo4SVBlYVJDcTM2ZHFKQWI3LUk3TjhqWXlfVHMzS1dES1hwUkJvV2JoNmRmSEpRQ0dzWXQtY1FpODFYRU1aTm9Qa3h5NFJRb0VjU1RacFNfTlVQUmdCdEd4cmhGQTg3WA?oc=5",
-      "abstract": "思春期のバレーボール選手を対象に、神経筋トレーニングが膝の障害予防と競技パフォーマンス向上に果たす役割を体系的にレビューした。両者は共通のメカニズム的基盤を共有しており、怪我を防ぎながらパフォーマンスを高める効果が確認された。",
-      "insight": "日々のウォームアップに神経筋トレーニングを取り入れることで、傷害予防とパフォーマンス向上の両立を図りましょう。",
+      "abstract": "思春期のバレーボール選手を対象に、神経筋トレーニングが膝の怪我予防とアスレティックパフォーマンスの向上に果たす役割を体系的にレビューした。両者は共通のメカニズム的基盤を持つことが示された。",
+      "insight": "ケガ予防とパフォーマンス向上を切り離さず、統合した神経筋トレーニングプログラムとして日々の練習に組み込むことが重要である。",
       "published_at": "2026-05-04T11:36:16.000Z"
     },
     {
       "id": "r002",
       "category": "Biomechanics / Exercise Science",
-      "title": "トレイルランニングのバイオメカニクス科学",
-      "source": "Trail Runner Magazine",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOaTk4LW5tVWdqSjIyNElpSmc0LVowaXVZUUFCTnhkVHlSam0zOE5oVUdhc2thR1lVQnI3d3RXQVppcHVFUk01cFlyN1NpUUZtTHI2ZFJrcURULU9EQVRwcUd0LVN2SUZBcU1FdXhWYzgtV0doOG9uRW5OV1lBa2RFclJMaUhobW9qeUE?oc=5",
-      "abstract": "トレイルランニング特有の複雑な地形における下肢の動きや着地の力学的特性を科学的に分析した。不整地での効率的な推進力を生み出すための身体の使い方と負担軽減のメカニズムを解説している。",
-      "insight": "不整地を走る際は、足裏の接地感覚を高め、過度なブレーキングを避けるフォームを意識することが重要です。",
-      "published_at": "2026-08-20T07:00:00.000Z"
+      "title": "トップランナーに学ぶ：より速く効率的に走るための4つのシンプルな調整",
+      "source": "Runner's World",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPY2s1R0o0d0ZEX254akVyUnZjRDlEX1FaQjBsMTdMWDFFOU5LRV9SakVQUTRwUnpqcjFwcEcwZ3FhOVB6SVJ1OTFBS0FzY2g2VFJLS0tORmoxT1dnMEFZcWtQVWprcW0zUTNYTENOVlR6elhlUlg1TXpiaktSeGdqbU9PcUZhNTU2VWNN?oc=5",
+      "pubDate": "Tue, 11 Aug 2026 07:00:00 GMT",
+      "abstract": "エリートランナーに見られる効率的で力みのない走りの特徴を分析し、ランナーが実践できる4つの具体的なフォーム修正方法を提示している。",
+      "insight": "日々のランニングフォーム改善のチェックリストとして活用し、エネルギーロスの少ない効率的な走法を身につけよう。",
+      "published_at": "2026-08-11T07:00:00.000Z"
     },
     {
       "id": "r003",
       "category": "Sports Medicine / Orthopedics",
-      "title": "ペプチド：医師が解説するメリット、リスク、およびFDAの懸念事項",
+      "title": "ペプチド：医師が解説する効果、リスク、そしてFDAの懸念",
       "source": "UCHealth",
       "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1HQjg3ejNxRFdxckdEWXhDbHQ3b2Z3dEMyZ3JHbWx5YVpSS2xpUlFYYjhVcTJHSUllRFRFSzJzX1p1VVMxLXNKdjNQT1N4eHR6RlZtNjFma1JBVTJGNEh0eGZnQklqM1k4R19pMWlZS3JjcmZsMVR5dGF0ZGQ?oc=5",
-      "pubDate": "2026-07-24T07:00:00.000Z",
-      "abstract": "スポーツ界や医療分野で注目を集めるペプチド製剤について、その期待される効果と潜在的な健康リスク、規制当局の見解をまとめた。安全性に関する科学的根拠の重要性を強調している。",
-      "insight": "サプリメントやペプチドの使用に際しては、アンチ・ドーピング規則や健康リスクを十分に確認する必要があります。",
+      "abstract": "スポーツ医療やリカバリーの領域で注目を集めるペプチドについて、その医学的効果と潜在的な健康リスク、規制当局の視点から解説している。",
+      "insight": "リカバリー目的でのサプリメントやペプチドの使用においては、安全性と法規制の動向を慎重に評価する必要がある。",
       "published_at": "2026-07-24T07:00:00.000Z"
     },
     {
       "id": "r004",
       "category": "Rehabilitation / Physical Therapy",
-      "title": "急性ハムストリング筋損傷アスリートにおけるリハビリ介入の効果と復帰までの期間・再受傷率",
-      "source": "Nature",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1iYVAxSTRnN05zRUd5U3ZNem1WOGQtTG1LSmU4T3B3cWJ1dVlRY3VIcXoxTlQ1b3d5djQ5dWJJeVlxdHdRcHBYY3RJQWRaSW9Mc0E2Yzl0MHQwWWtVc3ZB?oc=5",
-      "abstract": "急性ハムストリング肉離れを起こしたアスリートを対象に、特定のリハビリテーション介入が競技復帰までの時間と再受傷率に与える影響を検証した。段階的な負荷調整が再発防止に効果的であることが示された。",
-      "insight": "復帰の判断は単なる受傷からの経過時間ではなく、筋力と機能的テストのクリアを基準に慎重に行いましょう。",
-      "published_at": "2026-10-05T07:00:00.000Z"
+      "title": "前十字靭帯再建術後におけるスポーツ復帰評価：82例の連続症例の分析",
+      "source": "Frontiers",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOMVhxT0d3R0hSdzZfWm5KakxBYUdiNl9xVFdCdHVuSnp3QmVhTGRQeTBBOTE0WGppLVhQcHlScWcxWDE4SGlIanhDU0tpQ0RrSF8zV3NqLWJncjRQTTRjeGgzbnB6WG5JVTh2Y0tUWXQzWFNUamNWUm05dE90UWJqd0JROWhLT0hISS1xQkt6MkxDVzljVDEyMUVydGVaeVk2ckgzZQ?oc=5",
+      "abstract": "前十字靭帯（ACL）再建術を受けた82名の連続症例を対象に、スポーツ復帰に向けた機能評価の妥当性と結果を検証した。",
+      "insight": "客観的なストレングスおよび動作評価を復帰基準に組み込むことで、再受傷リスクを最小限に抑えることができる。",
+      "published_at": "2026-09-14T09:30:22.000Z"
     },
     {
       "id": "r005",
@@ -49,42 +49,39 @@ window.DIGEST_DATA = {
       "title": "アスリートの疼痛管理における西洋医学的鍼治療の技術：システマティックレビューとメタ分析",
       "source": "Frontiers",
       "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNQkRoT05aLS1kYXNsSzlTUGRFLW5wbXpWSGZoRUFyOEs0VDRIaVFGVG1CSjg4WkZJTG9IeFZjckZxaVcwMjk5eGdrNm9jMkk4Y3ZIY0pGcWpULUVhWERjOW9OejJFZHpXT0VfbGN4WkNXZUNsVGtNTzdOM0JIYzhJSnkzbjlDdlV6NlpFYlJn?oc=5",
-      "pubDate": "2026-02-03T18:00:13.000Z",
-      "abstract": "アスリートの痛み管理に対する西洋医学的鍼治療のエビデンスを体系的に評価した。複数の研究データを統合し、鎮痛効果やコンディショニング向上における有用性を検証している。",
-      "insight": "従来の理学療法に加え、補助的な疼痛コントロール手段として鍼治療を統合するアプローチが有効です。",
+      "abstract": "アスリートの痛みの管理に対する西洋医学的な鍼治療の効果を検証するため、複数の研究を統合してシステマティックレビューとメタ分析を実施した。",
+      "insight": "保存療法やリハビリテーションの補助として鍼治療を取り入れることで、鎮痛効果と早期の機能回復が期待できる。",
       "published_at": "2026-02-03T18:00:13.000Z"
     },
     {
       "id": "r006",
       "category": "Nutrition / Supplements / Recovery",
-      "title": "高タンパク質食と腎結石のリスク",
-      "source": "Medscape",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQOEVoTk03S2s4X0JyNkF0ZHFkRmk0YWN2TjJVYy1CY3pkUkxVaEV1Q195Y3l4UDNIaENESU1qVUwwQVpYcTIzajhMRHlsT3pwbWtiNUU3TVlRWXVmS2Z4MVZaRjRNVXVaRjFDZk1HekxFc20zbzlHVm5JMFlGOXA4eVU1RnVOd1FtSDd5a1hqTDJQc3FP?oc=5",
-      "pubDate": "2026-12-17T11:47:49.000Z",
-      "abstract": "アスリートやトレーニーの間で一般的な高タンパク質食が、腎結石のリスクに与える影響について医学的観点から解説した。水分摂取の重要性と栄養バランスの必要性が強調されている。",
-      "insight": "タンパク質を多く摂取する際は、十分な水分補給と合わせて、腎臓への負担に配慮した食事管理を心がけましょう。",
-      "published_at": "2026-12-17T11:47:49.000Z"
+      "title": "冬季の健康維持に最適なサプリメント：クレアチン、カフェイン、ジェル、L-カルニチンのガイド",
+      "source": "220 Triathlon",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOYnZNT09QOUpPdlR2dGNSUURGbjkxQU1sNlZQRnVLdTlvZ2swcnF6S2dMUWdNeFRsYXFhZUtMTTg0cnZycVFzam5vTm1PNFJISzkzY3dxRkRvSTQzWWN1MnU2LWlsZkl4a0VTdTJ4VXZ1UXBvMnpRRGtUUW5JWG9BSUp4UTJjNVpPRWpEMg?oc=5",
+      "abstract": "冬期トレーニング期におけるコンディショニングと健康維持を目的として、クレアチンやカフェインなどの主要なサプリメントの効果的な活用法を解説した。",
+      "insight": "冬季の運動パフォーマンス維持には、科学的根拠に基づいたサプリメントの適切な摂取タイミングの管理が重要である。",
+      "published_at": "2026-12-08T08:00:00.000Z"
     },
     {
       "id": "r007",
       "category": "Pediatric Exercise / Youth Development",
-      "title": "若年アスリートにおける横紋筋融解症：親が無視してはならない警告サイン",
+      "title": "若年アスリートの横紋筋融解症：親が無視してはならない警告サイン",
       "source": "Children's Health Hub",
       "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1ndlZ2cG1sMFVTN3A2RnhpajQzOVBkbUt2elZNX3E3RnhVeWY0WDNNS1NRdTJlZjR5MzlKeXllUk15VTFtYVdLbVpuVHF5b05JbUFoZUdGbjRocXljc05jRGgwbl9VUkwy?oc=5",
-      "pubDate": "2026-11-11T08:00:00.000Z",
-      "abstract": "過度な運動によって引き起こされる若年アスリートの横紋筋融解症に焦点を当て、初期症状や予防策を解説した。保護者やコーチが早期に気づくべき重要な兆候をまとめている。",
-      "insight": "激しいトレーニング後の極端な筋肉痛や尿の色・量の変化が見られた場合は、速やかに運動を中止させ医療機関を受診させましょう。",
+      "pubDate": "Wed, 11 Nov 2026 08:00:00 GMT",
+      "abstract": "過度な運動や環境要因によって若年アスリートに発症する横紋筋融解症について、初期症状や保護者・指導者が注意すべきリスクサインをまとめた。",
+      "insight": "ユース年代の指導においては、過剰な負荷を避けるとともに、水分補給や熱中症・疲労の兆候を早期に察知することが不可欠である。",
       "published_at": "2026-11-11T08:00:00.000Z"
     },
     {
       "id": "r008",
       "category": "Sleep Science / Mental Performance",
-      "title": "アスリートと睡眠：睡眠がアスレチックパフォーマンスに与える影響",
+      "title": "アスリートと睡眠：睡眠が競技パフォーマンスに与える影響",
       "source": "Sleep Foundation",
       "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQODQydjRaaGJOdERraVljNk5QV010dGZrc0JPYWkxdkpXRnVaenBib2FPVEpISXFkQUhSZHZhakZaS1A4d1M2VVJubHRaSU9iZUhTeklncmFXN3ZJYnRkUWR2N0JEbVVIRHZpTFFVWmlNOS1vY1FzMlN6dXJMQ0pvYzAxMGRlUGs?oc=5",
-      "pubDate": "2026-09-15T07:00:00.000Z",
-      "abstract": "睡眠の質と量がスポーツのパフォーマンスや回復過程に及ぼす影響についてまとめた。慢性的な睡眠不足が怪我のリスクを高め、認知機能を低下させるメカニズムに言及している。",
-      "insight": "トレーニング計画と同様に睡眠スケジュールを管理し、質の高い休息を確保することがパフォーマンス向上の鍵となります。",
+      "abstract": "睡眠の質と量がアスリートの身体的・精神的パフォーマンスに及ぼす影響を科学的知見に基づいて解説し、最適な休養の取り方を紹介している。",
+      "insight": "トレーニング計画と同様に睡眠スケジュールを管理することが、疲労回復とパフォーマンス最大化の鍵となる。",
       "published_at": "2026-09-15T07:00:00.000Z"
     }
   ],
@@ -92,74 +89,74 @@ window.DIGEST_DATA = {
     {
       "id": "j001",
       "category": "社会",
-      "source": "読売新聞",
-      "title": "北海道・別海町で震度５強、北海道から千葉県にかけ「後発地震注意情報」…I「特別な備え」求める",
-      "summary": "北海道別海町で震度5強を観測する地震が発生し、北海道から千葉県にかけて「後発地震注意情報」が発表された。政府や自治体は住民に対して特別な備えを呼びかけている。",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1kdzUwdXYzLUtxOVRPcEpKTVdWUXd1aG1fM3BUUU5LSFJvdGhJQjBkZXZGWW10TTZfc0lBRGdNeS0tZ21Haml2Sm1YZUdnM3VrUmF0a2hQVlhmY0g4ZGh0Y09weGdzUQ?oc=5",
-      "published_at": "2026-12-18T15:52:00.000Z"
+      "source": "産経ニュース",
+      "title": "女性が車の下敷きになり死亡 女児はマンホールに転落か 39歳男を逮捕、大阪・岸和田",
+      "summary": "大阪府岸和田市で女性が車の下敷きになって死亡し、近くで女児がマンホールに転落したとみられる事故が発生した。警察は39歳の男を逮捕し、詳しい経緯を調べている。",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE0tUHVjRGxvaGFCX0ZJUFFTNkNaaUlNRnYwOHFxejVpbDRtVExHdk5GRlh1UjF4SG9wc3VBcWtaYWh0Wktyal9fNlJwQWhzOEtlTUQ3UkZMVi13N1dxdUlaN252Y1cwQTRmdFZyNTU3YzU2bDlDYkE?oc=5",
+      "published_at": "2026-12-19T12:02:55.000Z"
     },
     {
       "id": "j002",
       "category": "社会",
-      "source": "FNNプライムオンライン",
-      "title": "「タトゥーがすごく入っていて目立つ風貌」陸自OBで「私的訓練」主催の阿部亮容疑者 逮捕の5人が昼夜問わず交代で暴行か、動画も押収",
-      "summary": "陸自OBが主催する私的訓練に関連し、暴行容疑で関係者5人が逮捕された。昼夜問わず交代で暴行が行われていた疑いがあり、警察が動画を押収して捜査を進めている。",
-      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE4tMkhUUjNLN010cTRGcmxLQjlVNWpGMmR2eXlyRjY3LVEtZDB5Wnd2Q1B3RjRBeDNncWdZU3AwcjVzQldUbUxVcm5XM3lHQQ?oc=5",
-      "published_at": "2026-12-18T11:40:00.000Z"
+      "source": "NHKニュース",
+      "title": "雪 首都圏の鉄道など交通機関に影響 高速道路は予防的通行止め",
+      "summary": "降雪の影響により、首都圏の鉄道や交通機関に遅れなどの乱れが生じている。高速道路では安全確保のため予防的な通行止めが実施され、通勤や移動に影響が出ている。",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBicHR4cUVrSVpHTkdxTm1keV93bHpyVF9GYVYtYlBjeVBiUURmRXN2T1Zsdi1wTGYzYm5sSFB3X1NIdHg0eVM4S0pIaDJOMXhuZVUtVkFVMTFaLWtPNWpJ?oc=5",
+      "published_at": "2026-12-19T19:46:24.000Z"
     },
     {
       "id": "j003",
-      "category": "政治",
-      "source": "Yahoo!ニュース",
-      "title": "トランプ政権「侵略を抑止する高市総理の取り組みを支持」と表明 日本の安保3文書改定",
-      "summary": "米国トランプ政権は、日本の安保3文書改定に関連し、高市総理による侵略を抑止するための取り組みを支持する旨を表明した。",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE0tOWZfVmh1ZHVOb1RxNUxudUlUMkdrcWlsM0VjT2R4Z2NPckdWQzZ6aGhCMmtFdHdkM1VsWThJYUxPUXhjc1JTTDhXd2dKSFNNX1lGaEYyZl9TTkZSMy1mVmtsV1lFclVCbzJHUXhDQk5wUmNyLXRBMjZ5aEJGeWc?oc=5",
-      "published_at": "2026-12-18T17:14:56.000Z"
+      "category": "社会",
+      "source": "読売新聞",
+      "title": "復興団地６割に津波や土砂の災害リスク…能登半島に平地少なく、かさ上げ地に建設し安全対策",
+      "summary": "能登半島の復興団地の約6割に津波や土砂災害のリスクが存在することが判明した。平地が少ない地形的制約の中、かさ上げ地などを活用して安全対策が講じられている。",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBESlBkbDVtdmRoNEZGdUg3RlVZNUN2V0N6M0QwdjRvLTZSOFZNZkd4UlVTVDFidTdTSjYtY1lBOTBTckhUd0hKNnIxWDVSMmxkU3dRU2RibEsyemdWckdQWmZzaDdKZw?oc=5",
+      "published_at": "2026-12-19T20:00:00.000Z"
     },
     {
       "id": "j004",
-      "category": "環境・気候",
-      "source": "NHKニュース",
-      "title": "あす～あさってにかけて関東甲信山沿い大雪 東京23区も積雪か",
-      "summary": "関東甲信の山沿いを中心に、あすからあさってにかけて大雪となる予報が出ている。東京23区でも積雪となる可能性があるため、交通機関への影響などに警戒が呼びかけられている。",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBhQ3pjUFRXb1E5aDV6emxmV3Vhb19rWE55WTdfMHdqMlc3NjJqUEVrZTl2UWdSaWZqUVkyNHZicFpyMXhVUzMyc3I0VmR1UDVPZVhXOEtIV3RUcFIzYnFV?oc=5",
-      "published_at": "2026-12-18T22:00:48.000Z"
+      "category": "政治",
+      "source": "FNNプライムオンライン",
+      "title": "自衛隊“私的訓練”での隊員死亡 「小泉大臣には踏みとどまって改革を」元防衛大臣の稲田朋美氏 自身もPKO日報問題で辞任",
+      "summary": "自衛隊の私的訓練での隊員死亡事故を受け、元防衛相の稲田朋美氏が小泉防衛相に対して組織改革の継続を求めた。過去の自身の辞任劇に触れつつ改革の必要性を訴えている。",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE02eXhVdVFXN19JRkE1WUp6SE1saE0taDJ3STRVRW5mZDMtQXpwd1dZREFLazJoQ3dGaGFSakVfUTFXMWpfR0xJaWpXTWpqZw?oc=5",
+      "published_at": "2026-12-19T13:53:00.000Z"
     },
     {
       "id": "j005",
-      "category": "政治",
-      "source": "BBC",
-      "title": "「エプスティーン資料」追加公開法が成立、トランプ氏の拒否権覆す　米議会",
-      "summary": "米議会は、トランプ大統領の拒否権を覆し、「エプスティーン資料」の追加公開を求める法案を可決・成立させた。",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9ONjFTb3VRRDRuWnUzZ3o5a1M5UkMxbzJGMmNXVnF2eVR4T3NQM2ZaajZWN2tRZ2U1emt0LVFrNnVjLTlyeE9wRGJ6NHhBZk1CMXhTd1d5ZGlURWZ4aDJFNtIBZkFVX3lxTE9qU0RyM25HNkw1Z09IREtiOTRMOFppV3BpU0VmckJOVU1wa0dNaENvNnRZSjZ5Mm5ZQm5IVlMwZXBXZ0NFMGk3V3FnaHI2cXN2X1UxZHNjckVEcVlpLWYwSFVGUF9uUQ?oc=5",
-      "published_at": "2026-12-18T05:58:39.000Z"
+      "category": "社会",
+      "source": "Yahoo!ニュース",
+      "title": "地震続発の恐れ 調査委「注意を」",
+      "summary": "相次ぐ地震の発生を受け、地震調査委員会が今後の活動に対する警戒と注意を呼びかけている。専門家は引き続き揺れに対する備えを行うよう促している。",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9UQ3k1UGJ2bXc3WWt0MDJaV2FyX3R5SGQ0S2lFQzU0cDFiMXVsZUpUeEFxalNyQ1VmNWQtSDJCVjZ5MTZWOU94T3JyYi04Vkhx?oc=5",
+      "published_at": "2026-12-19T13:53:56.000Z"
     },
     {
       "id": "j006",
-      "category": "経済",
-      "source": "読売新聞",
-      "title": "北海道・別海町で震度５強、北海道から千葉県にかけ「後発地震注意情報」…「特別な備え」求める",
-      "summary": "地震の発生とそれに伴う後発地震注意情報の発令により、北海道から東日本の広範囲で経済活動やインフラへの警戒感が高まっている。",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1kdzUwdXYzLUtxOVRPcEpKTVdWUXd1aG1fM3BUUU5LSFJvdGhJQjBkZXZGWW10TTZfc0lBRGdNeS0tZ21Haml2Sm1YZUdnM3VrUmF0a2hQVlhmY0g4ZGh0Y09weGdzUQ?oc=5",
-      "published_at": "2026-12-18T15:52:00.000Z"
+      "category": "社会",
+      "source": "産経ニュース",
+      "title": "女性が車の下敷きになり死亡 女児はマンホールに転落か 39歳男を逮捕、大阪・岸和田",
+      "summary": "大阪府岸和田市における重大な人的被害を伴う事故について、警察が捜査の進展と容疑者の逮捕を発表した。",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE0tUHVjRGxvaGFCX0ZJUFFTNkNaaUlNRnYwOHFxejVpbDRtVExHdk5GRlh1UjF4SG9wc3VBcWtaYWh0Wktyal9fNlJwQWhzOEtlTUQ3UkZMVi13N1dxdUlaN252Y1cwQTRmdFZyNTU3YzU2bDlDYkE?oc=5",
+      "published_at": "2026-12-19T12:02:55.000Z"
     },
     {
       "id": "j007",
       "category": "社会",
       "source": "NHKニュース",
-      "title": "あす～あさってにかけて関東甲信山沿い大雪 東京23区も積雪か",
-      "summary": "週末に予想される大雪に向けて、首都圏のインフラ各社や自治体が除雪体制の準備を進めるなど、社会的な警戒体制が強化されている。",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBhQ3pjUFRXb1E5aDV6emxmV3Vhb19rWE55WTdfMHdqMlc3NjJqUEVrZTl2UWdSaWZqUVkyNHZicFpyMXhVUzMyc3I0VmR1UDVPZVhXOEtIV3RUcFIzYnFV?oc=5",
-      "published_at": "2026-12-18T22:00:48.000Z"
+      "title": "雪 首都圏の鉄道など交通機関に影響 高速道路は予防的通行止め",
+      "summary": "降雪による交通網への影響が広がり、鉄道の遅延や高速道路の予防的通行止めなど、利用者の足に大きな混乱が生じている。",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBicHR4cUVrSVpHTkdxTm1keV93bHpyVF9GYVYtYlBjeVBiUURmRXN2T1Zsdi1wTGYzYm5sSFB3X1NIdHg0eVM4S0pIaDJOMXhuZVUtVkFVMTFaLWtPNWpJ?oc=5",
+      "published_at": "2026-12-19T19:46:24.000Z"
     },
     {
       "id": "j008",
-      "category": "国際",
-      "source": "Yahoo!ニュース",
-      "title": "トランプ政権「侵略を抑止する高市総理の取り組みを支持」と表明 日本の安保3文書改定",
-      "summary": "日米安全保障体制の強化に向け、トランプ政権が日本の防衛政策の改定を支持する姿勢を示し、外交・安全保障上の大きなトピックとなっている。",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE0tOWZfVmh1ZHVOb1RxNUxudUlUMkdrcWlsM0VjT2R4Z2NPckdWQzZ6aGhCMmtFdHdkM1VsWThJYUxPUXhjc1JTTDhXd2dKSFNNX1lGaEYyZl9TTkZSMy1mVmtsV1lFclVCbzJHUXhDQk5wUmNyLXRBMjZ5aEJGeWc?oc=5",
-      "published_at": "2026-12-18T17:14:56.000Z"
+      "category": "社会",
+      "source": "読売新聞",
+      "title": "復興団地６割に津波や土砂の災害リスク…能登半島に平地少なく、かさ上げ地に建設し安全対策",
+      "summary": "能登半島の復興住宅建設における立地環境と、自然災害リスクに対する安全性確保に向けたインフラ整備の現状が報じられている。",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBESlBkbDVtdmRoNEZGdUg3RlVZNUN2V0N6M0QwdjRvLTZSOFZNZkd4UlVTVDFidTdTSjYtY1lBOTBTckhUd0hKNnIxWDVSMmxkU3dRU2RibEsyemdWckdQWmZzaDdKZw?oc=5",
+      "published_at": "2026-12-19T20:00:00.000Z"
     }
   ],
   "global_news": [
@@ -167,81 +164,81 @@ window.DIGEST_DATA = {
       "id": "g001",
       "category": "Politics",
       "region": "US",
-      "source": "ABC7 New York",
-      "title": "ルイージ・マンジオーネの量刑言い渡しライブ速報：裁判所がマンジオーネに懲役35年を言い渡し",
-      "summary": "注目を集めていた裁判で、裁判所は被告ルイージ・マンジオーネに対して懲役35年の実刑判決を下した。",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQWmtzM01JSFp4dHJwZ0xvYUoyRExvSTFqLUFtNGFHWjBURFNKNHpoM0hXYmxXVmZsc0l1T1ZuNTkwV2JmRWFmRDVQTUhsNlNmX3N6czNEa0h5Y25JNlAzZ3Z3d3JBSHdycHhaTFhUUmhtTGpRQUlNUlBpRjBfVHZzY2ZtV2psMWJEanRTLUt2aGlnVC1T?oc=5",
-      "published_at": "2026-12-18T23:28:00.000Z"
+      "source": "The Independent",
+      "title": "JD・バンス氏、ターニング・ポイントの演説で野次を飛ばす群衆に向かって「自分でステージに上がって話せ」と一喝",
+      "summary": "JD・バンス氏が政治集会の演説中、会場からの激しい野次に対して直接反論し、議論を呼んでいる。",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQZ25nenVsZVNhZzl0M3ROeWw4Q0hIVVZCV0VHVmtrZmZmREI4TlBrR3k0OWUtTENEY0Z0MU8zbVlxZzZEVk1NLWl5T3VLeXhTUE45OFdGNHNsaFhfdzMzelVUSUVUbnFlYjRTUm5ZYWVNcWxYTDk4dVhYc2ZDbktYcmV1eU80MG9LbTJ6NVVlM3phX3Jra3RTVEdZb3l6bVEtNlpMRnV6OUNoSmgtZzZoQzB6bXFJZWtf?oc=5",
+      "published_at": "2026-12-19T20:18:00.000Z"
     },
     {
       "id": "g002",
       "category": "Climate",
       "region": "US",
-      "source": "NBC News",
-      "title": "ホリデー週の嵐について知っておくべき5つのこと",
-      "summary": "ホリデーシーズンを直撃する大型の嵐について、全米に影響を及ぼす気象予報や警戒すべきポイントを5つにまとめて報じている。",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOVnpZeTdLcmxVZ1FNMGFHbXRRUkxocFpmNDlwTWJvTzBZUUx2Q1pSd0g3elFqdVVURUZMdllaSFd0d3YtZUhCQ0xna1U2eUZlbUw5SGxSMVpidHJmRkc0a3JYZFFjMjR1RVRaN1h3MEZRbkM5YnV1MEdCclo3cGs3QVh5ajdyS3RYaWo2UHVWSGxmMFVNYnBrSHNxRQ?oc=5",
-      "published_at": "2026-12-18T18:02:19.000Z"
+      "source": "NPR",
+      "title": "嵐がホリデーシーズンの移動に脅威、運輸省は「忍耐を持って移動を」と呼びかけ",
+      "summary": "全米で悪天候や嵐が予想される中、交通当局（DOT）はホリデーシーズンの旅行者に対して十分な時間と忍耐を持つよう注意喚起を行っている。",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxORDREZ0hJQ0JjOFFtWjhOeE5Jd19FYW5yR2k0ZVdIY0ZTMGFYU0FpSFNhOEhJdVpiNl9xTWRjLXlGWUJQOV9YbnE2NDBBZVNYanI3bXlaSU5zY1ZoV3J5cWM2RFdUUzZLRUhRRlVFcjVER3BPWkVGcWVHZFoxTEYxUg?oc=5",
+      "published_at": "2026-12-19T22:31:42.000Z"
     },
     {
       "id": "g003",
-      "category": "General",
-      "region": "Canada",
-      "source": "WMUR",
-      "title": "カナダで放棄されたニューハンプシャー州の飛行機、パイロットの行方は依然として謎に包まれる",
-      "summary": "カナダ国内でニューハンプシャー州登録の放置された小型機が発見された。操縦していたパイロットの行方は依然として不明であり、捜索が続いている。",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE55ZUdqcWhsRjZUNWQ5UkNXOW4wYjdrNDlaSENjSzc1Tk5hS3hYRTNvNFpKSDVDeFdHX1UzSU5wTG9MdUNWUjFRSlB1dHJDRkl4YUFzb2ljUUtQSzBzd0g0UVpWY2o2d0JsOEpoaG9BSQ?oc=5",
-      "published_at": "2026-12-18T20:09:00.000Z"
+      "category": "Politics",
+      "region": "US",
+      "source": "WSJ",
+      "title": "ルビオ氏、ソマリア難民を強制送還の標的に設定",
+      "summary": "ルビオ氏がソマリアからの難民を対象とした強制送還政策を打ち出し、移民政策を巡る議論がさらに激化している。",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPVXRXRTN3ZU9SWTgyNEJmcTQ0bkZaSVMzbzJWeGNYN1dJaklXNUdCcXRDNm81endaM01rbHNOZUd6Q2pLaDRpQ1hiM1JsOFp4Zk9rN3daaFVDczAteW56Q1hRRGZrT1NBMXpNNkZYc2hqM3p1WlNPVWhkeW5sanUwcDVNUElTMnJqUF93UmZDT0hPZlpn?oc=5",
+      "published_at": "2026-12-19T17:43:00.000Z"
     },
     {
       "id": "g004",
-      "category": "Culture",
-      "region": "US",
+      "category": "Conflict",
+      "region": "Europe",
       "source": "The New York Times",
-      "title": "家族や関係者がリャンの葬儀で「我々はジャッキーだ」と表明",
-      "summary": "故リャンの葬儀が執り行われ、参列した家族や関係者らが「我々はジャッキーだ」と声を大にして故人を追悼し、連帯を示した。",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE16QnRTLXVudDdEeXdSSkpMZ0x0RlNqWE9QWkZ1X2VYSzgxcEpHNXpxclRONlpfVk4tb3FHUl85MlNHNVVPOU9vdGxIaG1mRlY5eEtaeDdPZk5iaEVsRzdrdTlBNUlqOGkwcHc3MEZBMHJSNHNiUEVv?oc=5",
-      "published_at": "2026-12-18T22:11:29.000Z"
+      "title": "米国、セルビアの工場で起きた致命的な爆発事故の背後にロシアのスパイがいると非難",
+      "summary": "セルビアの工場爆発事故に関して、米国政府がロシアの情報機関・スパイが関与しているとの見解を示し、国際的な緊張が高まっている。",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQVnZYaVAxR3NJM1prWlQ5Z3BlbXVINDdiNEZ4V3hQZkZCd1pnVHFmQ2Q1bGNkUV9KWVlNMms1dzF2WHBSSm5fNzRHOU92SjFfQlFrWGFQcjJvY0lGSkpHVkJsdlFPVXlHRmZsN3RpRF9NX2F0TldjX25rOGNoSUs1bTZMR0IxdmZ1OVhvM0FldEltOWVwTUJVWg?oc=5",
+      "published_at": "2026-12-19T20:04:12.000Z"
     },
     {
       "id": "g005",
-      "category": "Conflict",
-      "region": "Europe",
-      "source": "AP News",
-      "title": "ウクライナがクリミアのケルチ橋を再び攻撃、ゼレンスキー氏が長期停戦を要請",
-      "summary": "ウクライナ軍がクリミア半島のケルチ橋を再び攻撃した。一方、ゼレンスキー大統領は戦闘の長期化を踏まえ、より広範な停戦の受け入れを改めて強く求めている。",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQOGZaZXM2YmlwaVQzMFdqQktneHZzM1JXVEtzMTVHd1dQNm04cHFVcExDc3NHMVlieXJXeTZibTl4RWxFWDQ0TXFMZGRYVjlINlM0d0N0UVFmaEhNZmlWYWRxaG5uZExLRjE3Nlp1SXVITVZCQW5fRHAtd20xT21ldnNDTGduT1dDb2pFWG9nWkVIaW5BV1I3VkMwVVJZeXc?oc=5",
-      "published_at": "2026-12-18T18:17:00.000Z"
+      "category": "Politics",
+      "region": "Latin America",
+      "source": "Al Jazeera",
+      "title": "キューバ指導者、米国との緊張高まる中、攻撃を受ければ「地獄絵図」になると警告",
+      "summary": "米国との対立が激化する中、キューバの指導者が攻撃を受けた場合の報復と徹底抗戦の姿勢を示し、強い警告を発した。",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQbHJKaktsM2NJaGFzVXVTOUMwbGpVNXUxbnpWN1Z4UGtDeDRTVERSeGRsTmI2UzNMc05wMGRfR1cya3dCNU9mSHZQOFZiV2YzY2NaOE5YQWxSWU55U19jcktEQ1J4Q1ZRdldrTjZ1dE1OTWlyNUFvdDFtc054SzNzZDdna2E2bUkxcGpDV2s1ZFhYRkk3SS1GYnlOeENHb1dpbGlmb2M0WXFGUUFRVzdNOFJrME7SAboBQVVfeXFMT2FBNDBFT25IVnFYaEcya1NJV0h5Zkd2b05sYmo0WEx2QzM1Z0VhbDJidmtDU1AtQmRtQ0dRYV9jdGRHNzdsS3lob0Mya3gzU0RpT2pHcGNDeEZqTnp5VnZIV2d3UjBVZzFscFlaZG4xTXJZd3JiSnlmcXZCRmhlUmhLS2ZSOFpjVjQydzl6OS1DbnctY3EtaHdSbVJhekg3RVhRVS14Y0JXLWl0OTV2SnlFWHNEOUNFQkhB?oc=5",
+      "published_at": "2026-12-19T20:59:12.000Z"
     },
     {
       "id": "g006",
       "category": "Politics",
       "region": "US",
-      "source": "BBC",
-      "title": "米議会、エプスティーン資料の追加公開法が成立 トランプ氏の拒否権を覆す",
-      "summary": "米議会は圧倒的多数で大統領の拒否権を無効化し、エプスティーン関連資料の全面的な追加公開を義務付ける法律を成立させた。",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9ONjFTb3VRRDRuWnUzZ3o5a1M5UkMxbzJGMmNXVnF2eVR4T3NQM2ZaajZWN2tRZ2U1emt0LVFrNnVjLTlyeE9wRGJ6NHhBZk1CMXhTd1d5ZGlURWZ4aDJFNtIBZkFVX3lxTE9qU0RyM25HNkw1Z09IREtiOTRMOFppV3BpU0VmckJOVU1wa0dNaENvNnRZSjZ5Mm5ZQm5IVlMwZXBXZ0NFMGk3V3FnaHI2cXN2X1UxZHNjckVEcVlpLWYwSFVGUF9uUQ?oc=5",
-      "published_at": "2026-12-18T05:58:39.000Z"
+      "source": "The Independent",
+      "title": "JD・バンス氏の集会での発言が波紋",
+      "summary": "政治集会における同氏の強気な発言と群衆との衝突について各メディアが報じている。",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQZ25nenVsZVNhZzl0M3ROeWw4Q0hIVVZCV0VHVmtrZmZmREI4TlBrR3k0OWUtTENEY0Z0MU8zbVlxZzZEVk1NLWl5T3VLeXhTUE45OFdGNHNsaFhfdzMzelVUSUVUbnFlYjRTUm5ZYWVNcWxYTDk4dVhYc2ZDbktYcmV1eU80MG9LbTJ6NVVlM3phX3Jra3RTVEdZb3l6bVEtNlpMRnV6OUNoSmgtZzZoQzB6bXFJZWtf?oc=5",
+      "published_at": "2026-12-19T20:18:00.000Z"
     },
     {
       "id": "g007",
       "category": "Climate",
       "region": "US",
-      "source": "WMUR",
-      "title": "北米の悪天候とホリデーシーズンの移動への影響",
-      "summary": "クリスマス休暇を控えた時期に発生した大型の寒波や嵐により、航空機や陸上交通への深刻な混乱が懸念されている。",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE55ZUdqcWhsRjZUNWQ5UkNXOW4wYjdrNDlaSENjSzc1Tk5hS3hYRTNvNFpKSDVDeFdHX1UzSU5wTG9MdUNWUjFRSlB1dHJDRkl4YUFzb2ljUUtQSzBzd0g0UVpWY2o2d0JsOEpoaG9BSQ?oc=5",
-      "published_at": "2026-12-18T20:09:00.000Z"
+      "source": "NPR",
+      "title": "悪天候がホリデーシーズンの移動に打撃",
+      "summary": "米国内の広範囲にわたる悪天候により、交通機関への影響や移動制限措置が取られている状況が伝えられている。",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxORDREZ0hJQ0JjOFFtWjhOeE5Jd19FYW5yR2k0ZVdIY0ZTMGFYU0FpSFNhOEhJdVpiNl9xTWRjLXlGWUJQOV9YbnE2NDBBZVNYanI3bXlaSU5zY1ZoV3J5cWM2RFdUUzZLRUhRRlVFcjVER3BPWkVGcWVHZFoxTEYxUg?oc=5",
+      "published_at": "2026-12-19T22:31:42.000Z"
     },
     {
       "id": "g008",
       "category": "Conflict",
       "region": "Europe",
       "source": "The New York Times",
-      "title": "ウクライナ情勢の最新動向：インフラ攻撃と停戦交渉の行方",
-      "summary": "重要インフラや交通網を巡る攻防が続く中、国際社会の間で停戦に向けた外交的圧力が再び高まる動きが見られている。",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE16QnRTLXVudDdEeXdSSkpMZ0x0RlNqWE9QWkZ1X2VYSzgxcEpHNXpxclRONlpfVk4tb3FHUl85MlNHNVVPOU9vdGxIaG1mRlY5eEtaeDdPZk5iaEVsRzdrdTlBNUlqOGkwcHc3MEZBMHJSNHNiUEVv?oc=5",
-      "published_at": "2026-12-18T22:11:29.000Z"
+      "title": "セルビア爆発事故、ロシア諜報員の関与が浮上",
+      "summary": "欧州で発生した爆発事故に関し、アメリカ当局がロシアスパイの関与を指摘したことで国際社会に波紋が広がっている。",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQVnZYaVAxR3NJM1prWlQ5Z3BlbXVINDdiNEZ4V3hQZkZCd1pnVHFmQ2Q1bGNkUV9KWVlNMms1dzF2WHBSSm5fNzRHOU92SjFfQlFrWGFQcjJvY0lGSkpHVkJsdlFPVXlHRmZsN3RpRF9NX2F0TldjX25rOGNoSUs1bTZMR0IxdmZ1OVhvM0FldEltOWVwTUJVWg?oc=5",
+      "published_at": "2026-12-19T20:04:12.000Z"
     }
   ],
   "weekly_top20": [
@@ -249,161 +246,161 @@ window.DIGEST_DATA = {
       "rank": 1,
       "origin_tab": "latest_research",
       "category": "Athletic Training / ACL Prevention",
-      "title": "思春期バレーボール選手における神経筋トレーニングの二重のメリット：膝の怪我予防とアスレチックパフォーマンスの共通基盤",
-      "summary": "思春期のバレーボール選手を対象に、神経筋トレーニングが膝の障害予防と競技パフォーマンス向上に果たす役割を体系的にレビューした。両者は共通のメカニズム的基盤を共有しており、怪我を防ぎながらパフォーマンスを高める効果が確認された。",
+      "title": "バレーボール選手における神経筋トレーニングの二重の恩恵：膝の怪我予防と競技パフォーマンスの共通メカニズム",
+      "summary": "思春期のバレーボール選手を対象に、神経筋トレーニングが膝の怪我予防とアスレティックパフォーマンスの向上に果たす役割を体系的にレビューした。両者は共通のメカニズム的基盤を持つことが示された。",
       "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNaDhRNEEweVdjdjdHRW9tLTFqeEU4RDVlWjhLdGpnekxJek00QXJZdTliZnRyQ0hrQVQyQklJUUlpa2syZFo4SVBlYVJDcTM2ZHFKQWI3LUk3TjhqWXlfVHMzS1dES1hwUkJvV2JoNmRmSEpRQ0dzWXQtY1FpODFYRU1aTm9Qa3h5NFJRb0VjU1RacFNfTlVQUmdCdEd4cmhGQTg3WA?oc=5"
     },
     {
       "rank": 2,
       "origin_tab": "latest_research",
       "category": "Biomechanics / Exercise Science",
-      "title": "トレイルランニングのバイオメカニクス科学",
-      "summary": "トレイルランニング特有の複雑な地形における下肢の動きや着地の力学的特性を科学的に分析した。不整地での効率的な推進力を生み出すための身体の使い方と負担軽減のメカニズムを解説している。",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOaTk4LW5tVWdqSjIyNElpSmc0LVowaXVZUUFCTnhkVHlSam0zOE5oVUdhc2thR1lVQnI3d3RXQVppcHVFUk01cFlyN1NpUUZtTHI2ZFJrcURULU9EQVRwcUd0LVN2SUZBcU1FdXhWYzgtV0doOG9uRW5OV1lBa2RFclJMaUhobW9qeUE?oc=5"
+      "title": "トップランナーに学ぶ：より速く効率的に走るための4つのシンプルな調整",
+      "summary": "エリートランナーに見られる効率的で力みのない走りの特徴を分析し、ランナーが実践できる4つの具体的なフォーム修正方法を提示している。",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPY2s1R0o0d0ZEX254akVyUnZjRDlEX1FaQjBsMTdMWDFFOU5LRV9SakVQUTRwUnpqcjFwcEcwZ3FhOVB6SVJ1OTFBS0FzY2g2VFJLS0tORmoxT1dnMEFZcWtQVWprcW0zUTNYTENOVlR6elhlUlg1TXpiaktSeGdqbU9PcUZhNTU2VWNN?oc=5"
     },
     {
       "rank": 3,
       "origin_tab": "latest_research",
       "category": "Sports Medicine / Orthopedics",
-      "title": "ペプチド：医師が解説するメリット、リスク、およびFDAの懸念事項",
-      "summary": "スポーツ界や医療分野で注目を集めるペプチド製剤について、その期待される効果と潜在的な健康リスク、規制当局の見解をまとめた。安全性に関する科学的根拠の重要性を強調している。",
+      "title": "ペプチド：医師が解説する効果、リスク、そしてFDAの懸念",
+      "summary": "スポーツ医療やリカバリーの領域で注目を集めるペプチドについて、その医学的効果と潜在的な健康リスク、規制当局の視点から解説している。",
       "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1HQjg3ejNxRFdxckdEWXhDbHQ3b2Z3dEMyZ3JHbWx5YVpSS2xpUlFYYjhVcTJHSUllRFRFSzJzX1p1VVMxLXNKdjNQT1N4eHR6RlZtNjFma1JBVTJGNEh0eGZnQklqM1k4R19pMWlZS3JjcmZsMVR5dGF0ZGQ?oc=5"
     },
     {
       "rank": 4,
       "origin_tab": "latest_research",
       "category": "Rehabilitation / Physical Therapy",
-      "title": "急性ハムストリング筋損傷アスリートにおけるリハビリ介入の効果と復帰までの期間・再受傷率",
-      "summary": "急性ハムストリング肉離れを起こしたアスリートを対象に、特定のリハビリテーション介入が競技復帰までの時間と再受傷率に与える影響を検証した。段階的な負荷調整が再発防止に効果的であることが示された。",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1iYVAxSTRnN05zRUd5U3ZNem1WOGQtTG1LSmU4T3B3cWJ1dVlRY3VIcXoxTlQ1b3d5djQ5dWJJeVlxdHdRcHBYY3RJQWRaSW9Mc0E2Yzl0MHQwWWtVc3ZB?oc=5"
+      "title": "前十字靭帯再建術後におけるスポーツ復帰評価：82例の連続症例の分析",
+      "summary": "前十字靭帯（ACL）再建術を受けた82名の連続症例を対象に、スポーツ復帰に向けた機能評価の妥当性と結果を検証した。",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOMVhxT0d3R0hSdzZfWm5KakxBYUdiNl9xVFdCdHVuSnp3QmVhTGRQeTBBOTE0WGppLVhQcHlScWcxWDE4SGlIanhDU0tpQ0RrSF8zV3NqLWJncjRQTTRjeGgzbnB6WG5JVTh2Y0tUWXQzWFNUamNWUm05dE90UWJqd0JROWhLT0hISS1xQkt6MkxDVzljVDEyMUVydGVaeVk2ckgzZQ?oc=5"
     },
     {
       "rank": 5,
       "origin_tab": "latest_research",
       "category": "Oriental Medicine / Acupuncture",
       "title": "アスリートの疼痛管理における西洋医学的鍼治療の技術：システマティックレビューとメタ分析",
-      "summary": "アスリートの痛み管理に対する西洋医学的鍼治療のエビデンスを体系的に評価した。複数の研究データを統合し、鎮痛効果やコンディショニング向上における有用性を検証している。",
+      "summary": "アスリートの痛みの管理に対する西洋医学的な鍼治療の効果を検証するため、複数の研究を統合してシステマティックレビューとメタ分析を実施した。",
       "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNQkRoT05aLS1kYXNsSzlTUGRFLW5wbXpWSGZoRUFyOEs0VDRIaVFGVG1CSjg4WkZJTG9IeFZjckZxaVcwMjk5eGdrNm9jMkk4Y3ZIY0pGcWpULUVhWERjOW9OejJFZHpXT0VfbGN4WkNXZUNsVGtNTzdOM0JIYzhJSnkzbjlDdlV6NlpFYlJn?oc=5"
     },
     {
       "rank": 6,
       "origin_tab": "latest_research",
       "category": "Nutrition / Supplements / Recovery",
-      "title": "高タンパク質食と腎結石のリスク",
-      "summary": "アスリートやトレーニーの間で一般的な高タンパク質食が、腎結石のリスクに与える影響について医学的観点から解説した。水分摂取の重要性と栄養バランスの必要性が強調されている。",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQOEVoTk03S2s4X0JyNkF0ZHFkRmk0YWN2TjJVYy1CY3pkUkxVaEV1Q195Y3l4UDNIaENESU1qVUwwQVpYcTIzajhMRHlsT3pwbWtiNUU3TVlRWXVmS2Z4MVZaRjRNVXVaRjFDZk1HekxFc20zbzlHVm5JMFlGOXA4eVU1RnVOd1FtSDd5a1hqTDJQc3FP?oc=5"
+      "title": "冬季の健康維持に最適なサプリメント：クレアチン、カフェイン、ジェル、L-カルニチンのガイド",
+      "summary": "冬期トレーニング期におけるコンディショニングと健康維持を目的として、クレアチンやカフェインなどの主要なサプリメントの効果的な活用法を解説した。",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOYnZNT09QOUpPdlR2dGNSUURGbjkxQU1sNlZQRnVLdTlvZ2swcnF6S2dMUWdNeFRsYXFhZUtMTTg0cnZycVFzam5vTm1PNFJISzkzY3dxRkRvSTQzWWN1MnU2LWlsZkl4a0VTdTJ4VXZ1UXBvMnpRRGtUUW5JWG9BSUp4UTJjNVpPRWpEMg?oc=5"
     },
     {
       "rank": 7,
       "origin_tab": "latest_research",
       "category": "Pediatric Exercise / Youth Development",
-      "title": "若年アスリートにおける横紋筋融解症：親が無視してはならない警告サイン",
-      "summary": "過度な運動によって引き起こされる若年アスリートの横紋筋融解症に焦点を当て、初期症状や予防策を解説した。保護者やコーチが早期に気づくべき重要な兆候をまとめている。",
+      "title": "若年アスリートの横紋筋融解症：親が無視してはならない警告サイン",
+      "summary": "過度な運動や環境要因によって若年アスリートに発症する横紋筋融解症について、初期症状や保護者・指導者が注意すべきリスクサインをまとめた。",
       "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1ndlZ2cG1sMFVTN3A2RnhpajQzOVBkbUt2elZNX3E3RnhVeWY0WDNNS1NRdTJlZjR5MzlKeXllUk15VTFtYVdLbVpuVHF5b05JbUFoZUdGbjRocXljc05jRGgwbl9VUkwy?oc=5"
     },
     {
       "rank": 8,
       "origin_tab": "latest_research",
       "category": "Sleep Science / Mental Performance",
-      "title": "アスリートと睡眠：睡眠がアスレチックパフォーマンスに与える影響",
-      "summary": "睡眠の質と量がスポーツのパフォーマンスや回復過程に及ぼす影響についてまとめた。慢性的な睡眠不足が怪我のリスクを高め、認知機能を低下させるメカニズムに言及している。",
+      "title": "アスリートと睡眠：睡眠が競技パフォーマンスに与える影響",
+      "summary": "睡眠の質と量がアスリートの身体的・精神的パフォーマンスに及ぼす影響を科学的知見に基づいて解説し、最適な休養の取り方を紹介している。",
       "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQODQydjRaaGJOdERraVljNk5QV010dGZrc0JPYWkxdkpXRnVaenBib2FPVEpISXFkQUhSZHZhakZaS1A4d1M2VVJubHRaSU9iZUhTeklncmFXN3ZJYnRkUWR2N0JEbVVIRHZpTFFVWmlNOS1vY1FzMlN6dXJMQ0pvYzAxMGRlUGs?oc=5"
     },
     {
       "rank": 9,
       "origin_tab": "japan_news",
       "category": "社会",
-      "title": "北海道・別海町で震度５強、北海道から千葉県にかけ「後発地震注意情報」…I「特別な備え」求める",
-      "summary": "北海道別海町で震度5強を観測する地震が発生し、北海道から千葉県にかけて「後発地震注意情報」が発表された。政府や自治体は住民に対して特別な備えを呼びかけている。",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1kdzUwdXYzLUtxOVRPcEpKTVdWUXd1aG1fM3BUUU5LSFJvdGhJQjBkZXZGWW10TTZfc0lBRGdNeS0tZ21Haml2Sm1YZUdnM3VrUmF0a2hQVlhmY0g4ZGh0Y09weGdzUQ?oc=5"
+      "title": "女性が車の下敷きになり死亡 女児はマンホールに転落か 39歳男を逮捕、大阪・岸和田",
+      "summary": "大阪府岸和田市で女性が車の下敷きになって死亡し、近くで女児がマンホールに転落したとみられる事故が発生した。警察は39歳の男を逮捕し、詳しい経緯を調べている。",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE0tUHVjRGxvaGFCX0ZJUFFTNkNaaUlNRnYwOHFxejVpbDRtVExHdk5GRlh1UjF4SG9wc3VBcWtaYWh0Wktyal9fNlJwQWhzOEtlTUQ3UkZMVi13N1dxdUlaN252Y1cwQTRmdFZyNTU3YzU2bDlDYkE?oc=5"
     },
     {
       "rank": 10,
       "origin_tab": "japan_news",
       "category": "社会",
-      "title": "「タトゥーがすごく入っていて目立つ風貌」陸自OBで「私的訓練」主催の阿部亮容疑者 逮捕の5人が昼夜問わず交代で暴行か、動画も押収",
-      "summary": "陸自OBが主催する私的訓練に関連し、暴行容疑で関係者5人が逮捕された。昼夜問わず交代で暴行が行われていた疑いがあり、警察が動画を押収して捜査を進めている。",
-      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE4tMkhUUjNLN010cTRGcmxLQjlVNWpGMmR2eXlyRjY3LVEtZDB5Wnd2Q1B3RjRBeDNncWdZU3AwcjVzQldUbUxVcm5XM3lHQQ?oc=5"
+      "title": "雪 首都圏の鉄道など交通機関に影響 高速道路は予防的通行止め",
+      "summary": "降雪の影響により、首都圏の鉄道や交通機関に遅れなどの乱れが生じている。高速道路では安全確保のため予防的な通行止めが実施され、通勤や移動に影響が出ている。",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBicHR4cUVrSVpHTkdxTm1keV93bHpyVF9GYVYtYlBjeVBiUURmRXN2T1Zsdi1wTGYzYm5sSFB3X1NIdHg0eVM4S0pIaDJOMXhuZVUtVkFVMTFaLWtPNWpJ?oc=5"
     },
     {
       "rank": 11,
       "origin_tab": "japan_news",
-      "category": "政治",
-      "title": "トランプ政権「侵略を抑止する高市総理の取り組みを支持」と表明 日本の安保3文書改定",
-      "summary": "米国トランプ政権は、日本の安保3文書改定に関連し、高市総理による侵略を抑止するための取り組みを支持する旨を表明した。",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE0tOWZfVmh1ZHVOb1RxNUxudUlUMkdrcWlsM0VjT2R4Z2NPckdWQzZ6aGhCMmtFdHdkM1VsWThJYUxPUXhjc1JTTDhXd2dKSFNNX1lGaEYyZl9TTkZSMy1mVmtsV1lFclVCbzJHUXhDQk5wUmNyLXRBMjZ5aEJGeWc?oc=5"
+      "category": "社会",
+      "title": "復興団地６割に津波や土砂の災害リスク…能登半島に平地少なく、かさ上げ地に建設し安全対策",
+      "summary": "能登半島の復興団地の約6割に津波や土砂災害のリスクが存在することが判明した。平地が少ない地形的制約の中、かさ上げ地などを活用して安全対策が講じられている。",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBESlBkbDVtdmRoNEZGdUg3RlVZNUN2V0N6M0QwdjRvLTZSOFZNZkd4UlVTVDFidTdTSjYtY1lBOTBTckhUd0hKNnIxWDVSMmxkU3dRU2RibEsyemdWckdQWmZzaDdKZw?oc=5"
     },
     {
       "rank": 12,
       "origin_tab": "japan_news",
-      "category": "環境・気候",
-      "title": "あす～あさってにかけて関東甲信山沿い大雪 東京23区も積雪か",
-      "summary": "関東甲信の山沿いを中心に、あすからあさってにかけて大雪となる予報が出ている。東京23区でも積雪となる可能性があるため、交通機関への影響などに警戒が呼びかけられている。",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBhQ3pjUFRXb1E5aDV6emxmV3Vhb19rWE55WTdfMHdqMlc3NjJqUEVrZTl2UWdSaWZqUVkyNHZicFpyMXhVUzMyc3I0VmR1UDVPZVhXOEtIV3RUcFIzYnFV?oc=5"
+      "category": "政治",
+      "title": "自衛隊“私的訓練”での隊員死亡 「小泉大臣には踏みとどまって改革を」元防衛大臣の稲田朋美氏 自身もPKO日報問題で辞任",
+      "summary": "自衛隊の私的訓練での隊員死亡事故を受け、元防衛相の稲田朋美氏が小泉防衛相に対して組織改革の継続を求めた。過去の自身の辞任劇に触れつつ改革の必要性を訴えている。",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE02eXhVdVFXN19JRkE1WUp6SE1saE0taDJ3STRVRW5mZDMtQXpwd1dZREFLazJoQ3dGaGFSakVfUTFXMWpfR0xJaWpXTWpqZw?oc=5"
     },
     {
       "rank": 13,
       "origin_tab": "japan_news",
-      "category": "政治",
-      "title": "「エプスティーン資料」追加公開法が成立、トランプ氏の拒否権覆す　米議会",
-      "summary": "米議会は、トランプ大統領の拒否権を覆し、「エプスティーン資料」の追加公開を求める法案を可決・成立させた。",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9ONjFTb3VRRDRuWnUzZ3o5a1M5UkMxbzJGMmNXVnF2eVR4T3NQM2ZaajZWN2tRZ2U1emt0LVFrNnVjLTlyeE9wRGJ6NHhBZk1CMXhTd1d5ZGlURWZ4aDJFNtIBZkFVX3lxTE9qU0RyM25HNkw1Z09IREtiOTRMOFppV3BpU0VmckJOVU1wa0dNaENvNnRZSjZ5Mm5ZQm5IVlMwZXBXZ0NFMGk3V3FnaHI2cXN2X1UxZHNjckVEcVlpLWYwSFVGUF9uUQ?oc=5"
+      "category": "社会",
+      "title": "地震続発の恐れ 調査委「注意を」",
+      "summary": "相次ぐ地震の発生を受け、地震調査委員会が今後の活動に対する警戒と注意を呼びかけている。専門家は引き続き揺れに対する備えを行うよう促している。",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9UQ3k1UGJ2bXc3WWt0MDJaV2FyX3R5SGQ0S2lFQzU0cDFiMXVsZUpUeEFxalNyQ1VmNWQtSDJCVjZ5MTZWOU94T3JyYi04Vkhx?oc=5"
     },
     {
       "rank": 14,
-      "origin_tab": "japan_news",
-      "category": "経済",
-      "title": "北海道・別海町で震度５強、北海道から千葉県にかけ「後発地震注意情報」…「特別な備え」求める",
-      "summary": "地震の発生とそれに伴う後発地震注意情報の発令により、北海道から東日本の広範囲で経済活動やインフラへの警戒感が高まっている。",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1kdzUwdXYzLUtxOVRPcEpKTVdWUXd1aG1fM3BUUU5LSFJvdGhJQjBkZXZGWW10TTZfc0lBRGdNeS0tZ21Haml2Sm1YZUdnM3VrUmF0a2hQVlhmY0g4ZGh0Y09weGdzUQ?oc=5"
+      "origin_tab": "global_news",
+      "category": "Politics",
+      "title": "JD・バンス氏、ターニング・ポイントの演説で野次を飛ばす群衆に向かって「自分でステージに上がって話せ」と一喝",
+      "summary": "JD・バンス氏が政治集会の演説中、会場からの激しい野次に対して直接反論し、議論を呼んでいる。",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQZ25nenVsZVNhZzl0M3ROeWw4Q0hIVVZCV0VHVmtrZmZmREI4TlBrR3k0OWUtTENEY0Z0MU8zbVlxZzZEVk1NLWl5T3VLeXhTUE45OFdGNHNsaFhfdzMzelVUSUVUbnFlYjRTUm5ZYWVNcWxYTDk4dVhYc2ZDbktYcmV1eU80MG9LbTJ6NVVlM3phX3Jra3RTVEdZb3l6bVEtNlpMRnV6OUNoSmgtZzZoQzB6bXFJZWtf?oc=5"
     },
     {
       "rank": 15,
       "origin_tab": "global_news",
-      "category": "Politics",
-      "title": "ルイージ・マンジオーネの量刑言い渡しライブ速報：裁判所がマンジオーネに懲役35年を言い渡し",
-      "summary": "注目を集めていた裁判で、裁判所は被告ルイージ・マンジオーネに対して懲役35年の実刑判決を下した。",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQWmtzM01JSFp4dHJwZ0xvYUoyRExvSTFqLUFtNGFHWjBURFNKNHpoM0hXYmxXVmZsc0l1T1ZuNTkwV2JmRWFmRDVQTUhsNlNmX3N6czNEa0h5Y25JNlAzZ3Z3d3JBSHdycHhaTFhUUmhtTGpRQUlNUlBpRjBfVHZzY2ZtV2psMWJEanRTLUt2aGlnVC1T?oc=5"
+      "category": "Climate",
+      "title": "嵐がホリデーシーズンの移動に脅威、運輸省は「忍耐を持って移動を」と呼びかけ",
+      "summary": "全米で悪天候や嵐が予想される中、交通当局（DOT）はホリデーシーズンの旅行者に対して十分な時間と忍耐を持つよう注意喚起を行っている。",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxORDREZ0hJQ0JjOFFtWjhOeE5Jd19FYW5yR2k0ZVdIY0ZTMGFYU0FpSFNhOEhJdVpiNl9xTWRjLXlGWUJQOV9YbnE2NDBBZVNYanI3bXlaSU5zY1ZoV3J5cWM2RFdUUzZLRUhRRlVFcjVER3BPWkVGcWVHZFoxTEYxUg?oc=5"
     },
     {
       "rank": 16,
       "origin_tab": "global_news",
-      "category": "Climate",
-      "title": "ホリデー週の嵐について知っておくべき5つのこと",
-      "summary": "ホリデーシーズンを直撃する大型の嵐について、全米に影響を及ぼす気象予報や警戒すべきポイントを5つにまとめて報じている。",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOVnpZeTdLcmxVZ1FNMGFHbXRRUkxocFpmNDlwTWJvTzBZUUx2Q1pSd0g3elFqdVVURUZMdllaSFd0d3YtZUhCQ0xna1U2eUZlbUw5SGxSMVpidHJmRkc0a3JYZFFjMjR1RVRaN1h3MEZRbkM5YnV1MEdCclo3cGs3QVh5ajdyS3RYaWo2UHVWSGxmMFVNYnBrSHNxRQ?oc=5"
+      "category": "Politics",
+      "title": "ルビオ氏、ソマリア難民を強制送還の標的に設定",
+      "summary": "ルビオ氏がソマリアからの難民を対象とした強制送還政策を打ち出し、移民政策を巡る議論がさらに激化している。",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPVXRXRTN3ZU9SWTgyNEJmcTQ0bkZaSVMzbzJWeGNYN1dJaklXNUdCcXRDNm81endaM01rbHNOZUd6Q2pLaDRpQ1hiM1JsOFp4Zk9rN3daaFVDczAteW56Q1hRRGZrT1NBMXpNNkZYc2hqM3p1WlNPVWhkeW5sanUwcDVNUElTMnJqUF93UmZDT0hPZlpn?oc=5"
     },
     {
       "rank": 17,
       "origin_tab": "global_news",
-      "category": "General",
-      "title": "カナダで放棄されたニューハンプシャー州の飛行機、パイロットの行方は依然として謎に包まれる",
-      "summary": "カナダ国内でニューハンプシャー州登録の放置された小型機が発見された。操縦していたパイロットの行方は依然として不明であり、捜索が続いている。",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE55ZUdqcWhsRjZUNWQ5UkNXOW4wYjdrNDlaSENjSzc1Tk5hS3hYRTNvNFpKSDVDeFdHX1UzSU5wTG9MdUNWUjFRSlB1dHJDRkl4YUFzb2ljUUtQSzBzd0g0UVpWY2o2d0JsOEpoaG9BSQ?oc=5"
+      "category": "Conflict",
+      "title": "米国、セルビアの工場で起きた致命的な爆発事故の背後にロシアのスパイがいると非難",
+      "summary": "セルビアの工場爆発事故に関して、米国政府がロシアの情報機関・スパイが関与しているとの見解を示し、国際的な緊張が高まっている。",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQVnZYaVAxR3NJM1prWlQ5Z3BlbXVINDdiNEZ4V3hQZkZCd1pnVHFmQ2Q1bGNkUV9KWVlNMms1dzF2WHBSSm5fNzRHOU92SjFfQlFrWGFQcjJvY0lGSkpHVkJsdlFPVXlHRmZsN3RpRF9NX2F0TldjX25rOGNoSUs1bTZMR0IxdmZ1OVhvM0FldEltOWVwTUJVWg?oc=5"
     },
     {
       "rank": 18,
       "origin_tab": "global_news",
-      "category": "Culture",
-      "title": "家族や関係者がリャンの葬儀で「我々はジャッキーだ」と表明",
-      "summary": "故リャンの葬儀が執り行われ、参列した家族や関係者らが「我々はジャッキーだ」と声を大にして故人を追悼し、連帯を示した。",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE16QnRTLXVudDdEeXdSSkpMZ0x0RlNqWE9QWkZ1X2VYSzgxcEpHNXpxclRONlpfVk4tb3FHUl85MlNHNVVPOU9vdGxIaG1mRlY5eEtaeDdPZk5iaEVsRzdrdTlBNUlqOGkwcHc3MEZBMHJSNHNiUEVv?oc=5"
+      "category": "Politics",
+      "title": "キューバ指導者、米国との緊張高まる中、攻撃を受ければ「地獄絵図」になると警告",
+      "summary": "米国との対立が激化する中、キューバの指導者が攻撃を受けた場合の報復と徹底抗戦の姿勢を示し、強い警告を発した。",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQbHJKaktsM2NJaGFzVXVTOUMwbGpVNXUxbnpWN1Z4UGtDeDRTVERSeGRsTmI2UzNMc05wMGRfR1cya3dCNU9mSHZQOFZiV2YzY2NaOE5YQWxSWU55U19jcktEQ1J4Q1ZRdldrTjZ1dE1OTWlyNUFvdDFtc054SzNzZDdna2E2bUkxcGpDV2s1ZFhYRkk3SS1GYnlOeENHb1dpbGlmb2M0WXFGUUFRVzdNOFJrME7SAboBQVVfeXFMT2FBNDBFT25IVnFYaEcya1NJV0h5Zkd2b05sYmo0WEx2QzM1Z0VhbDJidmtDU1AtQmRtQ0dRYV9jdGRHNzdsS3lob0Mya3gzU0RpT2pHcGNDeEZqTnp5VnZIV2d3UjBVZzFscFlaZG4xTXJZd3JiSnlmcXZCRmhlUmhLS2ZSOFpjVjQydzl6OS1DbnctY3EtaHdSbVJhekg3RVhRVS14Y0JXLWl0OTV2SnlFWHNEOUNFQkhB?oc=5"
     },
     {
       "rank": 19,
       "origin_tab": "global_news",
-      "category": "Conflict",
-      "title": "ウクライナがクリミアのケルチ橋を再び攻撃、ゼレンスキー氏が長期停戦を要請",
-      "summary": "ウクライナ軍がクリミア半島のケルチ橋を再び攻撃した。一方、ゼレンスキー大統領は戦闘の長期化を踏まえ、より広範な停戦の受け入れを改めて強く求めている。",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQOGZaZXM2YmlwaVQzMFdqQktneHZzM1JXVEtzMTVHd1dQNm04cHFVcExDc3NHMVlieXJXeTZibTl4RWxFWDQ0TXFMZGRYVjlINlM0d0N0UVFmaEhNZmlWYWRxaG5uZExLRjE3Nlp1SXVITVZCQW5fRHAtd20xT21ldnNDTGduT1dDb2pFWG9nWkVIaW5BV1I3VkMwVVJZeXc?oc=5"
+      "category": "Politics",
+      "title": "JD・バンス氏の集会での発言が波紋",
+      "summary": "政治集会における同氏の強気な発言と群衆との衝突について各メディアが報じている。",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQZ25nenVsZVNhZzl0M3ROeWw4Q0hIVVZCV0VHVmtrZmZmREI4TlBrR3k0OWUtTENEY0Z0MU8zbVlxZzZEVk1NLWl5T3VLeXhTUE45OFdGNHNsaFhfdzMzelVUSUVUbnFlYjRTUm5ZYWVNcWxYTDk4dVhYc2ZDbktYcmV1eU80MG9LbTJ6NVVlM3phX3Jra3RTVEdZb3l6bVEtNlpMRnV6OUNoSmgtZzZoQzB6bXFJZWtf?oc=5"
     },
     {
       "rank": 20,
       "origin_tab": "global_news",
-      "category": "Politics",
-      "title": "米議会、エプスティーン資料の追加公開法が成立 トランプ氏の拒否権を覆す",
-      "summary": "米議会は圧倒的多数で大統領の拒否権を無効化し、エプスティーン関連資料の全面的な追加公開を義務付ける法律を成立させた。",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9ONjFTb3VRRDRuWnUzZ3o5a1M5UkMxbzJGMmNXVnF2eVR4T3NQM2ZaajZWN2tRZ2U1emt0LVFrNnVjLTlyeE9wRGJ6NHhBZk1CMXhTd1d5ZGlURWZ4aDJFNtIBZkFVX3lxTE9qU0RyM25HNkw1Z09IREtiOTRMOFppV3BpU0VmckJOVU1wa0dNaENvNnRZSjZ5Mm5ZQm5IVlMwZXBXZ0NFMGk3V3FnaHI2cXN2X1UxZHNjckVEcVlpLWYwSFVGUF9uUQ?oc=5"
+      "category": "Climate",
+      "title": "悪天候がホリデーシーズンの移動に打撃",
+      "summary": "米国内の広範囲にわたる悪天候により、交通機関への影響や移動制限措置が取られている状況が伝えられている。",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxORDREZ0hJQ0JjOFFtWjhOeE5Jd19FYW5yR2k0ZVdIY0ZTMGFYU0FpSFNhOEhJdVpiNl9xTWRjLXlGWUJQOV9YbnE2NDBBZVNYanI3bXlaSU5zY1ZoV3J5cWM2RFdUUzZLRUhRRlVFcjVER3BPWkVGcWVHZFoxTEYxUg?oc=5"
     }
   ],
   "monthly_top20": [
@@ -411,161 +408,161 @@ window.DIGEST_DATA = {
       "rank": 1,
       "origin_tab": "latest_research",
       "category": "Athletic Training / ACL Prevention",
-      "title": "思春期バレーボール選手における神経筋トレーニングの二重のメリット：膝の怪我予防とアスレチックパフォーマンスの共通基盤",
-      "summary": "思春期のバレーボール選手を対象に、神経筋トレーニングが膝の障害予防と競技パフォーマンス向上に果たす役割を体系的にレビューした。両者は共通のメカニズム的基盤を共有しており、怪我を防ぎながらパフォーマンスを高める効果が確認された。",
+      "title": "バレーボール選手における神経筋トレーニングの二重の恩恵：膝の怪我予防と競技パフォーマンスの共通メカニズム",
+      "summary": "思春期のバレーボール選手を対象に、神経筋トレーニングが膝の怪我予防とアスレティックパフォーマンスの向上に果たす役割を体系的にレビューした。両者は共通のメカニズム的基盤を持つことが示された。",
       "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNaDhRNEEweVdjdjdHRW9tLTFqeEU4RDVlWjhLdGpnekxJek00QXJZdTliZnRyQ0hrQVQyQklJUUlpa2syZFo4SVBlYVJDcTM2ZHFKQWI3LUk3TjhqWXlfVHMzS1dES1hwUkJvV2JoNmRmSEpRQ0dzWXQtY1FpODFYRU1aTm9Qa3h5NFJRb0VjU1RacFNfTlVQUmdCdEd4cmhGQTg3WA?oc=5"
     },
     {
       "rank": 2,
       "origin_tab": "latest_research",
       "category": "Biomechanics / Exercise Science",
-      "title": "トレイルランニングのバイオメカニクス科学",
-      "summary": "トレイルランニング特有の複雑な地形における下肢の動きや着地の力学的特性を科学的に分析した。不整地での効率的な推進力を生み出すための身体の使い方と負担軽減のメカニズムを解説している。",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOaTk4LW5tVWdqSjIyNElpSmc0LVowaXVZUUFCTnhkVHlSam0zOE5oVUdhc2thR1lVQnI3d3RXQVppcHVFUk01cFlyN1NpUUZtTHI2ZFJrcURULU9EQVRwcUd0LVN2SUZBcU1FdXhWYzgtV0doOG9uRW5OV1lBa2RFclJMaUhobW9qeUE?oc=5"
+      "title": "トップランナーに学ぶ：より速く効率的に走るための4つのシンプルな調整",
+      "summary": "エリートランナーに見られる効率的で力みのない走りの特徴を分析し、ランナーが実践できる4つの具体的なフォーム修正方法を提示している。",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPY2s1R0o0d0ZEX254akVyUnZjRDlEX1FaQjBsMTdMWDFFOU5LRV9SakVQUTRwUnpqcjFwcEcwZ3FhOVB6SVJ1OTFBS0FzY2g2VFJLS0tORmoxT1dnMEFZcWtQVWprcW0zUTNYTENOVlR6elhlUlg1TXpiaktSeGdqbU9PcUZhNTU2VWNN?oc=5"
     },
     {
       "rank": 3,
       "origin_tab": "latest_research",
       "category": "Sports Medicine / Orthopedics",
-      "title": "ペプチド：医師が解説するメリット、リスク、およびFDAの懸念事項",
-      "summary": "スポーツ界や医療分野で注目を集めるペプチド製剤について、その期待される効果と潜在的な健康リスク、規制当局の見解をまとめた。安全性に関する科学的根拠の重要性を強調している。",
+      "title": "ペプチド：医師が解説する効果、リスク、そしてFDAの懸念",
+      "summary": "スポーツ医療やリカバリーの領域で注目を集めるペプチドについて、その医学的効果と潜在的な健康リスク、規制当局の視点から解説している。",
       "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1HQjg3ejNxRFdxckdEWXhDbHQ3b2Z3dEMyZ3JHbWx5YVpSS2xpUlFYYjhVcTJHSUllRFRFSzJzX1p1VVMxLXNKdjNQT1N4eHR6RlZtNjFma1JBVTJGNEh0eGZnQklqM1k4R19pMWlZS3JjcmZsMVR5dGF0ZGQ?oc=5"
     },
     {
       "rank": 4,
       "origin_tab": "latest_research",
       "category": "Rehabilitation / Physical Therapy",
-      "title": "急性ハムストリング筋損傷アスリートにおけるリハビリ介入の効果と復帰までの期間・再受傷率",
-      "summary": "急性ハムストリング肉離れを起こしたアスリートを対象に、特定のリハビリテーション介入が競技復帰までの時間と再受傷率に与える影響を検証した。段階的な負荷調整が再発防止に効果的であることが示された。",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1iYVAxSTRnN05zRUd5U3ZNem1WOGQtTG1LSmU4T3B3cWJ1dVlRY3VIcXoxTlQ1b3d5djQ5dWJJeVlxdHdRcHBYY3RJQWRaSW9Mc0E2Yzl0MHQwWWtVc3ZB?oc=5"
+      "title": "前十字靭帯再建術後におけるスポーツ復帰評価：82例の連続症例の分析",
+      "summary": "前十字靭帯（ACL）再建術を受けた82名の連続症例を対象に、スポーツ復帰に向けた機能評価の妥当性と結果を検証した。",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOMVhxT0d3R0hSdzZfWm5KakxBYUdiNl9xVFdCdHVuSnp3QmVhTGRQeTBBOTE0WGppLVhQcHlScWcxWDE4SGlIanhDU0tpQ0RrSF8zV3NqLWJncjRQTTRjeGgzbnB6WG5JVTh2Y0tUWXQzWFNUamNWUm05dE90UWJqd0JROWhLT0hISS1xQkt6MkxDVzljVDEyMUVydGVaeVk2ckgzZQ?oc=5"
     },
     {
       "rank": 5,
       "origin_tab": "latest_research",
       "category": "Oriental Medicine / Acupuncture",
       "title": "アスリートの疼痛管理における西洋医学的鍼治療の技術：システマティックレビューとメタ分析",
-      "summary": "アスリートの痛み管理に対する西洋医学的鍼治療のエビデンスを体系的に評価した。複数の研究データを統合し、鎮痛効果やコンディショニング向上における有用性を検証している。",
+      "summary": "アスリートの痛みの管理に対する西洋医学的な鍼治療の効果を検証するため、複数の研究を統合してシステマティックレビューとメタ分析を実施した。",
       "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNQkRoT05aLS1kYXNsSzlTUGRFLW5wbXpWSGZoRUFyOEs0VDRIaVFGVG1CSjg4WkZJTG9IeFZjckZxaVcwMjk5eGdrNm9jMkk4Y3ZIY0pGcWpULUVhWERjOW9OejJFZHpXT0VfbGN4WkNXZUNsVGtNTzdOM0JIYzhJSnkzbjlDdlV6NlpFYlJn?oc=5"
     },
     {
       "rank": 6,
       "origin_tab": "latest_research",
       "category": "Nutrition / Supplements / Recovery",
-      "title": "高タンパク質食と腎結石のリスク",
-      "summary": "アスリートやトレーニーの間で一般的な高タンパク質食が、腎結石のリスクに与える影響について医学的観点から解説した。水分摂取の重要性と栄養バランスの必要性が強調されている。",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQOEVoTk03S2s4X0JyNkF0ZHFkRmk0YWN2TjJVYy1CY3pkUkxVaEV1Q195Y3l4UDNIaENESU1qVUwwQVpYcTIzajhMRHlsT3pwbWtiNUU3TVlRWXVmS2Z4MVZaRjRNVXVaRjFDZk1HekxFc20zbzlHVm5JMFlGOXA4eVU1RnVOd1FtSDd5a1hqTDJQc3FP?oc=5"
+      "title": "冬季の健康維持に最適なサプリメント：クレアチン、カフェイン、ジェル、L-カルニチンのガイド",
+      "summary": "冬期トレーニング期におけるコンディショニングと健康維持を目的として、クレアチンやカフェインなどの主要なサプリメントの効果的な活用法を解説した。",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOYnZNT09QOUpPdlR2dGNSUURGbjkxQU1sNlZQRnVLdTlvZ2swcnF6S2dMUWdNeFRsYXFhZUtMTTg0cnZycVFzam5vTm1PNFJISzkzY3dxRkRvSTQzWWN1MnU2LWlsZkl4a0VTdTJ4VXZ1UXBvMnpRRGtUUW5JWG9BSUp4UTJjNVpPRWpEMg?oc=5"
     },
     {
       "rank": 7,
       "origin_tab": "latest_research",
       "category": "Pediatric Exercise / Youth Development",
-      "title": "若年アスリートにおける横紋筋融解症：親が無視してはならない警告サイン",
-      "summary": "過度な運動によって引き起こされる若年アスリートの横紋筋融解症に焦点を当て、初期症状や予防策を解説した。保護者やコーチが早期に気づくべき重要な兆候をまとめている。",
+      "title": "若年アスリートの横紋筋融解症：親が無視してはならない警告サイン",
+      "summary": "過度な運動や環境要因によって若年アスリートに発症する横紋筋融解症について、初期症状や保護者・指導者が注意すべきリスクサインをまとめた。",
       "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1ndlZ2cG1sMFVTN3A2RnhpajQzOVBkbUt2elZNX3E3RnhVeWY0WDNNS1NRdTJlZjR5MzlKeXllUk15VTFtYVdLbVpuVHF5b05JbUFoZUdGbjRocXljc05jRGgwbl9VUkwy?oc=5"
     },
     {
       "rank": 8,
       "origin_tab": "latest_research",
       "category": "Sleep Science / Mental Performance",
-      "title": "アスリートと睡眠：睡眠がアスレチックパフォーマンスに与える影響",
-      "summary": "睡眠の質と量がスポーツのパフォーマンスや回復過程に及ぼす影響についてまとめた。慢性的な睡眠不足が怪我のリスクを高め、認知機能を低下させるメカニズムに言及している。",
+      "title": "アスリートと睡眠：睡眠が競技パフォーマンスに与える影響",
+      "summary": "睡眠の質と量がアスリートの身体的・精神的パフォーマンスに及ぼす影響を科学的知見に基づいて解説し、最適な休養の取り方を紹介している。",
       "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQODQydjRaaGJOdERraVljNk5QV010dGZrc0JPYWkxdkpXRnVaenBib2FPVEpISXFkQUhSZHZhakZaS1A4d1M2VVJubHRaSU9iZUhTeklncmFXN3ZJYnRkUWR2N0JEbVVIRHZpTFFVWmlNOS1vY1FzMlN6dXJMQ0pvYzAxMGRlUGs?oc=5"
     },
     {
       "rank": 9,
       "origin_tab": "japan_news",
       "category": "社会",
-      "title": "北海道・別海町で震度５強、北海道から千葉県にかけ「後発地震注意情報」…I「特別な備え」求める",
-      "summary": "北海道別海町で震度5強を観測する地震が発生し、北海道から千葉県にかけて「後発地震注意情報」が発表された。政府や自治体は住民に対して特別な備えを呼びかけている。",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1kdzUwdXYzLUtxOVRPcEpKTVdWUXd1aG1fM3BUUU5LSFJvdGhJQjBkZXZGWW10TTZfc0lBRGdNeS0tZ21Haml2Sm1YZUdnM3VrUmF0a2hQVlhmY0g4ZGh0Y09weGdzUQ?oc=5"
+      "title": "女性が車の下敷きになり死亡 女児はマンホールに転落か 39歳男を逮捕、大阪・岸和田",
+      "summary": "大阪府岸和田市で女性が車の下敷きになって死亡し、近くで女児がマンホールに転落したとみられる事故が発生した。警察は39歳の男を逮捕し、詳しい経緯を調べている。",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE0tUHVjRGxvaGFCX0ZJUFFTNkNaaUlNRnYwOHFxejVpbDRtVExHdk5GRlh1UjF4SG9wc3VBcWtaYWh0Wktyal9fNlJwQWhzOEtlTUQ3UkZMVi13N1dxdUlaN252Y1cwQTRmdFZyNTU3YzU2bDlDYkE?oc=5"
     },
     {
       "rank": 10,
       "origin_tab": "japan_news",
       "category": "社会",
-      "title": "「タトゥーがすごく入っていて目立つ風貌」陸自OBで「私的訓練」主催の阿部亮容疑者 逮捕の5人が昼夜問わず交代で暴行か、動画も押収",
-      "summary": "陸自OBが主催する私的訓練に関連し、暴行容疑で関係者5人が逮捕された。昼夜問わず交代で暴行が行われていた疑いがあり、警察が動画を押収して捜査を進めている。",
-      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE4tMkhUUjNLN010cTRGcmxLQjlVNWpGMmR2eXlyRjY3LVEtZDB5Wnd2Q1B3RjRBeDNncWdZU3AwcjVzQldUbUxVcm5XM3lHQQ?oc=5"
+      "title": "雪 首都圏の鉄道など交通機関に影響 高速道路は予防的通行止め",
+      "summary": "降雪の影響により、首都圏の鉄道や交通機関に遅れなどの乱れが生じている。高速道路では安全確保のため予防的な通行止めが実施され、通勤や移動に影響が出ている。",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBicHR4cUVrSVpHTkdxTm1keV93bHpyVF9GYVYtYlBjeVBiUURmRXN2T1Zsdi1wTGYzYm5sSFB3X1NIdHg0eVM4S0pIaDJOMXhuZVUtVkFVMTFaLWtPNWpJ?oc=5"
     },
     {
       "rank": 11,
       "origin_tab": "japan_news",
-      "category": "政治",
-      "title": "トランプ政権「侵略を抑止する高市総理の取り組みを支持」と表明 日本の安保3文書改定",
-      "summary": "米国トランプ政権は、日本の安保3文書改定に関連し、高市総理による侵略を抑止するための取り組みを支持する旨を表明した。",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE0tOWZfVmh1ZHVOb1RxNUxudUlUMkdrcWlsM0VjT2R4Z2NPckdWQzZ6aGhCMmtFdHdkM1VsWThJYUxPUXhjc1JTTDhXd2dKSFNNX1lGaEYyZl9TTkZSMy1mVmtsV1lFclVCbzJHUXhDQk5wUmNyLXRBMjZ5aEJGeWc?oc=5"
+      "category": "社会",
+      "title": "復興団地６割に津波や土砂の災害リスク…能登半島に平地少なく、かさ上げ地に建設し安全対策",
+      "summary": "能登半島の復興団地の約6割に津波や土砂災害のリスクが存在することが判明した。平地が少ない地形的制約の中、かさ上げ地などを活用して安全対策が講じられている。",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBESlBkbDVtdmRoNEZGdUg3RlVZNUN2V0N6M0QwdjRvLTZSOFZNZkd4UlVTVDFidTdTSjYtY1lBOTBTckhUd0hKNnIxWDVSMmxkU3dRU2RibEsyemdWckdQWmZzaDdKZw?oc=5"
     },
     {
       "rank": 12,
       "origin_tab": "japan_news",
-      "category": "環境・気候",
-      "title": "あす～あさってにかけて関東甲信山沿い大雪 東京23区も積雪か",
-      "summary": "関東甲信の山沿いを中心に、あすからあさってにかけて大雪となる予報が出ている。東京23区でも積雪となる可能性があるため、交通機関への影響などに警戒が呼びかけられている。",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBhQ3pjUFRXb1E5aDV6emxmV3Vhb19rWE55WTdfMHdqMlc3NjJqUEVrZTl2UWdSaWZqUVkyNHZicFpyMXhVUzMyc3I0VmR1UDVPZVhXOEtIV3RUcFIzYnFV?oc=5"
+      "category": "政治",
+      "title": "自衛隊“私的訓練”での隊員死亡 「小泉大臣には踏みとどまって改革を」元防衛大臣の稲田朋美氏 自身もPKO日報問題で辞任",
+      "summary": "自衛隊の私的訓練での隊員死亡事故を受け、元防衛相の稲田朋美氏が小泉防衛相に対して組織改革の継続を求めた。過去の自身の辞任劇に触れつつ改革の必要性を訴えている。",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE02eXhVdVFXN19JRkE1WUp6SE1saE0taDJ3STRVRW5mZDMtQXpwd1dZREFLazJoQ3dGaGFSakVfUTFXMWpfR0xJaWpXTWpqZw?oc=5"
     },
     {
       "rank": 13,
       "origin_tab": "japan_news",
-      "category": "政治",
-      "title": "「エプスティーン資料」追加公開法が成立、トランプ氏の拒否権覆す　米議会",
-      "summary": "米議会は、トランプ大統領の拒否権を覆し、「エプスティーン資料」の追加公開を求める法案を可決・成立させた。",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9ONjFTb3VRRDRuWnUzZ3o5a1M5UkMxbzJGMmNXVnF2eVR4T3NQM2ZaajZWN2tRZ2U1emt0LVFrNnVjLTlyeE9wRGJ6NHhBZk1CMXhTd1d5ZGlURWZ4aDJFNtIBZkFVX3lxTE9qU0RyM25HNkw1Z09IREtiOTRMOFppV3BpU0VmckJOVU1wa0dNaENvNnRZSjZ5Mm5ZQm5IVlMwZXBXZ0NFMGk3V3FnaHI2cXN2X1UxZHNjckVEcVlpLWYwSFVGUF9uUQ?oc=5"
+      "category": "社会",
+      "title": "地震続発の恐れ 調査委「注意を」",
+      "summary": "相次ぐ地震の発生を受け、地震調査委員会が今後の活動に対する警戒と注意を呼びかけている。専門家は引き続き揺れに対する備えを行うよう促している。",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9UQ3k1UGJ2bXc3WWt0MDJaV2FyX3R5SGQ0S2lFQzU0cDFiMXVsZUpUeEFxalNyQ1VmNWQtSDJCVjZ5MTZWOU94T3JyYi04Vkhx?oc=5"
     },
     {
       "rank": 14,
-      "origin_tab": "japan_news",
-      "category": "経済",
-      "title": "北海道・別海町で震度５強、北海道から千葉県にかけ「後発地震注意情報」…「特別な備え」求める",
-      "summary": "地震の発生とそれに伴う後発地震注意情報の発令により、北海道から東日本の広範囲で経済活動やインフラへの警戒感が高まっている。",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1kdzUwdXYzLUtxOVRPcEpKTVdWUXd1aG1fM3BUUU5LSFJvdGhJQjBkZXZGWW10TTZfc0lBRGdNeS0tZ21Haml2Sm1YZUdnM3VrUmF0a2hQVlhmY0g4ZGh0Y09weGdzUQ?oc=5"
+      "origin_tab": "global_news",
+      "category": "Politics",
+      "title": "JD・バンス氏、ターニング・ポイントの演説で野次を飛ばす群衆に向かって「自分でステージに上がって話せ」と一喝",
+      "summary": "JD・バンス氏が政治集会の演説中、会場からの激しい野次に対して直接反論し、議論を呼んでいる。",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQZ25nenVsZVNhZzl0M3ROeWw4Q0hIVVZCV0VHVmtrZmZmREI4TlBrR3k0OWUtTENEY0Z0MU8zbVlxZzZEVk1NLWl5T3VLeXhTUE45OFdGNHNsaFhfdzMzelVUSUVUbnFlYjRTUm5ZYWVNcWxYTDk4dVhYc2ZDbktYcmV1eU80MG9LbTJ6NVVlM3phX3Jra3RTVEdZb3l6bVEtNlpMRnV6OUNoSmgtZzZoQzB6bXFJZWtf?oc=5"
     },
     {
       "rank": 15,
       "origin_tab": "global_news",
-      "category": "Politics",
-      "title": "ルイージ・マンジオーネの量刑言い渡しライブ速報：裁判所がマンジオーネに懲役35年を言い渡し",
-      "summary": "注目を集めていた裁判で、裁判所は被告ルイージ・マンジオーネに対して懲役35年の実刑判決を下した。",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQWmtzM01JSFp4dHJwZ0xvYUoyRExvSTFqLUFtNGFHWjBURFNKNHpoM0hXYmxXVmZsc0l1T1ZuNTkwV2JmRWFmRDVQTUhsNlNmX3N6czNEa0h5Y25JNlAzZ3Z3d3JBSHdycHhaTFhUUmhtTGpRQUlNUlBpRjBfVHZzY2ZtV2psMWJEanRTLUt2aGlnVC1T?oc=5"
+      "category": "Climate",
+      "title": "嵐がホリデーシーズンの移動に脅威、運輸省は「忍耐を持って移動を」と呼びかけ",
+      "summary": "全米で悪天候や嵐が予想される中、交通当局（DOT）はホリデーシーズンの旅行者に対して十分な時間と忍耐を持つよう注意喚起を行っている。",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxORDREZ0hJQ0JjOFFtWjhOeE5Jd19FYW5yR2k0ZVdIY0ZTMGFYU0FpSFNhOEhJdVpiNl9xTWRjLXlGWUJQOV9YbnE2NDBBZVNYanI3bXlaSU5zY1ZoV3J5cWM2RFdUUzZLRUhRRlVFcjVER3BPWkVGcWVHZFoxTEYxUg?oc=5"
     },
     {
       "rank": 16,
       "origin_tab": "global_news",
-      "category": "Climate",
-      "title": "ホリデー週の嵐について知っておくべき5つのこと",
-      "summary": "ホリデーシーズンを直撃する大型の嵐について、全米に影響を及ぼす気象予報や警戒すべきポイントを5つにまとめて報じている。",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOVnpZeTdLcmxVZ1FNMGFHbXRRUkxocFpmNDlwTWJvTzBZUUx2Q1pSd0g3elFqdVVURUZMdllaSFd0d3YtZUhCQ0xna1U2eUZlbUw5SGxSMVpidHJmRkc0a3JYZFFjMjR1RVRaN1h3MEZRbkM5YnV1MEdCclo3cGs3QVh5ajdyS3RYaWo2UHVWSGxmMFVNYnBrSHNxRQ?oc=5"
+      "category": "Politics",
+      "title": "ルビオ氏、ソマリア難民を強制送還の標的に設定",
+      "summary": "ルビオ氏がソマリアからの難民を対象とした強制送還政策を打ち出し、移民政策を巡る議論がさらに激化している。",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPVXRXRTN3ZU9SWTgyNEJmcTQ0bkZaSVMzbzJWeGNYN1dJaklXNUdCcXRDNm81endaM01rbHNOZUd6Q2pLaDRpQ1hiM1JsOFp4Zk9rN3daaFVDczAteW56Q1hRRGZrT1NBMXpNNkZYc2hqM3p1WlNPVWhkeW5sanUwcDVNUElTMnJqUF93UmZDT0hPZlpn?oc=5"
     },
     {
       "rank": 17,
       "origin_tab": "global_news",
-      "category": "General",
-      "title": "カナダで放棄されたニューハンプシャー州の飛行機、パイロットの行方は依然として謎に包まれる",
-      "summary": "カナダ国内でニューハンプシャー州登録の放置された小型機が発見された。操縦していたパイロットの行方は依然として不明であり、捜索が続いている。",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE55ZUdqcWhsRjZUNWQ5UkNXOW4wYjdrNDlaSENjSzc1Tk5hS3hYRTNvNFpKSDVDeFdHX1UzSU5wTG9MdUNWUjFRSlB1dHJDRkl4YUFzb2ljUUtQSzBzd0g0UVpWY2o2d0JsOEpoaG9BSQ?oc=5"
+      "category": "Conflict",
+      "title": "米国、セルビアの工場で起きた致命的な爆発事故の背後にロシアのスパイがいると非難",
+      "summary": "セルビアの工場爆発事故に関して、米国政府がロシアの情報機関・スパイが関与しているとの見解を示し、国際的な緊張が高まっている。",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQVnZYaVAxR3NJM1prWlQ5Z3BlbXVINDdiNEZ4V3hQZkZCd1pnVHFmQ2Q1bGNkUV9KWVlNMms1dzF2WHBSSm5fNzRHOU92SjFfQlFrWGFQcjJvY0lGSkpHVkJsdlFPVXlHRmZsN3RpRF9NX2F0TldjX25rOGNoSUs1bTZMR0IxdmZ1OVhvM0FldEltOWVwTUJVWg?oc=5"
     },
     {
       "rank": 18,
       "origin_tab": "global_news",
-      "category": "Culture",
-      "title": "家族や関係者がリャンの葬儀で「我々はジャッキーだ」と表明",
-      "summary": "故リャンの葬儀が執り行われ、参列した家族や関係者らが「我々はジャッキーだ」と声を大にして故人を追悼し、連帯を示した。",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE16QnRTLXVudDdEeXdSSkpMZ0x0RlNqWE9QWkZ1X2VYSzgxcEpHNXpxclRONlpfVk4tb3FHUl85MlNHNVVPOU9vdGxIaG1mRlY5eEtaeDdPZk5iaEVsRzdrdTlBNUlqOGkwcHc3MEZBMHJSNHNiUEVv?oc=5"
+      "category": "Politics",
+      "title": "キューバ指導者、米国との緊張高まる中、攻撃を受ければ「地獄絵図」になると警告",
+      "summary": "米国との対立が激化する中、キューバの指導者が攻撃を受けた場合の報復と徹底抗戦の姿勢を示し、強い警告を発した。",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQbHJKaktsM2NJaGFzVXVTOUMwbGpVNXUxbnpWN1Z4UGtDeDRTVERSeGRsTmI2UzNMc05wMGRfR1cya3dCNU9mSHZQOFZiV2YzY2NaOE5YQWxSWU55U19jcktEQ1J4Q1ZRdldrTjZ1dE1OTWlyNUFvdDFtc054SzNzZDdna2E2bUkxcGpDV2s1ZFhYRkk3SS1GYnlOeENHb1dpbGlmb2M0WXFGUUFRVzdNOFJrME7SAboBQVVfeXFMT2FBNDBFT25IVnFYaEcya1NJV0h5Zkd2b05sYmo0WEx2QzM1Z0VhbDJidmtDU1AtQmRtQ0dRYV9jdGRHNzdsS3lob0Mya3gzU0RpT2pHcGNDeEZqTnp5VnZIV2d3UjBVZzFscFlaZG4xTXJZd3JiSnlmcXZCRmhlUmhLS2ZSOFpjVjQydzl6OS1DbnctY3EtaHdSbVJhekg3RVhRVS14Y0JXLWl0OTV2SnlFWHNEOUNFQkhB?oc=5"
     },
     {
       "rank": 19,
       "origin_tab": "global_news",
-      "category": "Conflict",
-      "title": "ウクライナがクリミアのケルチ橋を再び攻撃、ゼレンスキー氏が長期停戦を要請",
-      "summary": "ウクライナ軍がクリミア半島のケルチ橋を再び攻撃した。一方、ゼレンスキー大統領は戦闘の長期化を踏まえ、より広範な停戦の受け入れを改めて強く求めている。",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQOGZaZXM2YmlwaVQzMFdqQktneHZzM1JXVEtzMTVHd1dQNm04cHFVcExDc3NHMVlieXJXeTZibTl4RWxFWDQ0TXFMZGRYVjlINlM0d0N0UVFmaEhNZmlWYWRxaG5uZExLRjE3Nlp1SXVITVZCQW5fRHAtd20xT21ldnNDTGduT1dDb2pFWG9nWkVIaW5BV1I3VkMwVVJZeXc?oc=5"
+      "category": "Politics",
+      "title": "JD・バンス氏の集会での発言が波紋",
+      "summary": "政治集会における同氏の強気な発言と群衆との衝突について各メディアが報じている。",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQZ25nenVsZVNhZzl0M3ROeWw4Q0hIVVZCV0VHVmtrZmZmREI4TlBrR3k0OWUtTENEY0Z0MU8zbVlxZzZEVk1NLWl5T3VLeXhTUE45OFdGNHNsaFhfdzMzelVUSUVUbnFlYjRTUm5ZYWVNcWxYTDk4dVhYc2ZDbktYcmV1eU80MG9LbTJ6NVVlM3phX3Jra3RTVEdZb3l6bVEtNlpMRnV6OUNoSmgtZzZoQzB6bXFJZWtf?oc=5"
     },
     {
       "rank": 20,
       "origin_tab": "global_news",
-      "category": "Politics",
-      "title": "米議会、エプスティーン資料の追加公開法が成立 トランプ氏の拒否権を覆す",
-      "summary": "米議会は圧倒的多数で大統領の拒否権を無効化し、エプスティーン関連資料の全面的な追加公開を義務付ける法律を成立させた。",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9ONjFTb3VRRDRuWnUzZ3o5a1M5UkMxbzJGMmNXVnF2eVR4T3NQM2ZaajZWN2tRZ2U1emt0LVFrNnVjLTlyeE9wRGJ6NHhBZk1CMXhTd1d5ZGlURWZ4aDJFNtIBZkFVX3lxTE9qU0RyM25HNkw1Z09IREtiOTRMOFppV3BpU0VmckJOVU1wa0dNaENvNnRZSjZ5Mm5ZQm5IVlMwZXBXZ0NFMGk3V3FnaHI2cXN2X1UxZHNjckVEcVlpLWYwSFVGUF9uUQ?oc=5"
+      "category": "Climate",
+      "title": "悪天候がホリデーシーズンの移動に打撃",
+      "summary": "米国内の広範囲にわたる悪天候により、交通機関への影響や移動制限措置が取られている状況が伝えられている。",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxORDREZ0hJQ0JjOFFtWjhOeE5Jd19FYW5yR2k0ZVdIY0ZTMGFYU0FpSFNhOEhJdVpiNl9xTWRjLXlGWUJQOV9YbnE2NDBBZVNYanI3bXlaSU5zY1ZoV3J5cWM2RFdUUzZLRUhRRlVFcjVER3BPWkVGcWVHZFoxTEYxUg?oc=5"
     }
   ]
 };
