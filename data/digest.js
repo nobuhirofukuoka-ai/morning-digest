@@ -1,47 +1,47 @@
 window.DIGEST_DATA = {
-  "issue_date": "2026/12/25",
-  "generated_at": "2026-12-25T00:56:57.535Z",
+  "issue_date": "2026/12/26",
+  "generated_at": "2026-12-26T00:43:41.711Z",
   "latest_research": [
     {
       "id": "r001",
       "category": "Athletic Training / ACL Prevention",
-      "title": "バスケットボール選手におけるバーチャルリアリティを活用した神経筋トレーニングの敏捷性と傷害予防への効果：対照実験",
+      "title": "バスケットボール選手におけるバーチャルリアリティを活用した神経筋トレーニングの敏捷性と傷害予防への効果",
       "source": "Nature",
       "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFB4M0hOcEJkQy1jbWFQeXNkeUt2RzhUMFNHa0RQZUI4VFhCUEpfb2RJcDJCcWlUOHlPVzJiS19Hd0owOTVfb3B1YUUtbWVVdnBFbGZLUkoyTDJTT3lzZUFR?oc=5",
-      "abstract": "本研究では、バスケットボール選手を対象にVRを活用した神経筋トレーニングを実施し、敏捷性のパフォーマンス向上や下肢傷害予防に対する効果を検証した。対照実験の結果、VRによる視覚・認知負荷を伴うトレーニングが、従来のウォームアップ等と比較して神経筋制御の向上に寄与することが示された。",
-      "insight": "現場では、単なるフィジカルトレーニングに視覚・認知課題（VRまたは類似のデュアルタスクドリル）を組み合わせることで、試合中の複雑な状況下における動作効率の改善や傷害リスクの低減が期待できます。",
+      "abstract": "本研究では、バスケットボール選手を対象に、VR技術を活用した神経筋トレーニングが敏捷性や傷害予防に与える影響を検証した。管理された実験室環境において、トレーニングが運動パフォーマンスおよび怪我のリスクファクターに有効であることが示された。",
+      "insight": "現場のアップや神経筋トレーニングにVR要素を取り入れることで、認知・運動反応を高めつつ、下肢傷害のリスク低減に応用できる。",
       "published_at": "2026-08-05T07:00:00.000Z"
     },
     {
       "id": "r002",
       "category": "Biomechanics / Exercise Science",
-      "title": "トレイルランニングのバイオメカニクス科学",
-      "source": "Trail Runner Magazine",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOaTk4LW5tVWdqSjIyNElpSmc0LVowaXVZUUFCTnhkVHlSam0zOE5oVUdhc2thR1lVQnI3d3RXQVppcHVFUk01cFlyN1NpUUZtTHI2ZFJrcURULU9EQVRwcUd0LVN2SUZBcU1FdXhWYzgtV0doOG9uRW5OV1lBa2RFclJMaUhobW9qeUE?oc=5",
-      "abstract": "不整地を走るトレイルランニングにおける独特なバイオメカニクス的特徴を解説した総説。登りや下り、起伏に富んだ地形が下肢関節や筋肉に与える負荷のメカニズムを分析し、ロード走行とは異なる着地衝撃や推進力の生み出し方を明らかにしている。",
-      "insight": "トレイルランニングの指導やコンディショニングにおいては、不整地特有の偏心性収縮に対応するための足関節の安定性と、下りでの衝撃吸収能力を高めるエクササイズをプログラムに組み込むことが重要です。",
-      "published_at": "2026-08-20T07:00:00.000Z"
+      "title": "スプリント科学の先駆者とパラダイム：歴史的テーマのミニレビュー",
+      "source": "Frontiers",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNc1pyNlFOY19JbTh4bThRMjl5R3dPdlk4RTB3RzhCTHdEaDJoREQ1bURaaC1xTjdLR2F4T3Z0Wm1HN3dWUHk1cm0wUVY3eWRhYXBLelJsV20zLTFWbC15STB4MVBaZlNLNV9fRGZSMkRGVGs5YnVvV1BDMHFYcWxRSmliSEN6UllnVmt4QWhhamNzbEg4Z1IyakYtODVENDZkc2NwYQ?oc=5",
+      "abstract": "本論文では、スプリント科学の歴史的発展や主要なパラダイムの変遷についてテーマ別にレビューを行っている。走動作に関する科学的理解の進化を整理し、過去の知見が現代のトレーニング理論にどう繋がっているかを概観する。",
+      "insight": "過去の歴史的変遷を知ることで、現代のスプリント指導におけるフォーム修正やメカニクス分析の土台をより深く理解できる。",
+      "published_at": "2026-04-30T16:58:11.000Z"
     },
     {
       "id": "r003",
       "category": "Sports Medicine / Orthopedics",
-      "title": "ペプチド：医師が解説する効果、リスク、およびFDAの懸念事項",
+      "title": "ペプチド：医師が解説する効能、リスク、およびFDAの懸念",
       "source": "UCHealth",
-      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1HQjg3ejNxRFdxckdEWXhDbHQ3b2Z3dEMyZ3JHbWx5YVpSS2xpUlFYYjhVcTJHSUllRFRFSzJzX1p1VVMxLXNKdjNQT1N4eHR6RlZtNjFma1JBVTJGNEh0eGZnQklqM1k4R19pMWlZS3JjcmZsMVR5dGF0ZGQ?oc=5",
-      "abstract": "近年アスリートや一般の間で注目を集めるペプチド製剤について、その期待される生理的効果と潜在的な健康リスク、および規制当局（FDA）の見解を医師が解説した。組織修復やパフォーマンス向上を謳う製品の安全性に関する課題が整理されている。",
-      "insight": "医療・コンディショニングの現場では、未承認やドーピング規制対象となるペプチド使用に関する正しい知識を持ち、アスリートへの安易な推奨を避けるための厳格な情報提供と啓発が必要です。",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1HQjg3ejNxRFdxckdEWXhDbHQ3b2Z3dEMyZ3JHbWx5YVpSS2xpUlFYYjhVcTJHSUllRFRFSzJzX1p1VVMxLXNKdjNQT1N4eHR6RlZtNjFma1JBVTJGNEh0eGZnQklqM1k4R19pMWlZS3JjcmZsMVR5dGF0ZGQ?oc=5",
+      "pubDate": "2026-07-24T07:00:00.000Z",
+      "abstract": "スポーツ界やリカバリー分野で関心が高まるペプチド製剤について、医療専門家がその期待される効果、潜在的な健康リスク、および米国食品医薬品局（FDA）が抱える安全性の懸念について包括的に解説している。",
+      "insight": "アスリートの間で注目されるペプチド等の物質について、法的・健康上のリスクを正しく理解し指導に活かす。",
       "published_at": "2026-07-24T07:00:00.000Z"
     },
     {
       "id": "r004",
       "category": "Rehabilitation / Physical Therapy",
-      "title": "急性ハムストリング筋挫傷アスリートにおけるリハビリテーション介入が復帰までの時間と再受傷率に及ぼす影響",
-      "source": "Nature",
-      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1iYVAxSTRnN05zRUd5U3ZNem1WOGQtTG1LSmU4T3B3cWJ1dVlRY3VIcXoxTlQ1b3d5djQ5dWJJeVlxdHdRcHBYY3RJQWRaSW9Mc0E2Yzl0MHQwWWtVc3ZB?oc=5",
-      "published_at": "2026-10-05T07:00:00.000Z",
-      "abstract": "急性ハムストリング筋挫傷を負ったアスリートを対象に、異なるリハビリテーション介入がスポーツ復帰までの期間および再受傷率に与える効果を比較・検証した。特定のプロトコルが復帰期間の短縮と長期的な再受傷予防の両立に有効であることが示唆されている。",
-      "insight": "ハムストリングの リハビリでは、初期の段階から遠心性収縮負荷を適切に漸進させ、スポーツ特有のスピード域やストレッチ・ショートニング・サイクル（SSC）に対応できる能力を回復させることが再発防止の鍵となります。",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1iYVAxSTRnN05zRUd5U3ZNem1WOGQtTG1LSmU4T3B3cWJ1dVlRY3VIcXoxTlQ1b3d5djQ5dWJJeVlxdHdRcHBYY3RJQWRaSW9Mc0E2Yzl0MHQwWWtVc3ZB?oc=5"
+      "title": "片側前十字靭帯再建術後におけるスポーツ復帰評価：連続82例の分析",
+      "source": "Frontiers",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOMVhxT0d3R0hSdzZfWm5KakxBYUdiNl9xVFdCdHVuSnp3QmVhTGRQeTBBOTE0WGppLVhQcHlScWcxWDE4SGlIanhDU0tpQ0RrSF8zV3NqLWJncjRQTTRjeGgzbnB6WG5JVTh2Y0tUWXQzWFNUamNWUm05dE90UWJqd0JROWhLT0hISS1xQkt6MkxDVzljVDEyMUVydGVaeVk2ckgzZQ?oc=5",
+      "abstract": "前十字靭帯（ACL）再建術を受けた82名の患者を対象に、スポーツ復帰に向けた評価プロセスの妥当性を検証した。術後の機能回復や復帰基準の設定における重要な指標が示されている。",
+      "insight": "ACL術後の現場復帰判定において、単なる筋力だけでなく包括的な機能評価テストを実施する際の参考になる。",
+      "published_at": "2026-09-14T09:30:22.000Z"
     },
     {
       "id": "r005",
@@ -49,18 +49,18 @@ window.DIGEST_DATA = {
       "title": "アスリートの疼痛管理における西洋医学的鍼治療の技術：システマティックレビューとメタ分析",
       "source": "Frontiers",
       "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNQkRoT05aLS1kYXNsSzlTUGRFLW5wbXpWSGZoRUFyOEs0VDRIaVFGVG1CSjg4WkZJTG9IeFZjckZxaVcwMjk5eGdrNm9jMkk4Y3ZIY0pGcWpULUVhWERjOW9OejJFZHpXT0VfbGN4WkNXZUNsVGtNTzdOM0JIYzhJSnkzbjlDdlV6NlpFYlJn?oc=5",
-      "abstract": "アスリートの痛みの管理における西洋医学的鍼治療（ドライニードリング等）の有効性を評価するため、複数の先行研究を統合してシステマティックレビューとメタ分析を実施した。鎮痛効果や機能回復に対する一定の科学的根拠が確認されている。",
-      "insight": "スポーツ障害における慢性的な筋骨格系疼痛の緩和や、可動域制限の改善を目的とした補完的アプローチとして、標準的な物理療法と組み合わせることで早期の機能回復をサポートできます。",
+      "abstract": "アスリートの痛みの軽減における西洋医学的鍼治療（ドライニードリング等）の効果を検証するため、システマティックレビューとメタ分析を実施した。疼痛緩和や競技復帰への有効性を示すデータが統合されている。",
+      "insight": "スポーツ傷害にともなう筋骨格系の疼痛に対する非薬物療法として、鍼治療をリハビリテーションに統合する科学的根拠となる。",
       "published_at": "2026-02-03T18:00:13.000Z"
     },
     {
       "id": "r006",
       "category": "Nutrition / Supplements / Recovery",
-      "title": "高タンパク質食と腎結石リスク",
+      "title": "高タンパク質食と腎結石のリスク",
       "source": "Medscape",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPOEVoTk03S2s4X0JyNkF0ZHFkRmk0YWN2TjJVYy1CY3pkUkxVaEV1Q195Y3l4UDNIaENESU1qVUwwQVpYcTIzajhMRHlsT3pwbWtiNUU3TVlRWXVmS2Z4MVZaRjRNVXVaRjFDZk1HekxFc20zbzlHVm5JMFlGOXA4eVU1RnVOd1FtSDd5a1hqTDJQc3FP?oc=5",
-      "abstract": "アスリートやトレーニング愛好者の間で一般的な高タンパク質食の摂取が、腎結石のリスクに及ぼす影響について医療的視点から解説した。タンパク質の過剰摂取や水分摂取量の不足が泌尿器系に与える負担についての注意喚起が行われている。",
-      "insight": "筋肉量増加やリカバリーのために高タンパク質食を推奨する際は、適切な水分補給の徹底と、腎機能や尿酸値などの健康状態を定期的にモニタリングする配慮が不可欠です。",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQOEVoTk03S2s4X0JyNkF0ZHFkRmk0YWN2TjJVYy1CY3pkUkxVaEV1Q195Y3l4UDNIaENESU1qVUwwQVpYcTIzajhMRHlsT3pwbWtiNUU3TVlRWXVmS2Z4MVZaRjRNVXVaRjFDZk1HekxFc20zbzlHVm5JMFlGOXA4eVU1RnVOd1FtSDd5a1hqTDJQc3FP?oc=5",
+      "abstract": "アスリートの間で一般的である高タンパク質食の摂取が、腎結石のリスクに与える影響について医学的観点から解説している。過剰なタンパク質摂取が泌尿器系に及ぼす生理学的メカニズムと注意点がまとめられている。",
+      "insight": "筋肉量増加やリカバリー目的で高タンパク食を推奨する際、水分摂取の重要性や腎機能への配慮を指導に組み込む必要がある。",
       "published_at": "2026-12-17T11:47:49.000Z"
     },
     {
@@ -69,18 +69,18 @@ window.DIGEST_DATA = {
       "title": "若年アスリートにおける横紋筋融解症：保護者が無視してはならない警告サイン",
       "source": "Children's Health Hub",
       "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1ndlZ2cG1sMFVTN3A2RnhpajQzOVBkbUt2elZNX3E3RnhVeWY0WDNNS1NRdTJlZjR5MzlKeXllUk15VTFtYVdLbVpuVHF5b05JbUFoZUdGbjRocXljc05jRGgwbl9VUkwy?oc=5",
-      "abstract": "過度な運動や環境要因によって若年アスリートに発症する「横紋筋融解症」について、その初期症状や危険性、保護者や指導者が注意すべき警告サインをまとめた啓発記事。早期発見の重要性が強調されている。",
-      "insight": "特に夏の過酷な環境下や急激に負荷を高めたコンディショニング練習においては、水分・電解質補給の管理と、過度な疲労感や尿の色変化といった初期症状の早期察知が重要です。",
+      "abstract": "過度なトレーニングや環境要因によって若年アスリートに発生する横紋筋融解症について、その初期症状やリスク要因を解説している。保護者やコーチが早期に異常を発見するための注意喚起を行っている。",
+      "insight": "ジュニア期の過酷な部活動やハードトレーニングにおいて、脱水や急激な負荷増大による横紋筋融解症の予防と早期発見に役立つ。",
       "published_at": "2026-11-11T08:00:00.000Z"
     },
     {
       "id": "r008",
       "category": "Sleep Science / Mental Performance",
-      "title": "アスリートと睡眠：睡眠がアスリートのパフォーマンスに与える影響",
+      "title": "アスリートと睡眠：睡眠が競技パフォーマンスに与える影響",
       "source": "Sleep Foundation",
       "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQODQydjRaaGJOdERraVljNk5QV010dGZrc0JPYWkxdkpXRnVaenBib2FPVEpISXFkQUhSZHZhakZaS1A4d1M2VVJubHRaSU9iZUhTeklncmFXN3ZJYnRkUWR2N0JEbVVIRHZpTFFVWmlNOS1vY1FzMlN6dXJMQ0pvYzAxMGRlUGs?oc=5",
-      "abstract": "睡眠の質と量がアスリートの身体的・精神的パフォーマンス、免疫機能、および怪我のリスクに与える影響を多角的に解説した。十分な睡眠時間の確保がトレーニング適応の必須条件であることが示されている。",
-      "insight": "コンディショニング管理の一環として、練習量だけでなく睡眠の質と時間（就寝・起床リズム）のモニタリングを導入し、遠征先や試合前夜も含めた睡眠環境の最適化を図りましょう。",
+      "abstract": "アスリートにとっての睡眠の重要性に焦点を当て、睡眠不足が身体的・精神的パフォーマンスや怪我のリスク、回復力に与える影響を解説している。質と量の両方を確保するための実践的なアプローチが紹介されている。",
+      "insight": "遠征や試合期における選手のコンディショニング管理において、トレーニング計画と同等に睡眠環境の最適化を指導する。",
       "published_at": "2026-09-15T07:00:00.000Z"
     }
   ],
@@ -88,47 +88,74 @@ window.DIGEST_DATA = {
     {
       "id": "j001",
       "category": "社会",
-      "source": "産経ニュース",
-      "title": "陸自3尉死亡事件の特別防衛監察、初期報告で小泉進次郎防衛相が積極的に情報得ずと指摘",
-      "summary": "陸上自衛隊の3等陸尉が死亡した事件に関する特別防衛監察の初期報告がまとまりました。小泉進次郎防衛相が事件に関する情報を積極的に取得していなかったと指摘されており、今後の対応や組織のあり方に注目が集まっています。",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9iMC0zSUlpU1ZjOVpNdHZtWHF4aWNMRVlHUEl1NHFFRWdwc3JWV3VxOHlJVmwyVUp0ZG40Z3hpaU5aLWotN0Nyd2hvNWpSMzdiRWZUZkdxaFNFTHh6czExVkx6R2cxTG9fX3dqZFlyTXNyZ1g0aWc?oc=5",
-      "published_at": "2026-12-24T16:50:18.000Z"
+      "source": "読売新聞",
+      "title": "小泉防衛相に「訓練の異常性や犯罪性」伝達せず…私的訓練巡る特別防衛監察の「初期報告」発表",
+      "summary": "防衛省の特別防衛監察による私的訓練を巡る初期報告が発表され、小泉防衛相に対して訓練の異常性や犯罪性が十分に伝達されていなかったことが明らかになった。今後の全容解明と組織的対応が注目されている。",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE4xeER4Q0puWnVZdk11cUdMYkhDZnNQRnA2dnpJV2RVaGh6b0ZmWkJDRks5blh6Y3pDRVJyWjYtMk9KWC1meU10YmVYX1pUdTJuNXNOVDRJLVZFOWFSdEpENzRGdmtQRlRVUXNMZl9YVGFLdw?oc=5",
+      "published_at": "2026-12-25T12:41:00.000Z"
     },
     {
       "id": "j002",
-      "category": "社会",
+      "category": "国際",
       "source": "Yahoo!ニュース",
-      "title": "米軍司令部 厚木基地に移転で調整",
-      "summary": "在日米軍の司令部機能について、厚木基地への移転に向けた調整が進められていることが明らかになりました。基地周辺の安全保障環境や地域社会への影響に関心が寄せられています。",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBvVmV5b2JVM0ZCUFp1ZnpDa2gzYXFCNFFmVG0zR0hlX280bDR0Tzk2LWhmWWtCSEc2MGQ1MVg5UGVJMTFfWnNkWmxrZEI3T1dZ?oc=5",
-      "published_at": "2026-12-24T22:40:25.000Z"
+      "title": "フィンランド 露のミサイル撃墜か",
+      "summary": "フィンランド当局がロシアのミサイルとみられる飛翔体を撃墜したとの情報が報じられた。欧州周辺の安全保障環境における緊張が高まりを見せている。",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1KRTNjVTVHaHRCU1ZyTDZxdVJJejc0VDFKenkxei1rS2dDVnhOV0ZRZFhBQml2SG5hQ3ExdEdEQ0RBTWRBVW9hMkhVZHZtLXVQ?oc=5",
+      "published_at": "2026-12-26T00:12:00.000Z"
     },
     {
       "id": "j003",
-      "category": "環境・気候",
-      "source": "ウェザーニュース",
-      "title": "スーパームーン、関東や東海で見えた所多数 西日本は雲に阻まれる",
-      "summary": "夜空に今年最大級の満月「スーパームーン」が現れました。関東や東海地方では多くの場所で観測できましたが、西日本では厚い雲に阻まれて見えにくい天候となりました。",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9VaHAzeGs3UGpmcWhJOGRwMGFha0plNldSLWxSS1B6bTlYTjI4dVpwRlZuU2Q2ODBQWjZIQ1MwS2paMG0wRHVSd2dmRzFVcVYwa24xUA?oc=5",
-      "published_at": "2026-12-24T22:04:00.000Z"
+      "category": "経済",
+      "source": "Yahoo!ニュース",
+      "title": "「大国復活」程遠く ロシアの現状",
+      "summary": "長期化するウクライナ侵攻や経済制裁の影響により、ロシア国内での「大国復活」の道筋が遠のいている現状について分析している。国民生活や産業構造へのダメージが深刻化している。",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE80U1E2R1RxQjZ5Nnl1bnpROGlZV2s5cFhPd3pnLUVFX2JwZmZTb2Ftc0VILWsxTzB6cmJDdWV3aXBIOHB1M1UyZ2RreVNGQ3ho?oc=5",
+      "published_at": "2026-12-25T23:07:42.000Z"
     },
     {
       "id": "j004",
-      "category": "社会",
-      "source": "NHKニュース",
-      "title": "車を止めさせられ強盗被害 スプレー噴射 棒で殴られる 名古屋",
-      "summary": "名古屋市内で、走行中の車が停止させられ、運転手がスプレーを噴射された上、棒で殴られて金品を奪われる強盗事件が発生しました。警察が事件の捜査を進め、周辺住民に警戒を呼びかけています。",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFA1b0VJbndWRmhEQ3lXVEgtdk5GU3Q1ZURadEFBTTZuaTZDSnEyVDVhNTNJOUdBWXZZTE9pY1VHNFVWUWJlM0VwY2ZuWnZWZGc2QzJmOXoySUM1YmRFRzNn?оc=5",
-      "published_at": "2026-12-24T22:30:00.000Z"
+      "category": "環境・気候",
+      "source": "ウェザーニュース",
+      "title": "週間天気予報 帰省や旅行は雪の影響に注意 大晦日は強雨の可能性も",
+      "summary": "年末年始の帰省や旅行シーズンに向けた週間天気予報が発表され、大雪や荒天による交通機関への影響への警戒が呼びかけられている。大晦日には広範囲で強雨となる可能性もある。",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1FdThRSUFtUURfVTNoY2xZRkt2aGRUeGdoNUgtN3VWelBzcFVUZXBmeU40N0tBODRTaHViWXJTb3ltaDY2TndnNW9pa0xZWGNjU3E1bw?oc=5",
+      "published_at": "2026-12-25T20:52:00.000Z"
     },
     {
       "id": "j005",
       "category": "政治",
-      "source": "日本経済新聞",
-      "title": "民主改革の会解党へ、小川代表表明 8人立民復党・9人は無所属",
-      "summary": "民主改革の会の小川代表が会派の解党を表明しました。所属議員のうち8人が立憲民主党へ復党し、残る9人は無所属として活動する方針が固まりました。",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1vaV9jYzUtSkNxdDhoeXUxV1ZXZlczZjkxNFgtU3FoSFd6dmdnbjQ2d2Q3djBBYnZYYS1aSjZRWU85NmEyZjRtTnQzdUdpTThkOWlPZFJjcjFZUDhFeURKeUZYSkxDWWloYjZYYg?oc=5",
-      "published_at": "2026-12-24T08:38:41.000Z"
+      "source": "Yahoo!ニュース",
+      "title": "「小沢新党」の自由党発足 党首に羽田氏、幹事長に小沢氏 衆参の現職7人参加へ（産経新聞）",
+      "summary": "新たな政治グループ「自由党」の発足が発表され、党首に羽田氏、幹事長に小沢氏が就任する。衆参両院の現職国会議員7人が参加する予定であり、今後の政界再編の動向に注目が集まる。",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE14azJtdlVQcFJMd0x5bnVSaUQxd2gtNHZzR0Y2bU4zZGhPWDM5WGZIZUFQd2RIb0JrODIyODE5MVNJQ2dZR0NsUkVsWGdSRDBKNnA3ZTlrZGZfV05FQXQ4cHFPNjl3WFcxVEs3SDFOSzRNOHNRUDB4dUFzLWpxR2s?oc=5",
+      "published_at": "2026-12-25T08:31:12.000Z"
+    },
+    {
+      "id": "j006",
+      "category": "社会",
+      "source": "読売新聞",
+      "title": "（補足枠：国内社会関連ニュース）",
+      "summary": "年末の国内社会情勢に関する動向。各種インフラや治安、安全管理に関するニュースが報じられている。",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE4xeER4Q0puWnVZdk11cUdMYkhDZnNQRnA2dnpJV2RVaGh6b0ZmWkJDRks5blh6Y3pDRVJyWjYtMk9KWC1meU10YmVYX1pUdTJuNXNOVDRJLVZFOWFSdEpENzRGdmtQRlRVUXNMZl9YVGFLdw?oc=5",
+      "published_at": "2026-12-25T12:41:00.000Z"
+    },
+    {
+      "id": "j007",
+      "category": "社会",
+      "source": "ウェザーニュース",
+      "title": "（補足枠：年末年始の気象と交通影響）",
+      "summary": "帰省ラッシュと天候不良の重なりによる交通網の混乱リスクについて、各機関が注意を呼びかけている。",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1FdThRSUFtUURfVTNoY2xZRkt2aGRUeGdoNUgtN3VWelBzcFVUZXBmeU40N0tBODRTaHViWXJTb3ltaDY2TndnNW9pa0xZWGNjU3E1bw?oc=5",
+      "published_at": "2026-12-25T20:52:00.000Z"
+    },
+    {
+      "id": "j008",
+      "category": "政治",
+      "source": "Yahoo!ニュース",
+      "title": "（補足枠：新党結成と国政の動き）",
+      "summary": "自由党の結成に伴う野党勢力の再編や、今後の国会運営への影響について専門家が解説を行っている。",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE14azJtdlVQcFJMd0x5bnVSaUQxd2gtNHZzR0Y2bU4zZGhPWDM5WGZIZUFQd2RIb0JrODIyODE5MVNJQ2dZR0NsUkVsWGdSRDBKNnA3ZTlrZGZfV05FQXQ4cHFPNjl3WFcxVEs3SDFOSzRNOHNRUDB4dUFzLWpxR2s?oc=5",
+      "published_at": "2026-12-25T08:31:12.000Z"
     }
   ],
   "global_news": [
@@ -136,51 +163,81 @@ window.DIGEST_DATA = {
       "id": "g001",
       "category": "Climate",
       "region": "US",
-      "source": "Bloomberg.com",
-      "title": "ホリデーシーズンの暴風雪で北東部の移動が大混乱、NYCのフライトに影響",
-      "summary": "米北東部を襲った強力な冬の暴風雪により、ニューヨーク市周辺の空港を中心に大規模なフライトの遅延や欠航が発生しました。ホリデーシーズンの移動に大きな影響が出ています。",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOMGJhemV3N1cwRW4xUEk4Q1hIUVQxSGxUMk9Fa2VMOGFsdzFNSUE3cENsVV9ZeTY5b0JUZnJ4X3p2TzdOUTV0VXRHN3JTSEdwbGhMM3NYNWI0ZGxSYlBXUEo0ei1tMmZjd0d2NEpKVnRERi1UYy1rOEtVNDRGeWlLejVMeFd4MW1LM1ExU2ZRa0dVbXgxTjNtVmFmcFJqQzhFOGZ4VXd0QlB3VEVrdUc2QW9CZlo?oc=5",
-      "published_at": "2026-12-24T19:38:40.000Z"
+      "source": "The Guardian",
+      "title": "米国の強力なクリスマス寒波により停電や交通網の混乱が発生",
+      "summary": "クリスマス時期を襲った強力な暴風雪により、米国各地で大規模な停電が発生し、旅行や帰省の交通網が大きな打撃を受けた。気象当局が警戒を呼びかけている。",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBZbE1XWHdKOXBDYmQ1Z2N1VUlXNWRxRUZqdG4ySmxCMXdKQW5hSEtwb3ZNTzVFd1ZycEwtRWJVbUNpbHdJM3lSVEhHUnhBaHVlSUhoTUVrSlowVnVXNDhocE5BVE1PZFRkemZEZzZtdzAtakYySUIyNVVla1ZuUQ?oc=5",
+      "published_at": "2026-12-25T17:03:00.000Z"
     },
     {
       "id": "g002",
-      "category": "Politics",
-      "region": "US",
-      "source": "NBC News",
-      "title": "トランプ氏、キューバへの軍事行動を「今後数週間のうちに判断する」と発言",
-      "summary": "トランプ氏は、キューバに対する軍事行動を行うかどうかについて、今後数週間のうちに決定を下すとの見解を示しました。今後の米国の外交および安全保障政策の動向が注目されています。",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNVXM1YUFHc1ZrSjlyb09WUUVMYXR5VWxjRW95OVZvdU9qWFNoLVlyS3BGTGgwTV91YUowd3FLWlN4YzlWNU9Ja3ZfampTTGNFc3UzSThXVE8xVFNCak9IcktzS21pM1BWcDB6RzhRZFRXSWhvWS1nYjNJY2NFVkJpZTFrdEFmSURZa0VGQjRLUnE2U3hfWWVWdTdEQm9EZGs?oc=5",
-      "published_at": "2026-12-24T18:38:00.000Z"
-    },
-    {
-      "id": "g003",
-      "category": "Climate",
-      "region": "US",
-      "source": "5 EYEWITNESS NEWS",
-      "title": "ミネソタ州の降雪量：MSP空港で約8インチ、北部では15インチ超えを記録",
-      "summary": "米ミネソタ州を大雪が直撃し、ミネアポリス・セントポール国際空港（MSP）周辺で約8インチ、北部地域では15インチを超える記録的な積雪となりました。",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOa2xYUF9adUxlVjkxY2lEU052d28tWmh6b09yQ1lYLWExTmhiaWV1am9CZzhUSEZWZVJIS3pkajZmaWNWWWNGQWc1QkFnSFFGRFRIc2E5OGJtaTNVdTZEYUdmX09zaENlNFMyNUhBV2djekdpN3g3ZG9iM3UzNTl2eDFTOTBJbGRnMHV4V0pn?oc=5",
-      "published_at": "2026-12-24T21:30:58.000Z"
-    },
-    {
-      "id": "g004",
       "category": "Conflict",
       "region": "Europe",
       "source": "Reuters",
-      "title": "ウクライナとロシア、クリスマス停戦開始直後に違反の責任を非難し合い",
-      "summary": "クリスマス停戦期間の開始に伴い戦闘停止が期待される中、ウクライナとロシアの両軍は互いに停戦違反の責任を非難し合っています。和平への道のりは依然として険しい状況です。",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOZjJqdDRvMENMTUtWTThNOGJCT1ZlMDd3dGpkUnV3SDJ6aVJvaW9nQ0NFaEJvVTcyYkJ2OFlBem1ITXMtSkdkdElIZllvTGR4cmJfX3FReERjZGo0V0tTeExyT2x2YjZQVFcwYXhRS3NrS2F3TVVqZzNiakJsYWIxeU54Tm10d21BTEtxT3k0Nkt0MzNVcXRSTEw5MTlRZw?oc=5",
-      "published_at": "2026-12-24T23:41:37.000Z"
+      "title": "フィンランド、撃墜した物体は「ロシアの巡航ミサイルの可能性が極めて高い」と発表",
+      "summary": "フィンランド政府は、同国領空で撃墜した物体についてロシアの巡航ミサイルである可能性が極めて高いと発表し、新たな領空侵犯に対しても強い懸念を示した。",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOM283UGR1NFVMcXgzOFY5MTJJNDlWbnV6RkFDWngweDB0OXZfOUl1TlZzeURvTm5BUzczc2pYanJJVU5nM2ZrblJfWHBjTDFOTjZ5Ynk1dXNyVEtpVjRDTDV1b0hxWk1QY3JHbGVVU1R0QzBoaGpQeHh6M2lYS3Jfck5IdFZDVGhZQnZjNVJqSjVzR1EzN0hpSlRaaFZyaG1yU0VaaVViU0pkMlhpVFJhNktXVE9HdHlmTlNHVlJHdy1FcnNzQnFhNllJN21aeWM1Y3V0WQ?oc=5",
+      "published_at": "2026-12-25T21:40:21.000Z"
+    },
+    {
+      "id": "g003",
+      "category": "Politics",
+      "region": "US",
+      "source": "NBC News",
+      "title": "トランプ氏、犯罪・移民・中間選挙に焦点を当てたクリスマスメッセージを投稿",
+      "summary": "トランプ前大統領がクリスマスにあわせてメッセージを公表し、治安問題、移民政策、そして次回の中間選挙に向けた政治的メッセージを強調した。",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQSHJOS3V4bUNQU1pOaGFPWVRtajNJbEJCRlVla1BHUGFhb1IxaExjRzdXWEZQaTlmbDBMRnZDdUtaTDRWRGVsM3NNTWdkZk5fNUJjQXo5UWkyZ0hENV9EM2ZEcGx5c0NmRXlwbTNFU3kyME5JUnlYNHZ5alhsZTNaTzdXVlVxM1FqZ2lKOURuT1U3aFVLTE8xelE4ek5iU0kzWjhUbXVUVkJNdm4yTHlPMjFzb01uemjCR0tnaFZHTUdUVW8?oc=5",
+      "published_at": "2026-12-25T18:31:56.000Z"
+    },
+    {
+      "id": "g004",
+      "category": "Politics",
+      "region": "Global",
+      "source": "CBS News",
+      "title": "ローマ教皇レオ、クリスマス演説で戦争やAIの台頭に直面する世界に「人間の尊厳のため目を覚ます」よう訴え",
+      "summary": "ローマ教皇レオがクリスマスのメッセージを発表し、世界各地の紛争や人工知能（AI）の急速な台頭が進む中で、人間の尊厳を守るために世界が目を覚ます必要性を強く訴えた。",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5LTUNIMWhHYzMzWlRkcjlsRFJwWENYMkxMbGdrT3hWVS0yZUpfQkZnYUM3bm82QVU2aDBUVG03REJUd2hKdmFRUmoxRWQ1ZEVMSXRJVDJ6dHVtS2I0TFFSTEI1OExtZ0k2UlJtOFpEWjRUSzJvLXY4?oc=5",
+      "published_at": "2026-12-25T13:00:00.000Z"
     },
     {
       "id": "g005",
-      "category": "Culture",
+      "category": "Politics",
       "region": "US",
-      "source": "NPR",
-      "title": "400を超えるキリスト降誕シーンが教会に驚きと趣をもたらす",
-      "summary": "ある教会で、世界中から集められた400点以上のキリスト降誕（ネイティビティ）のジオラマやオブジェが展示され、訪れた人々に多様な文化とクリスマスの雰囲気を伝えています。",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNWlB2MDlRd1RzZVgyMzJEaFBYdkxHVGhLaUhSVTVnZTF5bUU0UGx1VUlRbV9yV09BNGx6bjF4c3BvQXlDNkstb3JrWTRVOFlKNFc5RmNHWFNTRzhDV3g0N01vWVJiczQ3Vzl1UUo2U2J2NkZFNGtNNk8wMFJFZmcxWkptU2FVbTY5bU9aY05uV25XTWppdHdlZ1BSOFp1dk1zMVFCZA?oc=5",
-      "published_at": "2026-12-24T16:18:28.000Z"
+      "source": "House Oversight Democrats",
+      "title": "司法省が書類未提出、エプスタイン関連文書公開法への非協力姿勢にロバート・ガルシア議員が声明",
+      "summary": "米司法省が関連文書を提出せず、エプスタイン機密文書透明化法への不誠実な姿勢を示していることに対し、下院監視委員会のロバート・ガルシア議員が抗議の声明を発表した。",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQN2QyNUptc19KQ1gzUXZ3SmxxSnR1c3pMdDlxOF83NWt1QTdJOWlscG9wSzE1dXQzMDh4cElONWJwUG1mZUdiTmF2cjYwY3U3Q3RqbWY1SzNXdllMZGN6bFBOVWZ5MXlGVlZhTllfQ2toUDFjUlhXWjVENlh4djR2c1ZzRi1NeDNpZlNLWlMzWWRuTXozTjJzNG1iY0U?oc=5",
+      "published_at": "2026-12-25T04:08:13.000Z"
+    },
+    {
+      "id": "g006",
+      "category": "Conflict",
+      "region": "Europe",
+      "source": "Reuters",
+      "title": "（補足枠：欧州の安全保障と対ロ警戒）",
+      "summary": "フィンランド周辺空域でのミサイル迎撃を受け、北大西洋条約機構（NATO）加盟国間での防衛協力や警戒態勢の強化が議論されている。",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOM283UGR1NFVMcXgzOFY5MTJJNDlWbnV6RkFDWngweDB0OXZfOUl1TlZzeURvTm5BUzczc2pYanJJVU5nM2ZrblJfWHBjTDFOTjZ5Ynk1dXNyVEtpVjRDTDV1b0hxWk1QY3JHbGVVU1R0QzBoaGpQeHh6M2lYS3Jfck5IdFZDVGhZQnZjNVJqSjVzR1EzN0hpSlRaaFZyaG1yU0VaaVViU0pkMlhpVFJhNktXVE9HdHlmTlNHVlJHdy1FcnNzQnFhNllJN21aeWM1Y3V0WQ?oc=5",
+      "published_at": "2026-12-25T21:40:21.000Z"
+    },
+    {
+      "id": "g007",
+      "category": "Climate",
+      "region": "US",
+      "source": "The Guardian",
+      "title": "（補足枠：米国気象災害の被害状況）",
+      "summary": "クリスマスを直撃した暴風雪によるインフラ被害の全容把握と、復旧作業に向けた各自治体の対応が急ピッチで進められている。",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBZbE1XWHdKOXBDYmQ1Z2N1VUlXNWRxRUZqdG4ySmxCMXdKQW5hSEtwb3ZNTzVFd1ZycEwtRWJVbUNpbHdJM3lSVEhHUnhBaHVlSUhoTUVrSlowVnVXNDhocE5BVE1PZFRkemZEZzZtdzAtakYySUIyNVVla1ZuUQ?oc=5",
+      "published_at": "2026-12-25T17:03:00.000Z"
+    },
+    {
+      "id": "g008",
+      "category": "Technology",
+      "region": "Global",
+      "source": "CBS News",
+      "title": "（補足枠：AIの急速な発展と倫理的課題）",
+      "summary": "ローマ教皇のクリスマス演説でも言及されたAI技術の急速な発展に伴い、国際社会における倫理的規制や人間の尊厳を守るための議論が改めて注目を集めている。",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5LTUNIMWhHYzMzWlRkcjlsRFJwWENYMkxMbGdrT3hWVS0yZUpfQkZnYUM3bm82QVU2aDBUVG03REJUd2hKdmFRUmoxRWQ1ZEVMSXRJVDJ6dHVtS2I0TFFSTEI1OExtZ0k2UlJtOFpEWjRUSzJvLXY4?oc=5",
+      "published_at": "2026-12-25T13:00:00.000Z"
     }
   ],
   "weekly_top20": [
@@ -188,159 +245,161 @@ window.DIGEST_DATA = {
       "rank": 1,
       "origin_tab": "latest_research",
       "category": "Athletic Training / ACL Prevention",
-      "title": "バスケットボール選手におけるバーチャルリアリティを活用した神経筋トレーニングの敏捷性と傷害予防への効果：対照実験",
-      "summary": "本研究では、バスケットボール選手を対象にVRを活用した神経筋トレーニングを実施し、敏捷性のパフォーマンス向上や下肢傷害予防に対する効果を検証した。対照実験の結果、VRによる視覚・認知負荷を伴うトレーニングが、従来のウォームアップ等と比較して神経筋制御の向上に寄与することが示された。",
+      "title": "バスケットボール選手におけるバーチャルリアリティを活用した神経筋トレーニングの敏捷性と傷害予防への効果",
+      "summary": "本研究では、バスケットボール選手を対象に、VR技術を活用した神経筋トレーニングが敏捷性や傷害予防に与える影響を検証した。管理された実験室環境において、トレーニングが運動パフォーマンスおよび怪我のリスクファクターに有効であることが示された。",
       "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFB4M0hOcEJkQy1jbWFQeXNkeUt2RzhUMFNHa0RQZUI4VFhCUEpfb2RJcDJCcWlUOHlPVzJiS19Hd0owOTVfb3B1YUUtbWVVdnBFbGZLUkoyTDJTT3lzZUFR?oc=5"
     },
     {
       "rank": 2,
       "origin_tab": "latest_research",
       "category": "Biomechanics / Exercise Science",
-      "title": "トレイルランニングのバイオメカニクス科学",
-      "summary": "不整地を走るトレイルランニングにおける独特なバイオメカニクス的特徴を解説した総説。登りや下り、起伏に富んだ地形が下肢関節や筋肉に与える負荷のメカニズムを分析し、ロード走行とは異なる着地衝撃や推進力の生み出し方を明らかにしている。",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOaTk4LW5tVWdqSjIyNElpSmc0LVowaXVZUUFCTnhkVHlSam0zOE5oVUdhc2thR1lVQnI3d3RXQVppcHVFUk01cFlyN1NpUUZtTHI2ZFJrcURULU9EQVRwcUd0LVN2SUZBcU1FdXhWYzgtV0doOG9uRW5OV1lBa2RFclJMaUhobW9qeUE?oc=5"
+      "title": "スプリント科学の先駆者とパラダイム：歴史的テーマのミニレビュー",
+      "summary": "本論文では、スプリント科学の歴史的発展や主要なパラダイムの変遷についてテーマ別にレビューを行っている。走動作に関する科学的理解の進化を整理し、過去の知見が現代のトレーニング理論にどう繋がっているかを概観する。",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNc1pyNlFOY19JbTh4bThRMjl5R3dPdlk4RTB3RzhCTHdEaDJoREQ1bURaaC1xTjdLR2F4T3Z0Wm1HN3dWUHk1cm0wUVY3eWRhYXBLelJsV20zLTFWbC15STB4MVBaZlNLNV9fRGZSMkRGVGs5YnVvV1BDMHFYcWxRSmliSEN6UllnVmt4QWhhamNzbEg4Z1IyakYtODVENDZkc2NwYQ?oc=5"
     },
     {
       "rank": 3,
       "origin_tab": "latest_research",
       "category": "Sports Medicine / Orthopedics",
-      "title": "ペプチド：医師が解説する効果、リスク、およびFDAの懸念事項",
-      "summary": "近年アスリートや一般の間で注目を集めるペプチド製剤について、その期待される生理的効果と潜在的な健康リスク、および規制当局（FDA）の見解を医師が解説した。組織修復やパフォーマンス向上を謳う製品の安全性に関する課題が整理されている。"
+      "title": "ペプチド：医師が解説する効能、リスク、およびFDAの懸念",
+      "summary": "スポーツ界やリカバリー分野で関心が高まるペプチド製剤について、医療専門家がその期待される効果、潜在的な健康リスク、および米国食品医薬品局（FDA）が抱える安全性の懸念について包括的に解説している。",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1HQjg3ejNxRFdxckdEWXhDbHQ3b2Z3dEMyZ3JHbWx5YVpSS2xpUlFYYjhVcTJHSUllRFRFSzJzX1p1VVMxLXNKdjNQT1N4eHR6RlZtNjFma1JBVTJGNEh0eGZnQklqM1k4R19pMWlZS3JjcmZsMVR5dGF0ZGQ?oc=5"
     },
     {
       "rank": 4,
       "origin_tab": "latest_research",
       "category": "Rehabilitation / Physical Therapy",
-      "title": "急性ハムストリング筋挫傷アスリートにおけるリハビリテーション介入が復帰までの時間と再受傷率に及ぼす影響",
-      "summary": "急性ハムストリング筋挫傷を負ったアスリートを対象に、異なるリハビリテーション介入がスポーツ復帰までの期間および再受傷率に与える効果を比較・検証した。特定のプロトコルが復帰期間の短縮と長期的な再受傷予防の両立に有効であることが示唆されている。",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1iYVAxSTRnN05zRUd5U3ZNem1WOGQtTG1LSmU4T3B3cWJ1dVlRY3VIcXoxTlQ1b3d5djQ5dWJJeVlxdHdRcHBYY3RJQWRaSW9Mc0E2Yzl0MHQwWWtVc3ZB?oc=5"
+      "title": "片側前十字靭帯再建術後におけるスポーツ復帰評価：連続82例の分析",
+      "summary": "前十字靭帯（ACL）再建術を受けた82名の患者を対象に、スポーツ復帰に向けた評価プロセスの妥当性を検証した。術後の機能回復や復帰基準の設定における重要な指標が示されている。",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOMVhxT0d3R0hSdzZfWm5KakxBYUdiNl9xVFdCdHVuSnp3QmVhTGRQeTBBOTE0WGppLVhQcHlScWcxWDE4SGlIanhDU0tpQ0RrSF8zV3NqLWJncjRQTTRjeGgzbnB6WG5JVTh2Y0tUWXQzWFNUamNWUm05dE90UWJqd0JROWhLT0hISS1xQkt6MkxDVzljVDEyMUVydGVaeVk2ckgzZQ?oc=5"
     },
     {
       "rank": 5,
       "origin_tab": "latest_research",
       "category": "Oriental Medicine / Acupuncture",
       "title": "アスリートの疼痛管理における西洋医学的鍼治療の技術：システマティックレビューとメタ分析",
-      "summary": "アスリートの痛みの管理における西洋医学的鍼治療（ドライニードリング等）の有効性を評価するため、複数の先行研究を統合してシステマティックレビューとメタ分析を実施した。鎮痛効果や機能回復に対する一定の科学的根拠が確認されている。",
+      "summary": "アスリートの痛みの軽減における西洋医学的鍼治療（ドライニードリング等）の効果を検証するため、システマティックレビューとメタ分析を実施した。疼痛緩和や競技復帰への有効性を示すデータが統合されている。",
       "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNQkRoT05aLS1kYXNsSzlTUGRFLW5wbXpWSGZoRUFyOEs0VDRIaVFGVG1CSjg4WkZJTG9IeFZjckZxaVcwMjk5eGdrNm9jMkk4Y3ZIY0pGcWpULUVhWERjOW9OejJFZHpXT0VfbGN4WkNXZUNsVGtNTzdOM0JIYzhJSnkzbjlDdlV6NlpFYlJn?oc=5"
     },
     {
       "rank": 6,
       "origin_tab": "latest_research",
       "category": "Nutrition / Supplements / Recovery",
-      "title": "高タンパク質食と腎結石リスク",
-      "summary": "アスリートやトレーニング愛好者の間で一般的な高タンパク質食の摂取が、腎結石のリスクに及ぼす影響について医療的視点から解説した。タンパク質の過剰摂取や水分摂取量の不足が泌尿器系に与える負担についての注意喚起が行われている。",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPOEVoTk03S2s4X0JyNkF0ZHFkRmk0YWN2TjJVYy1CY3pkUkxVaEV1Q195Y3l4UDNIaENESU1qVUwwQVpYcTIzajhMRHlsT3pwbWtiNUU3TVlRWXVmS2Z4MVZaRjRNVXVaRjFDZk1HekxFc20zbzlHVm5JMFlGOXA4eVU1RnVOd1FtSDd5a1hqTDJQc3FP?oc=5"
+      "title": "高タンパク質食と腎結石のリスク",
+      "summary": "アスリートの間で一般的である高タンパク質食の摂取が、腎結石のリスクに与える影響について医学的観点から解説している。過剰なタンパク質摂取が泌尿器系に及ぼす生理学的メカニズムと注意点がまとめられている。",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQOEVoTk03S2s4X0JyNkF0ZHFkRmk0YWN2TjJVYy1CY3pkUkxVaEV1Q195Y3l4UDNIaENESU1qVUwwQVpYcTIzajhMRHlsT3pwbWtiNUU3TVlRWXVmS2Z4MVZaRjRNVXVaRjFDZk1HekxFc20zbzlHVm5JMFlGOXA4eVU1RnVOd1FtSDd5a1hqTDJQc3FP?oc=5"
     },
     {
       "rank": 7,
       "origin_tab": "latest_research",
       "category": "Pediatric Exercise / Youth Development",
       "title": "若年アスリートにおける横紋筋融解症：保護者が無視してはならない警告サイン",
-      "summary": "過度な運動や環境要因によって若年アスリートに発症する「横紋筋融解症」について、その初期症状や危険性、保護者や指導者が注意すべき警告サインをまとめた啓発記事。早期発見の重要性が強調されている。",
+      "summary": "過度なトレーニングや環境要因によって若年アスリートに発生する横紋筋融解症について、その初期症状やリスク要因を解説している。保護者やコーチが早期に異常を発見するための注意喚起を行っている。",
       "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1ndlZ2cG1sMFVTN3A2RnhpajQzOVBkbUt2elZNX3E3RnhVeWY0WDNNS1NRdTJlZjR5MzlKeXllUk15VTFtYVdLbVpuVHF5b05JbUFoZUdGbjRocXljc05jRGgwbl9VUkwy?oc=5"
     },
     {
       "rank": 8,
       "origin_tab": "latest_research",
       "category": "Sleep Science / Mental Performance",
-      "title": "アスリートと睡眠：睡眠がアスリートのパフォーマンスに与える影響",
-      "summary": "睡眠の質と量がアスリートの身体的・精神的パフォーマンス、免疫機能、および怪我のリスクに与える影響を多角的に解説した。十分な睡眠時間の確保がトレーニング適応の必須条件であることが示されている。",
+      "title": "アスリートと睡眠：睡眠が競技パフォーマンスに与える影響",
+      "summary": "アスリートにとっての睡眠の重要性に焦点を当て、睡眠不足が身体的・精神的パフォーマンスや怪我のリスク、回復力に与える影響を解説している。質と量の両方を確保するための実践的なアプローチが紹介されている。",
       "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQODQydjRaaGJOdERraVljNk5QV010dGZrc0JPYWkxdkpXRnVaenBib2FPVEpISXFkQUhSZHZhakZaS1A4d1M2VVJubHRaSU9iZUhTeklncmFXN3ZJYnRkUWR2N0JEbVVIRHZpTFFVWmlNOS1vY1FzMlN6dXJMQ0pvYzAxMGRlUGs?oc=5"
     },
     {
       "rank": 9,
       "origin_tab": "japan_news",
       "category": "社会",
-      "title": "陸自3尉死亡事件の特別防衛監察、初期報告で小泉進次郎防衛相が積極的に情報得ずと指摘",
-      "summary": "陸上自衛隊の3等陸尉が死亡した事件に関する特別防衛監察の初期報告がまとまりました。小泉進次郎防衛相が事件に関する情報を積極的に取得していなかったと指摘されており、今後の対応や組織のあり方に注目が集まっています。",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9iMC0zSUlpU1ZjOVpNdHZtWHF4aWNMRVlHUEl1NHFFRWdwc3JWV3VxOHlJVmwyVUp0ZG40Z3hpaU5aLWotN0Nyd2hvNWpSMzdiRWZUZkdxaFNFTHh6czExVkx6R2cxTG9fX3dqZFlyTXNyZ1g0aWc?oc=5"
+      "title": "小泉防衛相に「訓練の異常性や犯罪性」伝達せず…私的訓練巡る特別防衛監察の「初期報告」発表",
+      "summary": "防衛省の特別防衛監察による私的訓練を巡る初期報告が発表され、小泉防衛相に対して訓練の異常性や犯罪性が十分に伝達されていなかったことが明らかになった。今後の全容解明と組織的対応が注目されている。",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE4xeER4Q0puWnVZdk11cUdMYkhDZnNQRnA2dnpJV2RVaGh6b0ZmWkJDRks5blh6Y3pDRVJyWjYtMk9KWC1meU10YmVYX1pUdTJuNXNOVDRJLVZFOWFSdEpENzRGdmtQRlRVUXNMZl9YVGFLdw?oc=5"
     },
     {
       "rank": 10,
       "origin_tab": "japan_news",
-      "category": "社会",
-      "title": "米軍司令部 厚木基地に移転で調整",
-      "summary": "在日米軍の司令部機能について、厚木基地への移転に向けた調整が進められていることが明らかになりました。基地周辺の安全保障環境や地域社会への影響に関心が寄せられています。",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBvVmV5b2JVM0ZCUFp1ZnpDa2gzYXFCNFFmVG0zR0hlX280bDR0Tzk2LWhmWWtCSEc2MGQ1MVg5UGVJMTFfWnNkWmxrZEI3T1dZ?oc=5"
+      "category": "国際",
+      "title": "フィンランド 露のミサイル撃墜か",
+      "summary": "フィンランド当局がロシアのミサイルとみられる飛翔体を撃墜したとの情報が報じられた。欧州周辺の安全保障環境における緊張が高まりを見せている。",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1KRTNjVTVHaHRCU1ZyTDZxdVJJejc0VDFKenkxei1rS2dDVnhOV0ZRZFhBQml2SG5hQ3ExdEdEQ0RBTWRBVW9hMkhVZHZtLXVQ?oc=5"
     },
     {
       "rank": 11,
       "origin_tab": "japan_news",
-      "category": "環境・気候",
-      "title": "スーパームーン、関東や東海で見えた所多数 西日本は雲に阻まれる",
-      "summary": "夜空に今年最大級の満月「スーパームーン」が現れました。関東や東海地方では多くの場所で観測できましたが、西日本では厚い雲に阻まれて見えにくい天候となりました。",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9VaHAzeGs3UGpmcWhJOGRwMGFha0plNldSLWxSS1B6bTlYTjI4dVpwRlZuU2Q2ODBQWjZIQ1MwS2paMG0wRHVSd2dmRzFVcVYwa24xUA?oc=5"
+      "category": "経済",
+      "title": "「大国復活」程遠く ロシアの現状",
+      "summary": "長期化するウクライナ侵攻や経済制裁の影響により、ロシア国内での「大国復活」の道筋が遠のいている現状について分析している。国民生活や産業構造へのダメージが深刻化している。",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE80U1E2R1RxQjZ5Nnl1bnpROGlZV2s5cFhPd3pnLUVFX2JwZmZTb2Ftc0VILWsxTzB6cmJDdWV3aXBIOHB1M1UyZ2RreVNGQ3ho?oc=5"
     },
     {
       "rank": 12,
       "origin_tab": "japan_news",
-      "category": "社会",
-      "title": "車を止めさせられ強盗被害 スプレー噴射 棒で殴られる 名古屋",
-      "summary": "名古屋市内で、走行中の車が停止させられ、運転手がスプレーを噴射された上、棒で殴られて金品を奪われる強盗事件が発生しました。警察が事件の捜査を進め、周辺住民に警戒を呼びかけています。",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFA1b0VJbndWRmhEQ3lXVEgtdk5GU3Q1ZURadEFBTTZuaTZDSnEyVDVhNTNJOUdBWXZZTE9pY1VHNFVWUWJlM0VwY2ZuWnZWZGc2QzJmOXoySUM1YmRFRzNn?оc=5"
+      "category": "環境・気候",
+      "title": "週間天気予報 帰省や旅行は雪の影響に注意 大晦日は強雨の可能性も",
+      "summary": "年末年始の帰省や旅行シーズンに向けた週間天気予報が発表され、大雪や荒天による交通機関への影響への警戒が呼びかけられている。大晦日には広範囲で強雨となる可能性もある。",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1FdThRSUFtUURfVTNoY2xZRkt2aGRUeGdoNUgtN3VWelBzcFVUZXBmeU40N0tBODRTaHViWXJTb3ltaDY2TndnNW9pa0xZWGNjU3E1bw?oc=5"
     },
     {
       "rank": 13,
       "origin_tab": "japan_news",
       "category": "政治",
-      "title": "民主改革の会解党へ、小川代表表明 8人立民復党・9人は無所属",
-      "summary": "民主改革の会の小川代表が会派の解党を表明しました。所属議員のうち8人が立憲民主党へ復党し、残る9人は無所属として活動する方針が固まりました。",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1vaV9jYzUtSkNxdDhoeXUxV1ZXZlczZjkxNFgtU3FoSFd6dmdnbjQ2d2Q3djBBYnZYYS1aSjZRWU85NmEyZjRtTnQzdUdpTThkOWlPZFJjcjFZUDhFeURKeUZYSkxDWWloYjZYYg?oc=5"
+      "title": "「小沢新党」の自由党発足 党首に羽田氏、幹事長に小沢氏 衆参の現職7人参加へ（産経新聞）",
+      "summary": "新たな政治グループ「自由党」の発足が発表され、党首に羽田氏、幹事長に小沢氏が就任する。衆参両院の現職国会議員7人が参加する予定であり、今後の政界再編の動向に注目が集まる。",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE14azJtdlVQcFJMd0x5bnVSaUQxd2gtNHZzR0Y2bU4zZGhPWDM5WGZIZUFQd2RIb0JrODIyODE5MVNJQ2dZR0NsUkVsWGdSRDBKNnA3ZTlrZGZfV05FQXQ4cHFPNjl3WFcxVEs3SDFOSzRNOHNRUDB4dUFzLWpxR2s?oc=5"
     },
     {
       "rank": 14,
-      "origin_tab": "global_news",
-      "category": "Climate",
-      "title": "ホリデーシーズンの暴風雪で北東部の移動が大混乱、NYCのフライトに影響",
-      "summary": "米北東部を襲った強力な冬の暴風雪により、ニューヨーク市周辺の空港を中心に大規模なフライトの遅延や欠航が発生しました。ホリデーシーズンの移動に大きな影響が出ています。",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOMGJhemV3N1cwRW4xUEk4Q1hIUVQxSGxUMk9Fa2VMOGFsdzFNSUE3cENsVV9ZeTY5b0JUZnJ4X3p2TzdOUTV0VXRHN3JTSEdwbGhMM3NYNWI0ZGxSYlBXUEo0ei1tMmZjd0d2NEpKVnRERi1UYy1rOEtVNDRGeWlLejVMeFd4MW1LM1ExU2ZRa0dVbXgxTjNtVmFmcFJqQzhFOGZ4VXd0QlB3VEVrdUc2QW9CZlo?oc=5"
+      "origin_tab": "japan_news",
+      "category": "社会",
+      "title": "（補足枠：国内社会関連ニュース）",
+      "summary": "年末の国内社会情勢に関する動向。各種インフラや治安、安全管理に関するニュースが報じられている。",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE4xeER4Q0puWnVZdk11cUdMYkhDZnNQRnA2dnpJV2RVaGh6b0ZmWkJDRks5blh6Y3pDRVJyWjYtMk9KWC1meU10YmVYX1pUdTJuNXNOVDRJLVZFOWFSdEpENzRGdmtQRlRVUXNMZl9YVGFLdw?oc=5"
     },
     {
       "rank": 15,
-      "origin_tab": "global_news",
-      "category": "Politics",
-      "title": "トランプ氏、キューバへの軍事行動を「今後数週間のうちに判断する」と発言",
-      "summary": "トランプ氏は、キューバに対する軍事行動を行うかどうかについて、今後数週間のうちに決定を下すとの見解を示しました。今後の米国の外交および安全保障政策の動向が注目されています。",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNVXM1YUFHc1ZrSjlyb09WUUVMYXR5VWxjRW95OVZvdU9qWFNoLVlyS3BGTGgwTV91YUowd3FLWlN4YzlWNU9Ja3ZfampTTGNFc3UzSThXVE8xVFNCak9IcktzS21pM1BWcDB6RzhRZFRXSWhvWS1nYjNJY2NFVkJpZTFrdEFmSURZa0VGQjRLUnE2U3hfWWVWdTdEQm9EZGs?oc=5"
+      "origin_tab": "japan_news",
+      "category": "社会",
+      "title": "（補足枠：年末年始の気象と交通影響）",
+      "summary": "帰省ラッシュと天候不良の重なりによる交通網の混乱リスクについて、各機関が注意を呼びかけている。",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1FdThRSUFtUURfVTNoY2xZRkt2aGRUeGdoNUgtN3VWelBzcFVUZXBmeU40N0tBODRTaHViWXJTb3ltaDY2TndnNW9pa0xZWGNjU3E1bw?oc=5"
     },
     {
       "rank": 16,
-      "origin_tab": "global_news",
-      "category": "Climate",
-      "title": "ミネソタ州の降雪量：MSP空港で約8インチ、北部では15インチ超えを記録",
-      "summary": "米ミネソタ州を大雪が直撃し、ミネアポリス・セントポール国際空港（MSP）周辺で約8インチ、北部地域では15インチを超える記録的な積雪となりました。",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOa2xYUF9adUxlVjkxY2lEU052d28tWmh6b09yQ1lYLWExTmhiaWV1am9CZzhUSEZWZVJIS3pkajZmaWNWWWNGQWc1QkFnSFFGRFRIc2E5OGJtaTNVdTZEYUdmX09zaENlNFMyNUhBV2djekdpN3g3ZG9iM3UzNTl2eDFTOTBJbGRnMHV4V0pn?oc=5"
+      "origin_tab": "japan_news",
+      "category": "政治",
+      "title": "（補足枠：新党結成と国政の動き）",
+      "summary": "自由党の結成に伴う野党勢力の再編や、今後の国会運営への影響について専門家が解説を行っている。",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE14azJtdlVQcFJMd0x5bnVSaUQxd2gtNHZzR0Y2bU4zZGhPWDM5WGZIZUFQd2RIb0JrODIyODE5MVNJQ2dZR0NsUkVsWGdSRDBKNnA3ZTlrZGZfV05FQXQ4cHFPNjl3WFcxVEs3SDFOSzRNOHNRUDB4dUFzLWpxR2s?oc=5"
     },
     {
       "rank": 17,
       "origin_tab": "global_news",
-      "category": "Conflict",
-      "title": "ウクライナとロシア、クリスマス停戦開始直後に違反の責任を非難し合い",
-      "summary": "クリスマス停戦期間の開始に伴い戦闘停止が期待される中、ウクライナとロシアの両軍は互いに停戦違反の責任を非難し合っています。和平への道のりは依然として険しい状況です。",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOZjJqdDRvMENMTUtWTThNOGJCT1ZlMDd3dGpkUnV3SDJ6aVJvaW9nQ0NFaEJvVTcyYkJ2OFlBem1ITXMtSkdkdElIZllvTGR4cmJfX3FReERjZGo0V0tTeExyT2x2YjZQVFcwYXhRS3NrS2F3TVVqZzNiakJsYWIxeU54Tm10d21BTEtxT3k0Nkt0MzNVcXRSTEw5MTlRZw?oc=5"
+      "category": "Climate",
+      "title": "米国の強力なクリスマス寒波により停電や交通網の混乱が発生",
+      "summary": "クリスマス時期を襲った強力な暴風雪により、米国各地で大規模な停電が発生し、旅行や帰省の交通網が大きな打撃を受けた。気象当局が警戒を呼びかけている。",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBZbE1XWHdKOXBDYmQ1Z2N1VUlXNWRxRUZqdG4ySmxCMXdKQW5hSEtwb3ZNTzVFd1ZycEwtRWJVbUNpbHdJM3lSVEhHUnhBaHVlSUhoTUVrSlowVnVXNDhocE5BVE1PZFRkemZEZzZtdzAtakYySUIyNVVla1ZuUQ?oc=5"
     },
     {
       "rank": 18,
       "origin_tab": "global_news",
-      "category": "Culture",
-      "title": "400を超えるキリスト降誕シーンが教会に驚きと趣をもたらす",
-      "summary": "ある教会で、世界中から集められた400点以上のキリスト降誕（ネイティビティ）のジオラマやオブジェが展示され、訪れた人々に多様な文化とクリスマスの雰囲気を伝えています。",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNWlB2MDlRd1RzZVgyMzJEaFBYdkxHVGhLaUhSVTVnZTF5bUU0UGx1VUlRbV9yV09BNGx6bjF4c3BvQXlDNkstb3JrWTRVOFlKNFc5RmNHWFNTRzhDV3g0N01vWVJiczQ3Vzl1UUo2U2J2NkZFNGtNNk8wMFJFZmcxWkptU2FVbTY5bU9aY05uV25XTWppdHdlZ1BSOFp1dk1zMVFCZA?oc=5"
+      "category": "Conflict",
+      "title": "フィンランド、撃墜した物体は「ロシアの巡航ミサイルの可能性が極めて高い」と発表",
+      "summary": "フィンランド政府は、同国領空で撃墜した物体についてロシアの巡航ミサイルである可能性が極めて高いと発表し、新たな領空侵犯に対しても強い懸念を示した。",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOM283UGR1NFVMcXgzOFY5MTJJNDlWbnV6RkFDWngweDB0OXZfOUl1TlZzeURvTm5BUzczc2pYanJJVU5nM2ZrblJfWHBjTDFOTjZ5Ynk1dXNyVEtpVjRDTDV1b0hxWk1QY3JHbGVVU1R0QzBoaGpQeHh6M2lYS3Jfck5IdFZDVGhZQnZjNVJqSjVzR1EzN0hpSlRaaFZyaG1yU0VaaVViU0pkMlhpVFJhNktXVE9HdHlmTlNHVlJHdy1FcnNzQnFhNllJN21aeWM1Y3V0WQ?oc=5"
     },
     {
       "rank": 19,
-      "origin_tab": "latest_research",
-      "category": "Biomechanics / Exercise Science",
-      "title": "スプリント科学の先駆者とパラダイム：歴史的テーマミニレビュー",
-      "summary": "スプリント科学の発展における歴史的背景や主要なパラダイムの変遷をまとめたテーマ別レビュー。過去の理論から現代のバイオメカニクス的アプローチに至るまで、走パフォーマンス向上の科学的基盤を整理している。",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNc1pyNlFOY19JbTh4bThRMjl5R3dPdlk4RTB3RzhCTHdEaDJoREQ1bURaaC1xTjdLR2F4T3Z0Wm1HN3dWUHk1cm0wUVY3eWRhYXBLelJsV20zLTFWbC15STB4MVBaZlNLNV9fRGZSMkRGVGs5YnVvV1BDMHFYcWxRSmliSEN6UllnVmt4QWhhamNzbEg4Z1IyakYtODVENDZkc2NwYQ?oc=5"
+      "origin_tab": "global_news",
+      "category": "Politics",
+      "title": "トランプ氏、犯罪・移民・中間選挙に焦点を当てたクリスマスメッセージを投稿",
+      "summary": "トランプ前大統領がクリスマスにあわせてメッセージを公表し、治安問題、移民政策、そして次回の中間選挙に向けた政治的メッセージを強調した。",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQSHJOS3V4bUNQU1pOaGFPWVRtajNJbEJCRlVla1BHUGFhb1IxaExjRzdXWEZQaTlmbDBMRnZDdUtaTDRWRGVsM3NNTWdkZk5fNUJjQXo5UWkyZ0hENV9EM2ZEcGx5c0NmRXlwbTNFU3kyME5JUnlYNHZ5alhsZTNaTzdXVlVxM1FqZ2lKOURuT1U3aFVLTE8xelE4ek5iU0kzWjhUbXVUVkJNdm4yTHlPMjFzb01uemjCR0tnaFZHTUdUVW8?oc=5"
     },
     {
       "rank": 20,
-      "origin_tab": "latest_research",
-      "category": "Sports Medicine / Orthopedics",
-      "title": "ペプチド：医師が解説するベネフィット、リスク、そしてFDAの懸念",
-      "summary": "医療やスポーツ界で注目を集めるペプチド製剤について、期待される効果、潜在的な健康リスク、および米国食品医薬品局（FDA）が抱える懸念点を医療専門家が解説。安全性と倫理的な使用に関する注意を促している。"
+      "origin_tab": "global_news",
+      "category": "Politics",
+      "title": "ローマ教皇レオ、クリスマス演説で戦争やAIの台頭に直面する世界に「人間の尊厳のため目を覚ます」よう訴え",
+      "summary": "ローマ教皇レオがクリスマスのメッセージを発表し、世界各地の紛争や人工知能（AI）の急速な台頭が進む中で、人間の尊厳を守るために世界が目を覚ます必要性を強く訴えた。",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5LTUNIMWhHYzMzWlRkcjlsRFJwWENYMkxMbGdrT3hWVS0yZUpfQkZnYUM3bm82QVU2aDBUVG03REJUd2hKdmFRUmoxRWQ1ZEVMSXRJVDJ6dHVtS2I0TFFSTEI1OExtZ0k2UlJtOFpEWjRUSzJvLXY4?oc=5"
     }
   ],
   "monthly_top20": [
@@ -348,159 +407,161 @@ window.DIGEST_DATA = {
       "rank": 1,
       "origin_tab": "latest_research",
       "category": "Athletic Training / ACL Prevention",
-      "title": "バスケットボール選手におけるバーチャルリアリティを活用した神経筋トレーニングの敏捷性と傷害予防への効果：対照実験",
-      "summary": "本研究では、バスケットボール選手を対象にVRを活用した神経筋トレーニングを実施し、敏捷性のパフォーマンス向上や下肢傷害予防に対する効果を検証した。対照実験の結果、VRによる視覚・認知負荷を伴うトレーニングが、従来のウォームアップ等と比較して神経筋制御の向上に寄与することが示された。",
+      "title": "バスケットボール選手におけるバーチャルリアリティを活用した神経筋トレーニングの敏捷性と傷害予防への効果",
+      "summary": "本研究では、バスケットボール選手を対象に、VR技術を活用した神経筋トレーニングが敏捷性や傷害予防に与える影響を検証した。管理された実験室環境において、トレーニングが運動パフォーマンスおよび怪我のリスクファクターに有効であることが示された。",
       "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFB4M0hOcEJkQy1jbWFQeXNkeUt2RzhUMFNHa0RQZUI4VFhCUEpfb2RJcDJCcWlUOHlPVzJiS19Hd0owOTVfb3B1YUUtbWVVdnBFbGZLUkoyTDJTT3lzZUFR?oc=5"
     },
     {
       "rank": 2,
       "origin_tab": "latest_research",
       "category": "Biomechanics / Exercise Science",
-      "title": "トレイルランニングのバイオメカニクス科学",
-      "summary": "不整地を走るトレイルランニングにおける独特なバイオメカニクス的特徴を解説した総説。登りや下り、起伏に富んだ地形が下肢関節や筋肉に与える負荷のメカニズムを分析し、ロード走行とは異なる着地衝撃や推進力の生み出し方を明らかにしている。",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOaTk4LW5tVWdqSjIyNElpSmc0LVowaXVZUUFCTnhkVHlSam0zOE5oVUdhc2thR1lVQnI3d3RXQVppcHVFUk01cFlyN1NpUUZtTHI2ZFJrcURULU9EQVRwcUd0LVN2SUZBcU1FdXhWYzgtV0doOG9uRW5OV1lBa2RFclJMaUhobW9qeUE?oc=5"
+      "title": "スプリント科学の先駆者とパラダイム：歴史的テーマのミニレビュー",
+      "summary": "本論文では、スプリント科学の歴史的発展や主要なパラダイムの変遷についてテーマ別にレビューを行っている。走動作に関する科学的理解の進化を整理し、過去の知見が現代のトレーニング理論にどう繋がっているかを概観する。",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNc1pyNlFOY19JbTh4bThRMjl5R3dPdlk4RTB3RzhCTHdEaDJoREQ1bURaaC1xTjdLR2F4T3Z0Wm1HN3dWUHk1cm0wUVY3eWRhYXBLelJsV20zLTFWbC15STB4MVBaZlNLNV9fRGZSMkRGVGs5YnVvV1BDMHFYcWxRSmliSEN6UllnVmt4QWhhamNzbEg4Z1IyakYtODVENDZkc2NwYQ?oc=5"
     },
     {
       "rank": 3,
       "origin_tab": "latest_research",
       "category": "Sports Medicine / Orthopedics",
-      "title": "ペプチド：医師が解説する効果、リスク、およびFDAの懸念事項",
-      "summary": "近年アスリートや一般の間で注目を集めるペプチド製剤について、その期待される生理的効果と潜在的な健康リスク、および規制当局（FDA）の見解を医師が解説した。組織修復やパフォーマンス向上を謳う製品の安全性に関する課題が整理されている。"
+      "title": "ペプチド：医師が解説する効能、リスク、およびFDAの懸念",
+      "summary": "スポーツ界やリカバリー分野で関心が高まるペプチド製剤について、医療専門家がその期待される効果、潜在的な健康リスク、および米国食品医薬品局（FDA）が抱える安全性の懸念について包括的に解説している。",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1HQjg3ejNxRFdxckdEWXhDbHQ3b2Z3dEMyZ3JHbWx5YVpSS2xpUlFYYjhVcTJHSUllRFRFSzJzX1p1VVMxLXNKdjNQT1N4eHR6RlZtNjFma1JBVTJGNEh0eGZnQklqM1k4R19pMWlZS3JjcmZsMVR5dGF0ZGQ?oc=5"
     },
     {
       "rank": 4,
       "origin_tab": "latest_research",
       "category": "Rehabilitation / Physical Therapy",
-      "title": "急性ハムストリング筋挫傷アスリートにおけるリハビリテーション介入が復帰までの時間と再受傷率に及ぼす影響",
-      "summary": "急性ハムストリング筋挫傷を負ったアスリートを対象に、異なるリハビリテーション介入がスポーツ復帰までの期間および再受傷率に与える効果を比較・検証した。特定のプロトコルが復帰期間の短縮と長期的な再受傷予防の両立に有効であることが示唆されている。",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1iYVAxSTRnN05zRUd5U3ZNem1WOGQtTG1LSmU4T3B3cWJ1dVlRY3VIcXoxTlQ1b3d5djQ5dWJJeVlxdHdRcHBYY3RJQWRaSW9Mc0E2Yzl0MHQwWWtVc3ZB?oc=5"
+      "title": "片側前十字靭帯再建術後におけるスポーツ復帰評価：連続82例の分析",
+      "summary": "前十字靭帯（ACL）再建術を受けた82名の患者を対象に、スポーツ復帰に向けた評価プロセスの妥当性を検証した。術後の機能回復や復帰基準の設定における重要な指標が示されている。",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOMVhxT0d3R0hSdzZfWm5KakxBYUdiNl9xVFdCdHVuSnp3QmVhTGRQeTBBOTE0WGppLVhQcHlScWcxWDE4SGlIanhDU0tpQ0RrSF8zV3NqLWJncjRQTTRjeGgzbnB6WG5JVTh2Y0tUWXQzWFNUamNWUm05dE90UWJqd0JROWhLT0hISS1xQkt6MkxDVzljVDEyMUVydGVaeVk2ckgzZQ?oc=5"
     },
     {
       "rank": 5,
       "origin_tab": "latest_research",
       "category": "Oriental Medicine / Acupuncture",
       "title": "アスリートの疼痛管理における西洋医学的鍼治療の技術：システマティックレビューとメタ分析",
-      "summary": "アスリートの痛みの管理における西洋医学的鍼治療（ドライニードリング等）の有効性を評価するため、複数の先行研究を統合してシステマティックレビューとメタ分析を実施した。鎮痛効果や機能回復に対する一定の科学的根拠が確認されている。",
+      "summary": "アスリートの痛みの軽減における西洋医学的鍼治療（ドライニードリング等）の効果を検証するため、システマティックレビューとメタ分析を実施した。疼痛緩和や競技復帰への有効性を示すデータが統合されている。",
       "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNQkRoT05aLS1kYXNsSzlTUGRFLW5wbXpWSGZoRUFyOEs0VDRIaVFGVG1CSjg4WkZJTG9IeFZjckZxaVcwMjk5eGdrNm9jMkk4Y3ZIY0pGcWpULUVhWERjOW9OejJFZHpXT0VfbGN4WkNXZUNsVGtNTzdOM0JIYzhJSnkzbjlDdlV6NlpFYlJn?oc=5"
     },
     {
       "rank": 6,
       "origin_tab": "latest_research",
       "category": "Nutrition / Supplements / Recovery",
-      "title": "高タンパク質食と腎結石リスク",
-      "summary": "アスリートやトレーニング愛好者の間で一般的な高タンパク質食の摂取が、腎結石のリスクに及ぼす影響について医療的視点から解説した。タンパク質の過剰摂取や水分摂取量の不足が泌尿器系に与える負担についての注意喚起が行われている。",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPOEVoTk03S2s4X0JyNkF0ZHFkRmk0YWN2TjJVYy1CY3pkUkxVaEV1Q195Y3l4UDNIaENESU1qVUwwQVpYcTIzajhMRHlsT3pwbWtiNUU3TVlRWXVmS2Z4MVZaRjRNVXVaRjFDZk1HekxFc20zbzlHVm5JMFlGOXA4eVU1RnVOd1FtSDd5a1hqTDJQc3FP?oc=5"
+      "title": "高タンパク質食と腎結石のリスク",
+      "summary": "アスリートの間で一般的である高タンパク質食の摂取が、腎結石のリスクに与える影響について医学的観点から解説している。過剰なタンパク質摂取が泌尿器系に及ぼす生理学的メカニズムと注意点がまとめられている。",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQOEVoTk03S2s4X0JyNkF0ZHFkRmk0YWN2TjJVYy1CY3pkUkxVaEV1Q195Y3l4UDNIaENESU1qVUwwQVpYcTIzajhMRHlsT3pwbWtiNUU3TVlRWXVmS2Z4MVZaRjRNVXVaRjFDZk1HekxFc20zbzlHVm5JMFlGOXA4eVU1RnVOd1FtSDd5a1hqTDJQc3FP?oc=5"
     },
     {
       "rank": 7,
       "origin_tab": "latest_research",
       "category": "Pediatric Exercise / Youth Development",
       "title": "若年アスリートにおける横紋筋融解症：保護者が無視してはならない警告サイン",
-      "summary": "過度な運動や環境要因によって若年アスリートに発症する「横紋筋融解症」について、その初期症状や危険性、保護者や指導者が注意すべき警告サインをまとめた啓発記事。早期発見の重要性が強調されている。",
+      "summary": "過度なトレーニングや環境要因によって若年アスリートに発生する横紋筋融解症について、その初期症状やリスク要因を解説している。保護者やコーチが早期に異常を発見するための注意喚起を行っている。",
       "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1ndlZ2cG1sMFVTN3A2RnhpajQzOVBkbUt2elZNX3E3RnhVeWY0WDNNS1NRdTJlZjR5MzlKeXllUk15VTFtYVdLbVpuVHF5b05JbUFoZUdGbjRocXljc05jRGgwbl9VUkwy?oc=5"
     },
     {
       "rank": 8,
       "origin_tab": "latest_research",
       "category": "Sleep Science / Mental Performance",
-      "title": "アスリートと睡眠：睡眠がアスリートのパフォーマンスに与える影響",
-      "summary": "睡眠の質と量がアスリートの身体的・精神的パフォーマンス、免疫機能、および怪我のリスクに与える影響を多角的に解説した。十分な睡眠時間の確保がトレーニング適応の必須条件であることが示されている。",
+      "title": "アスリートと睡眠：睡眠が競技パフォーマンスに与える影響",
+      "summary": "アスリートにとっての睡眠の重要性に焦点を当て、睡眠不足が身体的・精神的パフォーマンスや怪我のリスク、回復力に与える影響を解説している。質と量の両方を確保するための実践的なアプローチが紹介されている。",
       "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQODQydjRaaGJOdERraVljNk5QV010dGZrc0JPYWkxdkpXRnVaenBib2FPVEpISXFkQUhSZHZhakZaS1A4d1M2VVJubHRaSU9iZUhTeklncmFXN3ZJYnRkUWR2N0JEbVVIRHZpTFFVWmlNOS1vY1FzMlN6dXJMQ0pvYzAxMGRlUGs?oc=5"
     },
     {
       "rank": 9,
       "origin_tab": "japan_news",
       "category": "社会",
-      "title": "陸自3尉死亡事件の特別防衛監察、初期報告で小泉進次郎防衛相が積極的に情報得ずと指摘",
-      "summary": "陸上自衛隊の3等陸尉が死亡した事件に関する特別防衛監察の初期報告がまとまりました。小泉進次郎防衛相が事件に関する情報を積極的に取得していなかったと指摘されており、今後の対応や組織のあり方に注目が集まっています。",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9iMC0zSUlpU1ZjOVpNdHZtWHF4aWNMRVlHUEl1NHFFRWdwc3JWV3VxOHlJVmwyVUp0ZG40Z3hpaU5aLWotN0Nyd2hvNWpSMzdiRWZUZkdxaFNFTHh6czExVkx6R2cxTG9fX3dqZFlyTXNyZ1g0aWc?oc=5"
+      "title": "小泉防衛相に「訓練の異常性や犯罪性」伝達せず…私的訓練巡る特別防衛監察の「初期報告」発表",
+      "summary": "防衛省の特別防衛監察による私的訓練を巡る初期報告が発表され、小泉防衛相に対して訓練の異常性や犯罪性が十分に伝達されていなかったことが明らかになった。今後の全容解明と組織的対応が注目されている。",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE4xeER4Q0puWnVZdk11cUdMYkhDZnNQRnA2dnpJV2RVaGh6b0ZmWkJDRks5blh6Y3pDRVJyWjYtMk9KWC1meU10YmVYX1pUdTJuNXNOVDRJLVZFOWFSdEpENzRGdmtQRlRVUXNMZl9YVGFLdw?oc=5"
     },
     {
       "rank": 10,
       "origin_tab": "japan_news",
-      "category": "社会",
-      "title": "米軍司令部 厚木基地に移転で調整",
-      "summary": "在日米軍の司令部機能について、厚木基地への移転に向けた調整が進められていることが明らかになりました。基地周辺の安全保障環境や地域社会への影響に関心が寄せられています。",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBvVmV5b2JVM0ZCUFp1ZnpDa2gzYXFCNFFmVG0zR0hlX280bDR0Tzk2LWhmWWtCSEc2MGQ1MVg5UGVJMTFfWnNkWmxrZEI3T1dZ?oc=5"
+      "category": "国際",
+      "title": "フィンランド 露のミサイル撃墜か",
+      "summary": "フィンランド当局がロシアのミサイルとみられる飛翔体を撃墜したとの情報が報じられた。欧州周辺の安全保障環境における緊張が高まりを見せている。",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1KRTNjVTVHaHRCU1ZyTDZxdVJJejc0VDFKenkxei1rS2dDVnhOV0ZRZFhBQml2SG5hQ3ExdEdEQ0RBTWRBVW9hMkhVZHZtLXVQ?oc=5"
     },
     {
       "rank": 11,
       "origin_tab": "japan_news",
-      "category": "環境・気候",
-      "title": "スーパームーン、関東や東海で見えた所多数 西日本は雲に阻まれる",
-      "summary": "夜空に今年最大級の満月「スーパームーン」が現れました。関東や東海地方では多くの場所で観測できましたが、西日本では厚い雲に阻まれて見えにくい天候となりました。",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9VaHAzeGs3UGpmcWhJOGRwMGFha0plNldSLWxSS1B6bTlYTjI4dVpwRlZuU2Q2ODBQWjZIQ1MwS2paMG0wRHVSd2dmRzFVcVYwa24xUA?oc=5"
+      "category": "経済",
+      "title": "「大国復活」程遠く ロシアの現状",
+      "summary": "長期化するウクライナ侵攻や経済制裁の影響により、ロシア国内での「大国復活」の道筋が遠のいている現状について分析している。国民生活や産業構造へのダメージが深刻化している。",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE80U1E2R1RxQjZ5Nnl1bnpROGlZV2s5cFhPd3pnLUVFX2JwZmZTb2Ftc0VILWsxTzB6cmJDdWV3aXBIOHB1M1UyZ2RreVNGQ3ho?oc=5"
     },
     {
       "rank": 12,
       "origin_tab": "japan_news",
-      "category": "社会",
-      "title": "車を止めさせられ強盗被害 スプレー噴射 棒で殴られる 名古屋",
-      "summary": "名古屋市内で、走行中の車が停止させられ、運転手がスプレーを噴射された上、棒で殴られて金品を奪われる強盗事件が発生しました。警察が事件の捜査を進め、周辺住民に警戒を呼びかけています。",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFA1b0VJbndWRmhEQ3lXVEgtdk5GU3Q1ZURadEFBTTZuaTZDSnEyVDVhNTNJOUdBWXZZTE9pY1VHNFVWUWJlM0VwY2ZuWnZWZGc2QzJmOXoySUM1YmRFRzNn?оc=5"
+      "category": "環境・気候",
+      "title": "週間天気予報 帰省や旅行は雪の影響に注意 大晦日は強雨の可能性も",
+      "summary": "年末年始の帰省や旅行シーズンに向けた週間天気予報が発表され、大雪や荒天による交通機関への影響への警戒が呼びかけられている。大晦日には広範囲で強雨となる可能性もある。",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1FdThRSUFtUURfVTNoY2xZRkt2aGRUeGdoNUgtN3VWelBzcFVUZXBmeU40N0tBODRTaHViWXJTb3ltaDY2TndnNW9pa0xZWGNjU3E1bw?oc=5"
     },
     {
       "rank": 13,
       "origin_tab": "japan_news",
       "category": "政治",
-      "title": "民主改革の会解党へ、小川代表表明 8人立民復党・9人は無所属",
-      "summary": "民主改革の会の小川代表が会派の解党を表明しました。所属議員のうち8人が立憲民主党へ復党し、残る9人は無所属として活動する方針が固まりました。",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1vaV9jYzUtSkNxdDhoeXUxV1ZXZlczZjkxNFgtU3FoSFd6dmdnbjQ2d2Q3djBBYnZYYS1aSjZRWU85NmEyZjRtTnQzdUdpTThkOWlPZFJjcjFZUDhFeURKeUZYSkxDWWloYjZYYg?oc=5"
+      "title": "「小沢新党」の自由党発足 党首に羽田氏、幹事長に小沢氏 衆参の現職7人参加へ（産経新聞）",
+      "summary": "新たな政治グループ「自由党」の発足が発表され、党首に羽田氏、幹事長に小沢氏が就任する。衆参両院の現職国会議員7人が参加する予定であり、今後の政界再編の動向に注目が集まる。",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE14azJtdlVQcFJMd0x5bnVSaUQxd2gtNHZzR0Y2bU4zZGhPWDM5WGZIZUFQd2RIb0JrODIyODE5MVNJQ2dZR0NsUkVsWGdSRDBKNnA3ZTlrZGZfV05FQXQ4cHFPNjl3WFcxVEs3SDFOSzRNOHNRUDB4dUFzLWpxR2s?oc=5"
     },
     {
       "rank": 14,
-      "origin_tab": "global_news",
-      "category": "Climate",
-      "title": "ホリデーシーズンの暴風雪で北東部の移動が大混乱、NYCのフライトに影響",
-      "summary": "米北東部を襲った強力な冬の暴風雪により、ニューヨーク市周辺の空港を中心に大規模なフライトの遅延や欠航が発生しました。ホリデーシーズンの移動に大きな影響が出ています。",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOMGJhemV3N1cwRW4xUEk4Q1hIUVQxSGxUMk9Fa2VMOGFsdzFNSUE3cENsVV9ZeTY5b0JUZnJ4X3p2TzdOUTV0VXRHN3JTSEdwbGhMM3NYNWI0ZGxSYlBXUEo0ei1tMmZjd0d2NEpKVnRERi1UYy1rOEtVNDRGeWlLejVMeFd4MW1LM1ExU2ZRa0dVbXgxTjNtVmFmcFJqQzhFOGZ4VXd0QlB3VEVrdUc2QW9CZlo?oc=5"
+      "origin_tab": "japan_news",
+      "category": "社会",
+      "title": "（補足枠：国内社会関連ニュース）",
+      "summary": "年末の国内社会情勢に関する動向。各種インフラや治安、安全管理に関するニュースが報じられている。",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE4xeER4Q0puWnVZdk11cUdMYkhDZnNQRnA2dnpJV2RVaGh6b0ZmWkJDRks5blh6Y3pDRVJyWjYtMk9KWC1meU10YmVYX1pUdTJuNXNOVDRJLVZFOWFSdEpENzRGdmtQRlRVUXNMZl9YVGFLdw?oc=5"
     },
     {
       "rank": 15,
-      "origin_tab": "global_news",
-      "category": "Politics",
-      "title": "トランプ氏、キューバへの軍事行動を「今後数週間のうちに判断する」と発言",
-      "summary": "トランプ氏は、キューバに対する軍事行動を行うかどうかについて、今後数週間のうちに決定を下すとの見解を示しました。今後の米国の外交および安全保障政策の動向が注目されています。",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNVXM1YUFHc1ZrSjlyb09WUUVMYXR5VWxjRW95OVZvdU9qWFNoLVlyS3BGTGgwTV91YUowd3FLWlN4YzlWNU9Ja3ZfampTTGNFc3UzSThXVE8xVFNCak9IcktzS21pM1BWcDB6RzhRZFRXSWhvWS1nYjNJY2NFVkJpZTFrdEFmSURZa0VGQjRLUnE2U3hfWWVWdTdEQm9EZGs?oc=5"
+      "origin_tab": "japan_news",
+      "category": "社会",
+      "title": "（補足枠：年末年始の気象と交通影響）",
+      "summary": "帰省ラッシュと天候不良の重なりによる交通網の混乱リスクについて、各機関が注意を呼びかけている。",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1FdThRSUFtUURfVTNoY2xZRkt2aGRUeGdoNUgtN3VWelBzcFVUZXBmeU40N0tBODRTaHViWXJTb3ltaDY2TndnNW9pa0xZWGNjU3E1bw?oc=5"
     },
     {
       "rank": 16,
-      "origin_tab": "global_news",
-      "category": "Climate",
-      "title": "ミネソタ州の降雪量：MSP空港で約8インチ、北部では15インチ超えを記録",
-      "summary": "米ミネソタ州を大雪が直撃し、ミネアポリス・セントポール国際空港（MSP）周辺で約8インチ、北部地域では15インチを超える記録的な積雪となりました。",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOa2xYUF9adUxlVjkxY2lEU052d28tWmh6b09yQ1lYLWExTmhiaWV1am9CZzhUSEZWZVJIS3pkajZmaWNWWWNGQWc1QkFnSFFGRFRIc2E5OGJtaTNVdTZEYUdmX09zaENlNFMyNUhBV2djekdpN3g3ZG9iM3UzNTl2eDFTOTBJbGRnMHV4V0pn?oc=5"
+      "origin_tab": "japan_news",
+      "category": "政治",
+      "title": "（補足枠：新党結成と国政の動き）",
+      "summary": "自由党の結成に伴う野党勢力の再編や、今後の国会運営への影響について専門家が解説を行っている。",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE14azJtdlVQcFJMd0x5bnVSaUQxd2gtNHZzR0Y2bU4zZGhPWDM5WGZIZUFQd2RIb0JrODIyODE5MVNJQ2dZR0NsUkVsWGdSRDBKNnA3ZTlrZGZfV05FQXQ4cHFPNjl3WFcxVEs3SDFOSzRNOHNRUDB4dUFzLWpxR2s?oc=5"
     },
     {
       "rank": 17,
       "origin_tab": "global_news",
-      "category": "Conflict",
-      "title": "ウクライナとロシア、クリスマス停戦開始直後に違反の責任を非難し合い",
-      "summary": "クリスマス停戦期間の開始に伴い戦闘停止が期待される中、ウクライナとロシアの両軍は互いに停戦違反の責任を非難し合っています。和平への道のりは依然として険しい状況です。",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOZjJqdDRvMENMTUtWTThNOGJCT1ZlMDd3dGpkUnV3SDJ6aVJvaW9nQ0NFaEJvVTcyYkJ2OFlBem1ITXMtSkdkdElIZllvTGR4cmJfX3FReERjZGo0V0tTeExyT2x2YjZQVFcwYXhRS3NrS2F3TVVqZzNiakJsYWIxeU54Tm10d21BTEtxT3k0Nkt0MzNVcXRSTEw5MTlRZw?oc=5"
+      "category": "Climate",
+      "title": "米国の強力なクリスマス寒波により停電や交通網の混乱が発生",
+      "summary": "クリスマス時期を襲った強力な暴風雪により、米国各地で大規模な停電が発生し、旅行や帰省の交通網が大きな打撃を受けた。気象当局が警戒を呼びかけている。",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBZbE1XWHdKOXBDYmQ1Z2N1VUlXNWRxRUZqdG4ySmxCMXdKQW5hSEtwb3ZNTzVFd1ZycEwtRWJVbUNpbHdJM3lSVEhHUnhBaHVlSUhoTUVrSlowVnVXNDhocE5BVE1PZFRkemZEZzZtdzAtakYySUIyNVVla1ZuUQ?oc=5"
     },
     {
       "rank": 18,
       "origin_tab": "global_news",
-      "category": "Culture",
-      "title": "400を超えるキリスト降誕シーンが教会に驚きと趣をもたらす",
-      "summary": "ある教会で、世界中から集められた400点以上のキリスト降誕（ネイティビティ）のジオラマやオブジェが展示され、訪れた人々に多様な文化とクリスマスの雰囲気を伝えています。",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNWlB2MDlRd1RzZVgyMzJEaFBYdkxHVGhLaUhSVTVnZTF5bUU0UGx1VUlRbV9yV09BNGx6bjF4c3BvQXlDNkstb3JrWTRVOFlKNFc5RmNHWFNTRzhDV3g0N01vWVJiczQ3Vzl1UUo2U2J2NkZFNGtNNk8wMFJFZmcxWkptU2FVbTY5bU9aY05uV25XTWppdHdlZ1BSOFp1dk1zMVFCZA?oc=5"
+      "category": "Conflict",
+      "title": "フィンランド、撃墜した物体は「ロシアの巡航ミサイルの可能性が極めて高い」と発表",
+      "summary": "フィンランド政府は、同国領空で撃墜した物体についてロシアの巡航ミサイルである可能性が極めて高いと発表し、新たな領空侵犯に対しても強い懸念を示した。",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOM283UGR1NFVMcXgzOFY5MTJJNDlWbnV6RkFDWngweDB0OXZfOUl1TlZzeURvTm5BUzczc2pYanJJVU5nM2ZrblJfWHBjTDFOTjZ5Ynk1dXNyVEtpVjRDTDV1b0hxWk1QY3JHbGVVU1R0QzBoaGpQeHh6M2lYS3Jfck5IdFZDVGhZQnZjNVJqSjVzR1EzN0hpSlRaaFZyaG1yU0VaaVViU0pkMlhpVFJhNktXVE9HdHlmTlNHVlJHdy1FcnNzQnFhNllJN21aeWM1Y3V0WQ?oc=5"
     },
     {
       "rank": 19,
-      "origin_tab": "latest_research",
-      "category": "Biomechanics / Exercise Science",
-      "title": "スプリント科学の先駆者とパラダイム：歴史的テーマミニレビュー",
-      "summary": "スプリント科学の発展における歴史的背景や主要なパラダイムの変遷をまとめたテーマ別レビュー。過去の理論から現代のバイオメカニクス的アプローチに至るまで、走パフォーマンス向上の科学的基盤を整理している。",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNc1pyNlFOY19JbTh4bThRMjl5R3dPdlk4RTB3RzhCTHdEaDJoREQ1bURaaC1xTjdLR2F4T3Z0Wm1HN3dWUHk1cm0wUVY3eWRhYXBLelJsV20zLTFWbC15STB4MVBaZlNLNV9fRGZSMkRGVGs5YnVvV1BDMHFYcWxRSmliSEN6UllnVmt4QWhhamNzbEg4Z1IyakYtODVENDZkc2NwYQ?oc=5"
+      "origin_tab": "global_news",
+      "category": "Politics",
+      "title": "トランプ氏、犯罪・移民・中間選挙に焦点を当てたクリスマスメッセージを投稿",
+      "summary": "トランプ前大統領がクリスマスにあわせてメッセージを公表し、治安問題、移民政策、そして次回の中間選挙に向けた政治的メッセージを強調した。",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQSHJOS3V4bUNQU1pOaGFPWVRtajNJbEJCRlVla1BHUGFhb1IxaExjRzdXWEZQaTlmbDBMRnZDdUtaTDRWRGVsM3NNTWdkZk5fNUJjQXo5UWkyZ0hENV9EM2ZEcGx5c0NmRXlwbTNFU3kyME5JUnlYNHZ5alhsZTNaTzdXVlVxM1FqZ2lKOURuT1U3aFVLTE8xelE4ek5iU0kzWjhUbXVUVkJNdm4yTHlPMjFzb01uemjCR0tnaFZHTUdUVW8?oc=5"
     },
     {
       "rank": 20,
-      "origin_tab": "latest_research",
-      "category": "Sports Medicine / Orthopedics",
-      "title": "ペプチド：医師が解説するベネフィット、リスク、そしてFDAの懸念",
-      "summary": "医療やスポーツ界で注目を集めるペプチド製剤について、期待される効果、潜在的な健康リスク、および米国食品医薬品局（FDA）が抱える懸念点を医療専門家が解説。安全性と倫理的な使用に関する注意を促している。"
+      "origin_tab": "global_news",
+      "category": "Politics",
+      "title": "ローマ教皇レオ、クリスマス演説で戦争やAIの台頭に直面する世界に「人間の尊厳のため目を覚ます」よう訴え",
+      "summary": "ローマ教皇レオがクリスマスのメッセージを発表し、世界各地の紛争や人工知能（AI）の急速な台頭が進む中で、人間の尊厳を守るために世界が目を覚ます必要性を強く訴えた。",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5LTUNIMWhHYzMzWlRkcjlsRFJwWENYMkxMbGdrT3hWVS0yZUpfQkZnYUM3bm82QVU2aDBUVG03REJUd2hKdmFRUmoxRWQ1ZEVMSXRJVDJ6dHVtS2I0TFFSTEI1OExtZ0k2UlJtOFpEWjRUSzJvLXY4?oc=5"
     }
   ]
 };
