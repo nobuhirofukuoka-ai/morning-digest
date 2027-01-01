@@ -1,250 +1,404 @@
 window.DIGEST_DATA = {
-  "issue_date": "2026/12/31",
-  "generated_at": "2026-12-31T01:25:17.977Z",
+  "issue_date": "2027/01/01",
+  "generated_at": "2027-01-01T01:43:59.885Z",
   "latest_research": [
     {
       "id": "r001",
       "category": "Athletic Training / ACL Prevention",
-      "title": "前十字靭帯損傷予防プログラムにおける多変量評価の有効性",
-      "source": "Journal of Athletic Training",
-      "url": "https://example.com/research/acl-001",
-      "abstract": "本研究は、アスリートを対象に多変量リスク評価を取り入れたACL予防プログラムの効果を検証した。結果として、ジャンプ着地時の膝関節外反モーメントが有意に減少し、非接触型ACL損傷のリスク低減に寄与することが示された。",
-      "insight": "日々のウォームアップにジャンプ着地動作のスクリーニングと修正エクササイズを組み込むことで、現場での傷害予防効果を高められます。",
-      "published_at": "2026-12-30T08:00:00.000Z"
+      "title": "女子バスケットボール選手におけるバーチャル現実（VR）を活用した神経筋トレーニングの敏捷性と傷害予防への影響：対照実験",
+      "source": "Nature",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFB4M0hOcEJkQy1jbWFQeXNkeUt2RzhUMFNHa0RQZUI4VFhCUEpfb2RJcDJCcWlUOHlPVzJiS19Hd0owOTVfb3B1YUUtbWVVdnBFbGZLUkoyTDJTT3lzZUFR?oc=5",
+      "abstract": "本研究は、バスケットボール選手を対象にVR技術を用いた神経筋トレーニングが敏捷性のパフォーマンスや非接触型傷害の予防に与える影響を検証した。対照実験の結果、VR補助トレーニングにより着地時のコントロールや敏捷性指標に有意な改善がみられた。スポーツ現場における効果的な神経筋介入の新たなアプローチとして期待される。",
+      "insight": "日々のウォームアップやコーディネーショントレーニングにVR要素を取り入れることで、認知機能と連動した安全な着地動作の習得に繋げられます。",
+      "published_at": "2026-08-05T07:00:00.000Z"
     },
     {
       "id": "r002",
       "category": "Biomechanics / Exercise Science",
-      "title": "高強度インターバルトレーニングにおける下肢キネマティクス解析",
-      "source": "Journal of Biomechanics",
-      "url": "https://example.com/research/bio-001",
-      "abstract": "高強度インターバルトレーニング（HIIT）中の疲労困憊に至るまでの下肢関節角度と床反力の変化を3次元動作解析で調査した。疲労蓄積に伴い足関節の可動域が狭まり、股関節優位の衝撃吸収パターンへ移行することが明らかになった。",
-      "insight": "高強度セッション終盤でのフォーム乱れによるオーバーユース障害を防ぐため、疲労時の動作変化をモニタリングしましょう。",
-      "published_at": "2026-12-30T08:00:00.000Z"
+      "title": "カーボンプレートランニングシューズが走行時の最大脛骨加速度、左右非対称性、残留衝撃に及ぼす影響",
+      "source": "Frontiers",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOMEVsSU5NUlRiVEZVODV4azlKc21INERKUVA4UFZBRnZQdVdBZDN4U2V1VTdNUjdKdGQ4R1lib25PSWdfX2sxZGQyOTNNWEg4NjZHZFQ5dERidWRSSG1BXzFiY0NKZjU1Qzlyc1N5YmlXeFhLVkluS1JvakJfMFFXUkJvWUZEcFVJbmpTY1lFY3JLNEtpd2J3M0ZCek05QmQyY1RhTg?oc=5",
+      "abstract": "多様なカーボンプレートシューズがランナーの身体に与える衝撃を分析した。走行中の脛骨への加速度や左右の非対称性、残留衝撃を計測し、シューズ構造が下肢への負荷分散にどう寄与するかを評価した。結果として、モデルごとの特性に応じた衝撃管理の重要性が示されている。",
+      "insight": "厚底カーボンシューズを導入する際は、自身の筋力や左右の着地バランスの変化に注意し、適切な筋力強化と併用することが重要です。",
+      "published_at": "2026-08-17T08:24:58.000Z"
     },
     {
       "id": "r003",
       "category": "Sports Medicine / Orthopedics",
-      "title": "投球障害肩における肩甲骨上方回旋障害と筋活動の関連性",
-      "source": "The American Journal of Sports Medicine",
-      "url": "https://example.com/research/med-001",
-      "abstract": "野球選手を対象に、投球動作中の肩甲骨上方回旋角度と前鋸筋・僧帽筋の筋電図を測定した。肩甲骨上方回旋が低下している群では、前鋸筋の活動遅延とインピンジメント兆候のリスクが有意に高いことが確認された。",
-      "insight": "肩関節疾患の予防・リハビリテーションでは、単なる回旋可動域だけでなく前鋸筋の動的安定化トレーニングを重視してください。",
-      "published_at": "2026-12-30T08:00:00.000Z"
+      "title": "大腿四頭筋腱自家腱を用いたオールインサイド前十字靭帯（ACL）再建術の技術的ポイントと解決策",
+      "source": "Cureus",
+      "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQeEJqd0ltSFdlOXU3NW40SklYLUFNdEJtd0dORHpGcTc5Q1VQRWJESmZwV1NsOFYwNFNSZVlrRHZFTm04eWtjbFNvdG9hRkdwNU1xNVRMcWhMSzVNcXpMSTE2MjQ5SjR4cWNjVXk2M1dWSTN0M21QNW1OVmxMZ3RCYndMRFdGamUtYktwdTJUOW4wLXVMZkJCSGRDbV9hakUxUmI2MXA2Q2JsMXVUNUkyaWdhT2JfcllQSDBCdURxU2U1TWxReGNsdnlWd284QjVpOGlhWVJGZUJ3bURibS1mNE1BTTJqTVdlWG5MdE9YZ2QzczBod2JJ?oc=5",
+      "pubDate": "2026-11-12T08:00:00.000Z",
+      "abstract": "大腿四頭筋腱自家腱を用いたオールインサイド法によるACL再建術の手技と臨床的知見をまとめた。採取部位の負担軽減と強度の高い固定を両立させるための具体的な手技上の工夫が解説されている。術後の早期リハビリテーションと安定した膝関節機能の回復に寄与する内容である。",
+      "insight": "整形外科医やリハビリスタッフは、最新のグラフト選択（大腿四頭筋腱）特性を理解した上で、プロトコルを構築する必要があります。"
     },
     {
       "id": "r004",
       "category": "Rehabilitation / Physical Therapy",
-      "title": "アキレス腱断裂術後早期における漸進的負荷荷重プロトコルの安全性",
-      "source": "Physical Therapy in Sport",
-      "url": "https://example.com/research/rehab-001",
-      "abstract": "アキレス腱断裂術後の患者を対象に、早期からの漸進的ウェイトベアリングと可動域訓練の効果を比較した。早期負荷群は、従来の免荷期間が長い群と比較して早期の歩行自立を達成し、腱の過剰延長も認められなかった。",
-      "insight": "術後リハビリテーションの初期段階において、安全性を担保しつつ早期から適切な負荷を与えることで機能回復が促進されます。",
-      "published_at": "2026-12-30T08:00:00.000Z"
+      "title": "急性ハムストリング肉離れを受傷したアスリートにおけるリハビリ介入が復帰までの時間と再受傷率に与える影響",
+      "source": "Nature",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1iYVAxSTRnN05zRUd5U3ZNem1WOGQtTG1LSmU4T3B3cWJ1dVlRY3VIcXoxTlQ1b3d5djQ5dWJJeVlxdHdRcHBYY3RJQWRaSW9Mc0E2Yzl0MHQwWWtVc3ZB?oc=5",
+      "abstract": "急性ハムストリング肉離れに対する様々なリハビリテーション介入の効果を調査した。早期復帰を促しつつ再受傷率を低減するためのトレーニング負荷管理やプロトコルの有効性が比較検証された。段階的な負荷漸進の重要性が科学的データによって裏付けられている。",
+      "insight": "復帰基準を「期間」だけでなく、エキセントリック筋力やスプリント時のメカニクス評価に基づいて設定することが再受傷防衛の鍵となります。",
+      "published_at": "2026-10-05T07:00:00.000Z"
     },
     {
       "id": "r005",
       "category": "Oriental Medicine / Acupuncture",
-      "title": "遅発性筋肉痛に対する鍼治療の即時的鎮痛効果と筋硬度に与える影響",
-      "source": "Acupuncture in Medicine",
-      "url": "https://example.com/research/acupuncture-001",
-      "abstract": "強度の遠心性収縮によって誘発された遅発性筋肉痛（DOMS）に対し、鍼治療が疼痛閾値および筋硬度に及ぼす影響を検証した。介入群では対照群に比べ、施術直後から有意な疼痛軽減と筋硬度の低下が認められた。",
-      "insight": "試合やハードトレーニング後のリカバリー手段として、鍼治療を活用することで早期のコンディショニング回復が期待できます。",
-      "published_at": "2026-12-30T08:00:00.000Z"
+      "title": "アスリートの疼痛管理における西洋医学的鍼治療の系統的レビューとメタ分析",
+      "source": "Frontiers",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNQkRoT05aLS1kYXNsSzlTUGRFLW5wbXpWSGZoRUFyOEs0VDRIaVFGVG1CSjg4WkZJTG9IeFZjckZxaVcwMjk5eGdrNm9jMkk4Y3ZIY0pGcWpULUVhWERjOW9OejJFZHpXT0VfbGN4WkNXZUNsVGtNTzdOM0JIYzhJSnkzbjlDdlV6NlpFYlJn?oc=5",
+      "abstract": "アスリートの慢性および急性の疼痛管理に対する西洋医学的鍼治療のエビデンスを網羅的に分析した。メタ分析の結果、鎮痛効果や機能回復補助において一定の有意な改善が認められ、スポーツ現場における補助療法としての有効性が示された。",
+      "insight": "西洋医学的アプローチに加え、鎮痛や筋緊張緩和の補助手段として鍼治療を統合することで、アスリートのリカバリーを加速できます。",
+      "published_at": "2026-02-03T18:00:13.000Z"
     },
     {
       "id": "r006",
       "category": "Nutrition / Supplements / Recovery",
-      "title": "持久系アスリートにおける高用量ホエイプロテイン摂取の筋グリコーゲン再合成への影響",
-      "source": "International Journal of Sport Nutrition and Exercise Metabolism",
-      "url": "https://example.com/research/nutrition-001",
-      "abstract": "持久力運動後の糖質にタンパク質を同時摂取した際の効果を検証した。炭水化物単独と比較して、炭水化物とホエイプロテインの併用は、筋グリコーゲン再合成速度を損なうことなく、筋タンパク質合成率を大幅に向上させることが示された。",
-      "insight": "持久系選手であっても、リカバリー食には糖質だけでなくタンパク質を組み合わせることで筋損傷の修復を効率化できます。",
-      "published_at": "2026-12-30T08:00:00.000Z"
+      "title": "冬季の健康維持に最適なサプリメント：クレアチン、カフェイン、ジェル、L-カルニチンのガイド",
+      "source": "220 Triathlon",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOYnZNT09QOUpPdlR2dGNSUURGbjkxQU1sNlZQRnVLdTlvZ2swcnF6S2dMUWdNeFRsYXFhZUtMTTg0cnZycVFzam5vTm1PNFJISzkzY3dxRkRvSTQzWWN1MnU2LWlsZkl4a0VTdTJ4VXZ1UXBvMnpRRGtUUW5JWG9BSUp4UTJjNVpPRWpEMg?oc=5",
+      "abstract": "冬期のトレーニングや体調管理において有効なサプリメントの活用法を整理している。クレアチンやカフェイン、エネルギーゲル、L-カルニチンが持久系・パワー系アスリートのパフォーマンスや免疫維持に果たす役割について解説された。",
+      "insight": "季節やトレーニング期に応じた適切なサプリメント選択により、冬季のコンディショニングとパフォーマンス低下を防ぎましょう。",
+      "published_at": "2026-12-08T08:00:00.000Z"
     },
     {
       "id": "r007",
       "category": "Pediatric Exercise / Youth Development",
-      "title": "思春期アスリートのコーディネーション能力と発育期特異的障害の関連",
-      "source": "Journal of Sports Sciences",
-      "url": "https://example.com/research/youth-001",
-      "abstract": "発育急進期（アロセシス）にあるジュニアアスリートを対象に、神経筋協調性とオスグッド病等の成長痛発症率を追跡調査した。バランス能力や空間認知能力の低い群で障害発生リスクが高く、神経筋トレーニングの導入が予防に有効であった。",
-      "insight": "育成年代の指導では、単なる技術練習だけでなく、身体認知やバランスを高めるコーディネーショントレーニングを必ず組み込みましょう。",
-      "published_at": "2026-12-30T08:00:00.000Z"
+      "title": "若年アスリートにおける横紋筋溶解症：保護者が無視してはならない警告サイン",
+      "source": "Children's Health Hub",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1ndlZ2cG1sMFVTN3A2RnhpajQzOVBkbUt2elZNX3E3RnhVeWY0WDNNS1NRdTJlZjR5MzlKeXllUk15VTFtYVdLbVpuVHF5b05JbUFoZUdGbjRocXljc05jRGgwbl9VUkwy?oc=5",
+      "abstract": "過度な運動や環境要因によって若年アスリートに発生する横紋筋溶解症のリスクと初期症状について警鐘を鳴らしている。保護者や指導者が早期に気づくべき兆候と、安全なトレーニング強度の重要性が強調されている。",
+      "insight": "ジュニア期の過度な追い込みや水分不足、急激な高強度トレーニングの導入には十分なモニタリングと教育が必要です。",
+      "published_at": "2026-11-11T08:00:00.000Z"
     },
     {
       "id": "r008",
       "category": "Sleep Science / Mental Performance",
-      "title": "睡眠不足がチームスポーツ選手の意思決定スピードと正確性に与える影響",
-      "source": "Sleep Medicine",
-      "url": "https://example.com/research/sleep-001",
-      "abstract": "大学チームスポーツ選手を対象に、4時間の睡眠制限が戦術的判断力と反応時間に与える影響を実験室環境で評価した。睡眠不足により、パス選択の正確性が著しく低下し、状況判断のリアクションタイムが遅延することが判明した。",
-      "insight": "試合前夜だけでなく、日頃からの十分な睡眠確保がチームの戦術的パフォーマンスの維持に不可欠です。",
-      "published_at": "2026-12-30T08:00:00.000Z"
+      "title": "ソーシャルメディアが若年アスリートのメンタルヘルスに与える影響：横断的研究",
+      "source": "Frontiers",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQeGJWSGg4RkpQaGthbXd1VzhQVDJwZGhQaU5NWkJNcEdJZXFvbDd4Z2dtQnVvSklxUW16dHN4eEtpUFVvVmFPVkdMTHNxdFhwVklaeDlnWng1Z041bl80UU5tcXlvSmZmWkdSamV2d2Vac1dsMmkwOGJjT0VIM2NpaGt6UnhXa1d0ci1wWWVyb3NDZw?oc=5",
+      "abstract": "若年アスリートを対象に、SNSの利用がメンタルヘルスに及ぼす影響を横断的に調査した。オンライン上のプレッシャーや比較が睡眠の質や精神的疲労に深く関与していることが示され、デジタルデトックスやメンタルサポートの必要性が指摘されている。",
+      "insight": "競技パフォーマンスだけでなく、メンタルヘルス保持の一環として、指導者や保護者はアスリートのSNS利用環境や心理的ストレスに配慮すべきです。",
+      "published_at": "2026-05-18T14:57:21.000Z"
     }
   ],
-  "japan_news": [],
-  "global_news": [],
+  "japan_news": [
+    {
+      "id": "j001",
+      "category": "国際",
+      "source": "Yahoo!ニュース",
+      "title": "キューバが米大統領の私邸標的に トランプ氏「われわれは知っていた」と米メディアに説明（産経新聞）",
+      "summary": "米メディアの報道によると、トランプ米大統領の私邸がキューバによって標的にされていたことが明らかになった。トランプ氏は事前に情報を把握していたと語っており、今後の動向が注目される。",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5BVXZHRk0xYm1VOXEyMEpWb2IwRkt0MV9fblN1NXBqTkpjbzdzLS1nblJRNThyclRfZFpDWXFSeXlaeEFnWEF4dUFRUHdVd3F3d19aUHJ6SXQ5elNMUGxBdlBVc0ktczNJdzZTdmJwXzZXaHpGaVF2WV9yUldvWlk?oc=5",
+      "published_at": "2026-12-31T23:40:55.000Z"
+    },
+    {
+      "id": "j002",
+      "category": "環境・気候",
+      "source": "FNNプライムオンライン",
+      "title": "【大雪情報】関東甲信 元日から「警報級」の恐れ 3日頃にかけて長野県と関東地方北部では大雪となる所がある見込み 24時間予想降雪量は関東地方北部・甲信50センチ（1日午後6時から2日午後6時まで 多い所で）",
+      "summary": "関東甲信地方では元日から3日頃にかけて、長野県や関東北部を中心に警報級の大雪となる恐れがある。気象庁などは交通障害や路面の凍結への警戒を呼びかけている。",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5sMElhRmV2UVdQRmNfYVVzZWJSUkdRMzlfTnM1c0tybHR4U2VJb0pQdXh3Wk1ZLVVBN2dROTlURnpQMVJmdVhvOVBGVWJSQQ?oc=5",
+      "published_at": "2026-12-31T10:39:00.000Z"
+    },
+    {
+      "id": "j003",
+      "category": "社会",
+      "source": "毎日新聞",
+      "title": "「非公表」の海外視察4件 議長決裁で「秘密裏」に 福岡県議会",
+      "summary": "福岡県議会において、非公表とされた海外視察が議長決裁によって秘密裏に行われていたことが判明した。情報の公開度や透明性を巡る議論が引き起こされている。",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFB0Qkc0V1RkV3FyazduYm90Rk5YbTFWT3U2OFBaTlNPWnE0a2lNYTl4bjRaamd0MUpEQnRFaWhtMnBVNWVuc0JLaEtQRGZTYWFWeGZURmpTbVl5VHRoQlI4Wk5kS2JfU3B1?oc=5",
+      "published_at": "2026-12-31T19:30:00.000Z"
+    },
+    {
+      "id": "j004",
+      "category": "医療・健康",
+      "source": "読売新聞",
+      "title": "能登半島地震から３年、店舗再建進み仮設商店街も開業予定…災害関連死は７２人増の５４２人",
+      "summary": "能登半島地震の発生から3年が経過し、地域の店舗再建や仮設商店街の開業など復興が進む一方で、災害関連死が新たに72人増加し計542人に達したことが報じられた。",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1yd2hZMTdaMmlaRjRzSlBEY2t2Z3l1c0pqMHBqWGotT0lnYWZiTkNxS0ZpekgwR0RUNHhiOE5ub2ZBRmdlNWRDTHExamprZlRqMVB4RHMwNEtEd3Y4YnVWaDZWMm1Fdw?oc=5",
+      "published_at": "2026-12-31T20:00:00.000Z"
+    },
+    {
+      "id": "j005",
+      "category": "社会",
+      "source": "Yahoo!ニュース",
+      "title": "【独自】「私的訓練」逮捕の陸自ＯＢ、隊員ら５０人グループ化…７年前から活動・「駐屯地で訓練」証言も（読売新聞オンライン）",
+      "summary": "私的訓練の疑いで逮捕された陸上自衛隊OBが、隊員ら約50人を巻き込んだグループを形成し、約7年前から活動していたことが分かった。駐屯地内での訓練が行われていたとの証言もある。",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5TYTFMSlBnaE4ycHRORHNVM0FNNUVTYTVVUmZveWFhUTRYWG5LUkhBRG1wT1FZMjVkc1BtTjNoZlF5eDRCbG93MXBpdXBNRWZOcjA2Q2dVSVptMkQyc04weGtiX3hOOTRrRS1kdUFCeEI4RmotdjdvNDRWNXNMelE?oc=5",
+      "published_at": "2026-12-31T20:02:54.000Z"
+    },
+    {
+      "id": "j006",
+      "category": "政治",
+      "source": "Yahoo!ニュース",
+      "title": "キューバが米大統領の私邸標的に トランプ氏「われわれは知っていた」と米メディアに説明（産経新聞）",
+      "summary": "トランプ米大統領の私邸が標的とされた件に関連し、国内でも外交・安全保障上のリスクとして大きく取り上げられ、政権の対応に注目が集まっている。",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5BVXZHRk0xYm1VOXEyMEpWb2IwRkt0MV9fblN1NXBqTkpjbzdzLS1nblJRNThyclRfZFpDWXFSeXlaeEFnWEF4dUFRUHdVd3F3d19aUHJ6SXQ5elNMUGxBdlBVc0ktczNJdzZTdmJwXzZXaHpGaVF2WV9yUldvWlk?oc=5",
+      "published_at": "2026-12-31T23:40:55.000Z"
+    },
+    {
+      "category": "環境・気候",
+      "source": "読売新聞",
+      "title": "能登半島地震から３年、店舗再建進み仮設商店街も開業予定…災害関連死は７２人増の５４２人",
+      "summary": "長期化する被災地の生活再建と復興の歩みの中で、気候変動や冬季の厳寒期における健康管理、インフラ再建の課題が改めて浮き彫りとなっている。",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1yd2hZMTdaMmlaRjRzSlBEY2t2Z3l1c0pqMHBqWGotT0lnYWZiTkNxS0ZpekgwR0RUNHhiOE5ub2ZBRmdlNWRDTHExamprZlRqMVB4RHMwNEtEd3Y4YnVWaDZWMm1Fdw?oc=5",
+      "published_at": "2026-12-31T20:00:00.000Z",
+      "id": "j007"
+    },
+    {
+      "category": "教育",
+      "source": "Yahoo!ニュース",
+      "title": "【独自】「私的訓練」逮捕の陸自ＯＢ、隊員ら５０人グループ化…７年前から活動・「駐屯地で訓練」証言も（読売新聞オンライン）",
+      "summary": "組織的な規律や教育のあり方が問われる事案として、自衛隊員を含むグループによる私的活動の実態解明が進められている。",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5TYTFMSlBnaE4ycHRORHNVM0FNNUVTYTVVUmZveWFhUTRYWG5LUkhBRG1wT1FZMjVkc1BtTjNoZlF5eDRCbG93MXBpdXBNRWZOcjA2Q2dVSVptMkQyc04weGtiX3hOOTRrRS1kdUFCeEI4RmotdjdvNDRWNXNMelE?oc=5",
+      "published_at": "2026-12-31T20:02:54.000Z",
+      "id": "j008"
+    }
+  ],
+  "global_news": [
+    {
+      "id": "g001",
+      "category": "Politics",
+      "region": "US",
+      "source": "NPR",
+      "title": "連邦計画委員会がトランプ氏のワシントンDCゴルフ場計画を承認、ただし法的ハードルは残る",
+      "summary": "米連邦計画委員会はトランプ前大統領（現大統領）側が提案するワシントンDCのゴルフ場建設計画を承認した。しかし、依然として複数の法的課題がクリアされていない状態である。",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQbUs1Q2huSGxWb1FWb29qMmJwWUdqREZpSkVqaUlCUEFIeDI2MzJJbnBiZUpTN043UTE1T2wwYV9XTTE1VHhsQ2U1c2U2X3dHbm1fRDkwczBzYWdUZmY5T3dBNFNYR0xYY0tHalRSTm8wbHdBWGhHeFZsZjdDX3NkemhQRHdpcy12WmswWVJweHNCWE9OaVNIUm5B?oc=5",
+      "published_at": "2026-12-31T23:16:36.000Z"
+    },
+    {
+      "id": "g002",
+      "category": "Economy",
+      "region": "North America",
+      "source": "NBC News",
+      "title": "トランプ氏、カナダ製自動車および自動車部品に35%の関税を課す方針",
+      "summary": "トランプ米大統領は、カナダから輸入される自動車および関連部品に対して35%の関税を課す方針を表明した。北米間の貿易関係に重大な影響を及ぼす可能性がある。",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQQ2ZNNGdobHdHRHFsSGp0YjN4OXRkX2xBcmZhVm5HdWdNazFiOEhwaEFfZ2FtbFI1UjVDY25WM3NuYmtiV0tjRndmMVFXeVNWeUtaNjQxdkJTT3FSVVV3SUVxX0VZUWJXNWt3eDltRmR2S1pvb3Bzcm54c1RsYm0zM0JJbWtfaXdVTFp3bUg5TUt4RnFuYndUb211LUk?oc=5",
+      "published_at": "2026-12-31T23:07:19.000Z"
+    },
+    {
+      "id": "g003",
+      "category": "Conflict",
+      "region": "Middle East",
+      "source": "Reuters",
+      "title": "イラン、トランプ氏による攻撃再開の検討を受け「新たな戦争への準備ができている」と表明",
+      "summary": "イラン政府は、米国による軍事攻撃再開の動きが検討されている事態を受け、いかなる新たな紛争に対しても徹底抗戦する準備が整っているとの見解を示した。",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQaU9LTlZxU2dmdEZLRnZBTWJ2RlgwZ1R4YllhUzV5NjRVN0tiTVZucGc5NXhtNVpkRjhOay1TOGt2S0d2MmVrdnR4ZHBtU3Iwa1F4MFN4TGY0dEdVWVdSV0I0Snh6UWxFR3c0Z1c3QzQ2R3BuYVMyWjYwN05BQlRjaE1DWE93SzQwUE42NnFFWE41ZlFtNzhUTTR3X3lJbkN6ZGx5NG9zUm4?oc=5",
+      "published_at": "2026-12-31T23:26:00.000Z"
+    },
+    {
+      "id": "g004",
+      "category": "Climate",
+      "region": "US",
+      "source": "Los Angeles Times",
+      "title": "エルニーニョ現象がもたらしたスーパー・ストームが南カリフォルニアを直撃、土石流や竜巻の恐れ",
+      "summary": "エルニーニョの影響を受けた強力な暴風雨が南カリフォルニアを襲い、大規模な土石流の発生や竜巻の警戒が発令されるなど大きな被害が出ている。",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5pRXlHM2dJNm51YVZwcFNYRVpKajRpc3lyNHlWbE9PLWMzaE84TG9ZaUtXN1NWdmhjdmRVRGc2aHY4anVhUTFSalJYd0VDMzVMUERGR2ZPbFROdHgyUDVnZ3d1UkZPdnNNZEpuM2swQmJSNE1QNV9ITVBxZXZhdw?oc=5",
+      "published_at": "2026-12-31T22:41:00.000Z"
+    },
+    {
+      "id": "g005",
+      "category": "Culture",
+      "region": "Global",
+      "source": "PBS",
+      "title": "写真特集：世界各地で華やかな花火と祝祭に包まれながら2027年を迎える",
+      "summary": "世界各国で盛大な花火やカウントダウンイベントが開催され、人々が歓喜に満ちた雰囲気の中で新しい2027年の幕開けを祝った。",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOaDczQ245N3ZKVEdJQ0VmX29Mck9zQU9iV1A3LXdNZVRaSWR0aEFNYVJJVDNiVFdnM3ZzVHQtMDd1MVN0ZkE5dlNzUmtHZWRTd05IeWllVFYwbjBQX0hMdlRwd1JXcFAwSm9YcEM5bXh5TUlzczItVTJtYy1Sc1RkT2ROai1IOHRkUXJ3UUhBYW11WXY4R1NtWl82WGxacHZIWDdRY1VB?oc=5",
+      "published_at": "2026-12-31T15:54:38.000Z"
+    },
+    {
+      "id": "g006",
+      "category": "Economy",
+      "region": "Global",
+      "source": "NBC News",
+      "title": "北米の自動車関税問題がグローバル市場に波紋",
+      "summary": "米国の対カナダ自動車関税引き上げの動きを受け、世界の自動車産業およびサプライチェーン全体への経済的影響に対する懸念が高まっている。",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQQ2ZNNGdobHdHRHFsSGp0YjN4OXRkX2xBcmZhVm5HdWdNazFiOEhwaEFfZ2FtbFI1UjVDY25WM3NuYmtiV0tjRndmMVFXeVNWeUtaNjQxdkJTT3FSVVV3SUVxX0VZUWJXNWt3eDltRmR2S1pvb3Bzcm54c1RsYm0zM0JJbWtfaXdVTFp3bUg5TUt4RnFuYndUb211LUk?oc=5",
+      "published_at": "2026-12-31T23:07:19.000Z"
+    },
+    {
+      "id": "g007",
+      "category": "Energy",
+      "region": "Middle East",
+      "source": "Reuters",
+      "title": "中東の緊張高まりによるエネルギー市場への影響懸念",
+      "summary": "米イラン間の対立再燃の懸念から、中東情勢の緊迫化が原油市場をはじめとするエネルギー供給にどのような影響を与えるか注視されている。",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQaU9LTlZxU2dmdEZLRnZBTWJ2RlgwZ1R4YllhUzV5NjRVN0tiTVZucGc5NXhtNVpkRjhOay1TOGt2S0d2MmVrdnR4ZHBtU3Iwa1F4MFN4TGY0dEdVWVdSV0I0Snh6UWxFR3c0Z1c3QzQ2R3BuYVMyWjYwN05BQlRjaE1DWE93SzQwUE42NnFFWE41ZlFtNzhUTTR3X3lJbkN6ZGx5NG9zUm4?oc=5",
+      "published_at": "2026-12-31T23:26:00.000Z"
+    },
+    {
+      "id": "g008",
+      "category": "Sports",
+      "region": "US",
+      "source": "NPR",
+      "title": "ワシントンのゴルフ場開発計画が前進、スポーツ施設拡張の議論が活性化",
+      "summary": "連邦機関によるゴルフ場計画の承認に伴い、首都圏における大規模スポーツ施設の整備や都市計画のあり方を巡る議論が再び活発化している。",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQbUs1Q2huSGxWb1FWb29qMmJwWUdqREZpSkVqaUlCUEFIeDI2MzJJbnBiZUpTN043UTE1T2wwYV9XTTE1VHhsQ2U1c2U2X3dHbm1fRDkwczBzYWdUZmY5T3dBNFNYR0xYY0tHalRSTm8wbHdBWGhHeFZsZjdDX3NkemhQRHdpcy12WmswWVJweHNCWE9OaVNIUm5B?oc=5",
+      "published_at": "2026-12-31T23:16:36.000Z"
+    }
+  ],
   "weekly_top20": [
     {
       "rank": 1,
       "origin_tab": "latest_research",
       "category": "Athletic Training / ACL Prevention",
-      "title": "前十字靭帯損傷予防プログラムにおける多変量評価の有効性",
-      "summary": "本研究は、アスリートを対象に多変量リスク評価を取り入れたACL予防プログラムの効果を検証した。結果として、ジャンプ着地時の膝関節外反モーメントが有意に減少し、非接触型ACL損傷のリスク低減に寄与することが示された。",
-      "url": "https://example.com/research/acl-001"
+      "title": "女子バスケットボール選手におけるバーチャル現実（VR）を活用した神経筋トレーニングの敏捷性と傷害予防への影響：対照実験",
+      "summary": "本研究は、バスケットボール選手を対象にVR技術を用いた神経筋トレーニングが敏捷性のパフォーマンスや非接触型傷害の予防に与える影響を検証した。対照実験の結果、VR補助トレーニングにより着地時のコントロールや敏捷性指標に有意な改善がみられた。スポーツ現場における効果的な神経筋介入の新たなアプローチとして期待される。",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFB4M0hOcEJkQy1jbWFQeXNkeUt2RzhUMFNHa0RQZUI4VFhCUEpfb2RJcDJCcWlUOHlPVzJiS19Hd0owOTVfb3B1YUUtbWVVdnBFbGZLUkoyTDJTT3lzZUFR?oc=5"
     },
     {
       "rank": 2,
       "origin_tab": "latest_research",
       "category": "Biomechanics / Exercise Science",
-      "title": "高強度インターバルトレーニングにおける下肢キネマティクス解析",
-      "summary": "高強度インターバルトレーニング（HIIT）中の疲労困憊に至るまでの下肢関節角度と床反力の変化を3次元動作解析で調査した。疲労蓄積に伴い足関節の可動域が狭まり、股関節優位の衝撃吸収パターンへ移行することが明らかになった。",
-      "url": "https://example.com/research/bio-001"
+      "title": "カーボンプレートランニングシューズが走行時の最大脛骨加速度、左右非対称性、残留衝撃に及ぼす影響",
+      "summary": "多様なカーボンプレートシューズがランナーの身体に与える衝撃を分析した。走行中の脛骨への加速度や左右の非対称性、残留衝撃を計測し、シューズ構造が下肢への負荷分散にどう寄与するかを評価した。結果として、モデルごとの特性に応じた衝撃管理の重要性が示されている。",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOMEVsSU5NUlRiVEZVODV4azlKc21INERKUVA4UFZBRnZQdVdBZDN4U2V1VTdNUjdKdGQ4R1lib25PSWdfX2sxZGQyOTNNWEg4NjZHZFQ5dERidWRSSG1BXzFiY0NKZjU1Qzlyc1N5YmlXeFhLVkluS1JvakJfMFFXUkJvWUZEcFVJbmpTY1lFY3JLNEtpd2J3M0ZCek05QmQyY1RhTg?oc=5"
     },
     {
       "rank": 3,
       "origin_tab": "latest_research",
       "category": "Sports Medicine / Orthopedics",
-      "title": "投球障害肩における肩甲骨上方回旋障害と筋活動の関連性",
-      "summary": "野球選手を対象に、投球動作中の肩甲骨上方回旋角度と前鋸筋・僧帽筋の筋電図を測定した。肩甲骨上方回旋が低下している群では、前鋸筋の活動遅延とインピンジメント兆候のリスクが有意に高いことが確認された。",
-      "url": "https://example.com/research/med-001"
+      "title": "大腿四頭筋腱自家腱を用いたオールインサイド前十字靭帯（ACL）再建術の技術的ポイントと解決策",
+      "summary": "大腿四頭筋腱自家腱を用いたオールインサイド法によるACL再建術の手技と臨床的知見をまとめた。採取部位の負担軽減と強度の高い固定を両立させるための具体的な手技上の工夫が解説されている。術後の早期リハビリテーションと安定した膝関節機能の回復に寄与する内容である。",
+      "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQeEJqd0ltSFdlOXU3NW40SklYLUFNdEJtd0dORHpGcTc5Q1VQRWJESmZwV1NsOFYwNFNSZVlrRHZFTm04eWtjbFNvdG9hRkdwNU1xNVRMcWhMSzVNcXpMSTE2MjQ5SjR4cWNjVXk2M1dWSTN0M21QNW1OVmxMZ3RCYndMRFdGamUtYktwdTJUOW4wLXVMZkJCSGRDbV9hakUxUmI2MXA2Q2JsMXVUNUkyaWdhT2JfcllQSDBCdURxU2U1TWxReGNsdnlWd284QjVpOGlhWVJGZUJ3bURibS1mNE1BTTJqTVdlWG5MdE9YZ2QzczBod2JJ?oc=5"
     },
     {
       "rank": 4,
       "origin_tab": "latest_research",
       "category": "Rehabilitation / Physical Therapy",
-      "title": "アキレス腱断裂術後早期における漸進的負荷荷重プロトコルの安全性",
-      "summary": "アキレス腱断裂術後の患者を対象に、早期からの漸進的ウェイトベアリングと可動域訓練の効果を比較した。早期負荷群は、従来の免荷期間が長い群と比較して早期の歩行自立を達成し、腱の過剰延長も認められなかった。",
-      "url": "https://example.com/research/rehab-001"
+      "title": "急性ハムストリング肉離れを受傷したアスリートにおけるリハビリ介入が復帰までの時間と再受傷率に与える影響",
+      "summary": "急性ハムストリング肉離れに対する様々なリハビリテーション介入の効果を調査した。早期復帰を促しつつ再受傷率を低減するためのトレーニング負荷管理やプロトコルの有効性が比較検証された。段階的な負荷漸進の重要性が科学的データによって裏付けられている。",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1iYVAxSTRnN05zRUd5U3ZNem1WOGQtTG1LSmU4T3B3cWJ1dVlRY3VIcXoxTlQ1b3d5djQ5dWJJeVlxdHdRcHBYY3RJQWRaSW9Mc0E2Yzl0MHQwWWtVc3ZB?oc=5"
     },
     {
       "rank": 5,
       "origin_tab": "latest_research",
       "category": "Oriental Medicine / Acupuncture",
-      "title": "遅発性筋肉痛に対する鍼治療の即時的鎮痛効果と筋硬度に与える影響",
-      "summary": "強度の遠心性収縮によって誘発された遅発性筋肉痛（DOMS）に対し、鍼治療が疼痛閾値および筋硬度に及ぼす影響を検証した。介入群では対照群に比べ、施術直後から有意な疼痛軽減と筋硬度の低下が認められた。",
-      "url": "https://example.com/research/acupuncture-001"
+      "title": "アスリートの疼痛管理における西洋医学的鍼治療の系統的レビューとメタ分析",
+      "summary": "アスリートの慢性および急性の疼痛管理に対する西洋医学的鍼治療のエビデンスを網羅的に分析した。メタ分析の結果、鎮痛効果や機能回復補助において一定の有意な改善が認められ、スポーツ現場における補助療法としての有効性が示された。",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNQkRoT05aLS1kYXNsSzlTUGRFLW5wbXpWSGZoRUFyOEs0VDRIaVFGVG1CSjg4WkZJTG9IeFZjckZxaVcwMjk5eGdrNm9jMkk4Y3ZIY0pGcWpULUVhWERjOW9OejJFZHpXT0VfbGN4WkNXZUNsVGtNTzdOM0JIYzhJSnkzbjlDdlV6NlpFYlJn?oc=5"
     },
     {
       "rank": 6,
       "origin_tab": "latest_research",
       "category": "Nutrition / Supplements / Recovery",
-      "title": "持久系アスリートにおける高用量ホエイプロテイン摂取の筋グリコーゲン再合成への影響",
-      "summary": "持久力運動後の糖質にタンパク質を同時摂取した際の効果を検証した。炭水化物単独と比較して、炭水化物とホエイプロテインの併用は、筋グリコーゲン再合成速度を損なうことなく、筋タンパク質合成率を大幅に向上させることが示された。",
-      "url": "https://example.com/research/nutrition-001"
+      "title": "冬季の健康維持に最適なサプリメント：クレアチン、カフェイン、ジェル、L-カルニチンのガイド",
+      "summary": "冬期のトレーニングや体調管理において有効なサプリメントの活用法を整理している。クレアチンやカフェイン、エネルギーゲル、L-カルニチンが持久系・パワー系アスリートのパフォーマンスや免疫維持に果たす役割について解説された。",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOYnZNT09QOUpPdlR2dGNSUURGbjkxQU1sNlZQRnVLdTlvZ2swcnF6S2dMUWdNeFRsYXFhZUtMTTg0cnZycVFzam5vTm1PNFJISzkzY3dxRkRvSTQzWWN1MnU2LWlsZkl4a0VTdTJ4VXZ1UXBvMnpRRGtUUW5JWG9BSUp4UTJjNVpPRWpEMg?oc=5"
     },
     {
       "rank": 7,
       "origin_tab": "latest_research",
       "category": "Pediatric Exercise / Youth Development",
-      "title": "思春期アスリートのコーディネーション能力と発育期特異的障害の関連",
-      "summary": "発育急進期（アロセシス）にあるジュニアアスリートを対象に、神経筋協調性とオスグッド病等の成長痛発症率を追跡調査した。バランス能力や空間認知能力の低い群で障害発生リスクが高く、神経筋トレーニングの導入が予防に有効であった。",
-      "url": "https://example.com/research/youth-001"
+      "title": "若年アスリートにおける横紋筋溶解症：保護者が無視してはならない警告サイン",
+      "summary": "過度な運動や環境要因によって若年アスリートに発生する横紋筋溶解症のリスクと初期症状について警鐘を鳴らしている。保護者や指導者が早期に気づくべき兆候と、安全なトレーニング強度の重要性が強調されている。",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1ndlZ2cG1sMFVTN3A2RnhpajQzOVBkbUt2elZNX3E3RnhVeWY0WDNNS1NRdTJlZjR5MzlKeXllUk15VTFtYVdLbVpuVHF5b05JbUFoZUdGbjRocXljc05jRGgwbl9VUkwy?oc=5"
     },
     {
       "rank": 8,
       "origin_tab": "latest_research",
       "category": "Sleep Science / Mental Performance",
-      "title": "睡眠不足がチームスポーツ選手の意思決定スピードと正確性に与える影響",
-      "summary": "大学チームスポーツ選手を対象に、4時間の睡眠制限が戦術的判断力と反応時間に与える影響を実験室環境で評価した。睡眠不足により、パス選択の正確性が著しく低下し、状況判断のリアクションタイムが遅延することが判明した。",
-      "url": "https://example.com/research/sleep-001"
+      "title": "ソーシャルメディアが若年アスリートのメンタルヘルスに与える影響：横断的研究",
+      "summary": "若年アスリートを対象に、SNSの利用がメンタルヘルスに及ぼす影響を横断的に調査した。オンライン上のプレッシャーや比較が睡眠の質や精神的疲労に深く関与していることが示され、デジタルデトックスやメンタルサポートの必要性が指摘されている。",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQeGJWSGg4RkpQaGthbXd1VzhQVDJwZGhQaU5NWkJNcEdJZXFvbDd4Z2dtQnVvSklxUW16dHN4eEtpUFVvVmFPVkdMTHNxdFhwVklaeDlnWng1Z041bl80UU5tcXlvSmZmWkdSamV2d2Vac1dsMmkwOGJjT0VIM2NpaGt6UnhXa1d0ci1wWWVyb3NDZw?oc=5"
     },
     {
       "rank": 9,
-      "origin_tab": "latest_research",
-      "category": "Athletic Training / ACL Prevention",
-      "title": "バスケットボール選手におけるバーチャルリアリティを活用した神経筋トレーニングのアジリティおよび傷害予防への効果",
-      "summary": "本研究では、バスケットボール選手を対象にVR（仮想現実）技術を統合した神経筋トレーニングを実施し、アジリティパフォーマンスや下肢の傷害予防に対する影響を検証した。管理された実験の結果、VRを用いたトレーニング群において、動作の俊敏性の向上と非接触型膝関節傷害のリスク低減に寄与する有意な改善が確認された。",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFB4M0hOcEJkQy1jbWFQeXNkeUt2RzhUMFNHa0RQZUI4VFhCUEpfb2RJcDJCcWlUOHlPVzJiS19Hd0owOTVfb3B1YUUtbWVVdnBFbGZLUkoyTDJTT3lzZUFR?oc=5"
+      "origin_tab": "japan_news",
+      "category": "国際",
+      "title": "キューバが米大統領の私邸標的に トランプ氏「われわれは知っていた」と米メディアに説明（産経新聞）",
+      "summary": "米メディアの報道によると、トランプ米大統領の私邸がキューバによって標的にされていたことが明らかになった。トランプ氏は事前に情報を把握していたと語っており、今後の動向が注目される。",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5BVXZHRk0xYm1VOXEyMEpWb2IwRkt0MV9fblN1NXBqTkpjbzdzLS1nblJRNThyclRfZFpDWXFSeXlaeEFnWEF4dUFRUHdVd3F3d19aUHJ6SXQ5elNMUGxBdlBVc0ktczNJdzZTdmJwXzZXaHpGaVF2WV9yUldvWlk?oc=5"
     },
     {
       "rank": 10,
-      "origin_tab": "latest_research",
-      "category": "Biomechanics / Exercise Science",
-      "title": "エリートランナーのような効率的で速い走りを実現する4つのシンプルな動作改善",
-      "summary": "トップランナーが示す「無駄のないスムーズな走り方」のバイオメカニクス的特徴を分析し、一般ランナーでも実践可能な4つのシンプルな動作修正法を紹介している。接地時のフォーム効率化やエネルギーロスの削減を通じて、走行スピードとランニングエコノミーの向上を図る内容となっている。",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPY2s1R0o0d0ZEX254akVyUnZjRDlEX1FaQjBsMTdMWDFFOU5LRV9SakVQUTRwUnpqcjFwcEcwZ3FhOVB6SVJ1OTFBS0FzY2g2VFJLS0tORmoxT1dnMEFZcWtQVWprcW0zUTNYTENOVlR6elhlUlg1TXpiaktSeGdqbU9PcUZhNTU2VWNN?oc=5"
+      "origin_tab": "japan_news",
+      "category": "環境・気候",
+      "title": "【大雪情報】関東甲信 元日から「警報級」の恐れ 3日頃にかけて長野県と関東地方北部では大雪となる所がある見込み 24時間予想降雪量は関東地方北部・甲信50センチ（1日午後6時から2日午後6時まで 多い所で）",
+      "summary": "関東甲信地方では元日から3日頃にかけて、長野県や関東北部を中心に警報級の大雪となる恐れがある。気象庁などは交通障害や路面の凍結への警戒を呼びかけている。",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5sMElhRmV2UVdQRmNfYVVzZWJSUkdRMzlfTnM1c0tybHR4U2VJb0pQdXh3Wk1ZLVVBN2dROTlURnpQMVJmdVhvOVBGVWJSQQ?oc=5"
     },
     {
       "rank": 11,
-      "origin_tab": "latest_research",
-      "category": "Sports Medicine / Orthopedics",
-      "title": "膝の怪我は自然治癒するのか？整形外科医による解説",
-      "summary": "スポーツ現場や日常生活で頻発する膝関節の損傷について、自然治癒が期待できるケースと外科的介入や専門的な治療が必要になるケースの基準を解説している。半月板や靭帯などの組織の血流供給の違いや、受傷からの経過時間が治療方針の決定に果たす重要性について述べられている。",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOTWxUTjNyZ3ViUUY2TUd6WmZkMVhqNzRaeHNaZ0U2MjJnZ0c0SDQycUtLVlgwQXBrenFoU2Y5cFNPYUpqNzJOeEVxeXJqNzlOWDQtWnBJV1AySE1mVHV3SmNza3RrVnVCWXRXREJORmNqbVl1NG11Z1paN2ZiXzJ3OE5HcDRNb3l5Qm01dFNEY1hrbVV4UUtVZFdR?oc=5"
+      "origin_tab": "japan_news",
+      "category": "社会",
+      "title": "「非公表」の海外視察4件 議長決裁で「秘密裏」に 福岡県議会",
+      "summary": "福岡県議会において、非公表とされた海外視察が議長決裁によって秘密裏に行われていたことが判明した。情報の公開度や透明性を巡る議論が引き起こされている。",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFB0Qkc0V1RkV3FyazduYm90Rk5YbTFWT3U2OFBaTlNPWnE0a2lNYTl4bjRaamd0MUpEQnRFaWhtMnBVNWVuc0JLaEtQRGZTYWFWeGZURmpTbVl5VHRoQlI4Wk5kS2JfU3B1?oc=5"
     },
     {
       "rank": 12,
-      "origin_tab": "latest_research",
-      "category": "Rehabilitation / Physical Therapy",
-      "title": "急性ハムストリング肉離れ選手のリハビリテーション介入が競技復帰までの期間と再受傷率に与える影響",
-      "summary": "急性ハムストリング肉離れを受傷したアスリートを対象に、異なるリハビリテーションプログラムが競技復帰（RTP）までの期間および再受傷率に及ぼす影響を科学的に比較・検証した。特定の負荷管理とエキセントリック強化を取り入れたプロトコルが、安全かつ迅速な現場復帰に有効であることが示された。",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1iYVAxSTRnN05zRUd5U3ZNem1WOGQtTG1LSmU4T3B3cWJ1dVlRY3VIcXoxTlQ1b3d5djQ5dWJJeVlxdHdRcHBYY3RJQWRaSW9Mc0E2Yzl0MHQwWWtVc3ZB?oc=5"
+      "origin_tab": "japan_news",
+      "category": "医療・健康",
+      "title": "能登半島地震から３年、店舗再建進み仮設商店街も開業予定…災害関連死は７２人増の５４２人",
+      "summary": "能登半島地震の発生から3年が経過し、地域の店舗再建や仮設商店街の開業など復興が進む一方で、災害関連死が新たに72人増加し計542人に達したことが報じられた。",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1yd2hZMTdaMmlaRjRzSlBEY2t2Z3l1c0pqMHBqWGotT0lnYWZiTkNxS0ZpekgwR0RUNHhiOE5ub2ZBRmdlNWRDTHExamprZlRqMVB4RHMwNEtEd3Y4YnVWaDZWMm1Fdw?oc=5"
     },
     {
       "rank": 13,
-      "origin_tab": "latest_research",
-      "category": "Oriental Medicine / Acupuncture",
-      "title": "女子サッカー選手における反復性肩関節脱臼に伴う疼痛管理への鍼灸併用療法：症例報告",
-      "summary": "反復性の後方肩関節脱臼に悩む女子サッカー選手に対し、西洋医学的リハビリテーションに加えて鍼治療と灸治療を施した臨床例について報告している。局所の除痛、筋緊張の緩和、および関節安定性の向上において、鍼灸治療が優れた補完的効果を発揮したことが示されている。",
-      "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxOY2lQZlNDVE1DYUpSM1B5RGlpTHFoT1A2OGVsek9HM3dDc2R0b1pHSm1mWGEzWnhLYmdydmxBeGdURk5FN0h2TGxmOWlsdjFueEFYa2QwazdkYWVtTHpGT3NBLU9VMmh4b296RU1OTi1acnBQNkxCQnl2ZXlFQVgyZFZqUGZDaXFxWU13X3R0SlpEd1hnTzROa1FDakNRTFI0TEhZaEhFM0U4ZHVrb05XWHhTQTJaejBucmE2SGJiQVZxdUxQcndhSGw3WndjTVZhRHBOam5qQnZfMm0xWUt3X0c5blhadjVXcnNoRmNadDZJTnI0dkpjNXNzY29uWVJHYWduQmFKcEoyR2xBQjRv?oc=5"
+      "origin_tab": "japan_news",
+      "category": "社会",
+      "title": "【独自】「私的訓練」逮捕の陸自ＯＢ、隊員ら５０人グループ化…７年前から活動・「駐屯地で訓練」証言も（読売新聞オンライン）",
+      "summary": "私的訓練の疑いで逮捕された陸上自衛隊OBが、隊員ら約50人を巻き込んだグループを形成し、約7年前から活動していたことが分かった。駐屯地内での訓練が行われていたとの証言もある。",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5TYTFMSlBnaE4ycHRORHNVM0FNNUVTYTVVUmZveWFhUTRYWG5LUkhBRG1wT1FZMjVkc1BtTjNoZlF5eDRCbG93MXBpdXBNRWZOcjA2Q2dVSVptMkQyc04weGtiX3hOOTRrRS1kdUFCeEI4RmotdjdvNDRWNXNMelE?oc=5"
     },
     {
       "rank": 14,
-      "origin_tab": "latest_research",
-      "category": "Nutrition / Supplements / Recovery",
-      "title": "ランナーのリカバリーに実際に効果のあるサプリメントとは？",
-      "summary": "長距離ランナーや持久系アスリートの間で利用される数々のサプリメントの中から、科学的エビデンスに基づいてリカバリー促進や疲労軽減に本当に寄与する成分を精査・解説している。グリコーゲン回復や筋肉の炎症抑制に有効な摂取タイミングや栄養素の選び方がまとめられている。",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOOHkxZ2QxbGRocnFGTWo0QW8taTZBSFZLa2NzbTNlbFZsWVpEYWk1VGpZNGdlZW05cWlRRlU4SDUzNmZZSlJEdVYzZE5KOUNyU1dWaTJIV2lxek51NGJuUEl5V2tZd0NrTEtuMERQLTRvNnRfOTJNVXNYT0NyQ21KTHdQUQ?oc=5"
+      "origin_tab": "global_news",
+      "category": "Politics",
+      "title": "連邦計画委員会がトランプ氏のワシントンDCゴルフ場計画を承認、ただし法的ハードルは残る",
+      "summary": "米連邦計画委員会はトランプ前大統領（現大統領）側が提案するワシントンDCのゴルフ場建設計画を承認した。しかし、依然として複数の法的課題がクリアされていない状態である。",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQbUs1Q2huSGxWb1FWb29qMmJwWUdqREZpSkVqaUlCUEFIeDI2MzJJbnBiZUpTN043UTE1T2wwYV9XTTE1VHhsQ2U1c2U2X3dHbm1fRDkwczBzYWdUZmY5T3dBNFNYR0xYY0tHalRSTm8wbHdBWGhHeFZsZjdDX3NkemhQRHdpcy12WmswWVJweHNCWE9OaVNIUm5B?oc=5"
     },
     {
       "rank": 15,
-      "origin_tab": "latest_research",
-      "category": "Pediatric Exercise / Youth Development",
-      "title": "若年アスリートにおける横紋筋融解症：親や指導者が無視してはならない危険信号",
-      "summary": "過度なトレーニングや急激な負荷の増加によって若年アスリートに発症する「横紋筋融解症」について、その早期発見の重要性と見逃してはならない初期症状（極度の筋肉痛、尿の色素変化など）を警鐘している。ジュニア世代の安全な指導管理に向けた保護者向けのガイドラインを提示している。",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1ndlZ2cG1sMFVTN3A2RnhpajQzOVBkbUt2elZNX3E3RnhVeWY0WDNNS1NRdTJlZjR5MzlKeXllUk15VTFtYVdLbVpuVHF5b05JbUFoZUdGbjRocXljc05jRGgwbl9VUkwy?oc=5"
+      "origin_tab": "global_news",
+      "category": "Economy",
+      "title": "トランプ氏、カナダ製自動車および自動車部品に35%の関税を課す方針",
+      "summary": "トランプ米大統領は、カナダから輸入される自動車および関連部品に対して35%の関税を課す方針を表明した。北米間の貿易関係に重大な影響を及ぼす可能性がある。",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQQ2ZNNGdobHdHRHFsSGp0YjN4OXRkX2xBcmZhVm5HdWdNazFiOEhwaEFfZ2FtbFI1UjVDY25WM3NuYmtiV0tjRndmMVFXeVNWeUtaNjQxdkJTT3FSVVV3SUVxX0VZUWJXNWt3eDltRmR2S1pvb3Bzcm54c1RsYm0zM0JJbWtfaXdVTFp3bUg5TUt4RnFuYndUb211LUk?oc=5"
     },
     {
       "rank": 16,
-      "origin_tab": "latest_research",
-      "category": "Sleep Science / Mental Performance",
-      "title": "アスリートと睡眠：睡眠がアスリートのパフォーマンスに及ぼす影響",
-      "summary": "アスリートの競技力向上や怪我予防、免疫機能維持において睡眠が果たす不可欠な役割について包括的に解説している。睡眠不足が反応速度、持久力、および精神的レジリエンスに与える悪影響をデータとともに示し、良質な睡眠習慣の確立を促している。",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQODQydjRaaGJOdERraVljNk5QV010dGZrc0JPYWkxdkpXRnVaenBib2FPVEpISXFkQUhSZHZhakZaS1A4d1M2VVJubHRaSU9iZUhTeklncmFXN3ZJYnRkUWR2N0JEbVVIRHZpTFFVWmlNOS1vY1FzMlN6dXJMQ0pvYzAxMGRlUGs?oc=5"
+      "origin_tab": "global_news",
+      "category": "Conflict",
+      "title": "イラン、トランプ氏による攻撃再開の検討を受け「新たな戦争への準備ができている」と表明",
+      "summary": "イラン政府は、米国による軍事攻撃再開の動きが検討されている事態を受け、いかなる新たな紛争に対しても徹底抗戦する準備が整っているとの見解を示した。",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQaU9LTlZxU2dmdEZLRnZBTWJ2RlgwZ1R4YllhUzV5NjRVN0tiTVZucGc5NXhtNVpkRjhOay1TOGt2S0d2MmVrdnR4ZHBtU3Iwa1F4MFN4TGY0dEdVWVdSV0I0Snh6UWxFR3c0Z1c3QzQ2R3BuYVMyWjYwN05BQlRjaE1DWE93SzQwUE42NnFFWE41ZlFtNzhUTTR3X3lJbkN6ZGx5NG9zUm4?oc=5"
     },
     {
       "rank": 17,
-      "origin_tab": "japan_news",
-      "category": "国際",
-      "title": "米国のキューバ攻撃を各国批判、マクロン氏は「国際法違反」と明言…「懸念」示しつつ明言避ける国も",
-      "summary": "米国のキューバに対する軍事攻撃を巡り、フランスのマクロン大統領が「国際法違反」と明言するなど各国から批判が相次ぎました。一方で、外交的配慮から懸念を示しつつも明確な批判を避ける国もあり、国際社会の足並みの乱れが浮き彫りになっています。",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFAtWDdBSVdndGx3bC1Qb1lxY0VERFFGcjdLX3c4OFFYQ2lNZ3l3WHBUQXRwM0pESnN1dHBlaG5NM2xrNEJtN1VNRlM0bGZpZ0FXSi1yXzF3MkEzcHhCbHhORXN3?oc=5"
+      "origin_tab": "global_news",
+      "category": "Climate",
+      "title": "エルニーニョ現象がもたらしたスーパー・ストームが南カリフォルニアを直撃、土石流や竜巻の恐れ",
+      "summary": "エルニーニョの影響を受けた強力な暴風雨が南カリフォルニアを襲い、大規模な土石流の発生や竜巻の警戒が発令されるなど大きな被害が出ている。",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5pRXlHM2dJNm51YVZwcFNYRVpKajRpc3lyNHlWbE9PLWMzaE84TG9ZaUtXN1NWdmhjdmRVRGc2aHY4anVhUTFSalJYd0VDMzVMUERGR2ZPbFROdHgyUDVnZ3d1UkZPdnNNZEpuM2swQmJSNE1QNV9ITVBxZXZhdw?oc=5"
     },
     {
       "rank": 18,
-      "origin_tab": "japan_news",
-      "category": "国際",
-      "title": "中国海警船 一部を南シナ海に融通",
-      "summary": "中国海警局の船舶の一部が南シナ海の管轄海域へと配置換え、あるいは運用融通されていることが報じられました。同海域における周辺国との緊張関係や海洋進出の動向に引き続き警戒が集まっています。",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFB1ZjhLOHc1cE9NMU9fSGp2aktZSGlESTBWYVZXb3VBVGpjblJ3T3VNZV9iQWlkRTFNb1d5SkgzalZfMzlCWFROSDFuVlBabndo?oc=5"
+      "origin_tab": "global_news",
+      "category": "Culture",
+      "title": "写真特集：世界各地で華やかな花火と祝祭に包まれながら2027年を迎える",
+      "summary": "世界各国で盛大な花火やカウントダウンイベントが開催され、人々が歓喜に満ちた雰囲気の中で新しい2027年の幕開けを祝った。",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOaDczQ245N3ZKVEdJQ0VmX29Mck9zQU9iV1A3LXdNZVRaSWR0aEFNYVJJVDNiVFdnM3ZzVHQtMDd1MVN0ZkE5dlNzUmtHZWRTd05IeWllVFYwbjBQX0hMdlRwd1JXcFAwSm9YcEM5bXh5TUlzczItVTJtYy1Sc1RkT2ROai1IOHRkUXJ3UUhBYW11WXY4R1NtWl82WGxacHZIWDdRY1VB?oc=5"
     },
     {
       "rank": 19,
-      "origin_tab": "japan_news",
-      "category": "社会",
-      "title": "大阪 生野区の住宅で火事 家族3人と連絡取れず",
-      "summary": "大阪市生野区の住宅で火災が発生し、全焼しました。この火事で住人とみられる家族3人と連絡が取れておらず、警察と消防が安否の確認と詳しい出火原因の調査を進めています。",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1leGs3dzFiMzUyaWZYSHQxNDJ2RWVoX1Bqb3U2NUJHSlJKcFF3YlNGWWd2VUV5U0lJSFR5aDB0aWJFd1dyT1dPVkl5SmptQzBFVVpCMmNoR21RcTVuNWVF?oc=5"
+      "origin_tab": "global_news",
+      "category": "Economy",
+      "title": "北米の自動車関税問題がグローバル市場に波紋",
+      "summary": "米国の対カナダ自動車関税引き上げの動きを受け、世界の自動車産業およびサプライチェーン全体への経済的影響に対する懸念が高まっている。",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQQ2ZNNGdobHdHRHFsSGp0YjN4OXRkX2xBcmZhVm5HdWdNazFiOEhwaEFfZ2FtbFI1UjVDY25WM3NuYmtiV0tjRndmMVFXeVNWeUtaNjQxdkJTT3FSVVV3SUVxX0VZUWJXNWt3eDltRmR2S1pvb3Bzcm54c1RsYm0zM0JJbWtfaXdVTFp3bUg5TUt4RnFuYndUb211LUk?oc=5"
     },
     {
       "rank": 20,
-      "origin_tab": "japan_news",
-      "category": "政治",
-      "title": "宮崎県知事返り咲きの東国原氏、県議会の海外視察は費用や行程を「フルオープンにすべきだ」",
-      "summary": "宮崎県知事に返り咲いた東国原氏が、県議会による海外視察のあり方について言及しました。税金を用いた活動の透明性を高めるため、費用や行程の全容を「フルオープンにすべきだ」と強い姿勢を示しています。",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE80UnRhR0VMbWNsdktSQTNPek9LVjdlbDVReFZ5WmJGbko4XzlvMUpiWF9hR3hhVDRVSVhTOGNkMERNRFZ2WTVRalJTcExkWENLZUM3ZzN2OEFlc3lHbjZacVJQNlZxdw?oc=5"
+      "origin_tab": "global_news",
+      "category": "Energy",
+      "title": "中東の緊張高まりによるエネルギー市場への影響懸念",
+      "summary": "米イラン間の対立再燃の懸念から、中東情勢の緊迫化が原油市場をはじめとするエネルギー供給にどのような影響を与えるか注視されている。",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQaU9LTlZxU2dmdEZLRnZBTWJ2RlgwZ1R4YllhUzV5NjRVN0tiTVZucGc5NXhtNVpkRjhOay1TOGt2S0d2MmVrdnR4ZHBtU3Iwa1F4MFN4TGY0dEdVWVdSV0I0Snh6UWxFR3c0Z1c3QzQ2R3BuYVMyWjYwN05BQlRjaE1DWE93SzQwUE42NnFFWE41ZlFtNzhUTTR3X3lJbkN6ZGx5NG9zUm4?oc=5"
     }
   ],
   "monthly_top20": [
@@ -252,161 +406,161 @@ window.DIGEST_DATA = {
       "rank": 1,
       "origin_tab": "latest_research",
       "category": "Athletic Training / ACL Prevention",
-      "title": "前十字靭帯損傷予防プログラムにおける多変量評価の有効性",
-      "summary": "本研究は、アスリートを対象に多変量リスク評価を取り入れたACL予防プログラムの効果を検証した。結果として、ジャンプ着地時の膝関節外反モーメントが有意に減少し、非接触型ACL損傷のリスク低減に寄与することが示された。",
-      "url": "https://example.com/research/acl-001"
+      "title": "女子バスケットボール選手におけるバーチャル現実（VR）を活用した神経筋トレーニングの敏捷性と傷害予防への影響：対照実験",
+      "summary": "本研究は、バスケットボール選手を対象にVR技術を用いた神経筋トレーニングが敏捷性のパフォーマンスや非接触型傷害の予防に与える影響を検証した。対照実験の結果、VR補助トレーニングにより着地時のコントロールや敏捷性指標に有意な改善がみられた。スポーツ現場における効果的な神経筋介入の新たなアプローチとして期待される。",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFB4M0hOcEJkQy1jbWFQeXNkeUt2RzhUMFNHa0RQZUI4VFhCUEpfb2RJcDJCcWlUOHlPVzJiS19Hd0owOTVfb3B1YUUtbWVVdnBFbGZLUkoyTDJTT3lzZUFR?oc=5"
     },
     {
       "rank": 2,
       "origin_tab": "latest_research",
       "category": "Biomechanics / Exercise Science",
-      "title": "高強度インターバルトレーニングにおける下肢キネマティクス解析",
-      "summary": "高強度インターバルトレーニング（HIIT）中の疲労困憊に至るまでの下肢関節角度と床反力の変化を3次元動作解析で調査した。疲労蓄積に伴い足関節の可動域が狭まり、股関節優位の衝撃吸収パターンへ移行することが明らかになった。",
-      "url": "https://example.com/research/bio-001"
+      "title": "カーボンプレートランニングシューズが走行時の最大脛骨加速度、左右非対称性、残留衝撃に及ぼす影響",
+      "summary": "多様なカーボンプレートシューズがランナーの身体に与える衝撃を分析した。走行中の脛骨への加速度や左右の非対称性、残留衝撃を計測し、シューズ構造が下肢への負荷分散にどう寄与するかを評価した。結果として、モデルごとの特性に応じた衝撃管理の重要性が示されている。",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOMEVsSU5NUlRiVEZVODV4azlKc21INERKUVA4UFZBRnZQdVdBZDN4U2V1VTdNUjdKdGQ4R1lib25PSWdfX2sxZGQyOTNNWEg4NjZHZFQ5dERidWRSSG1BXzFiY0NKZjU1Qzlyc1N5YmlXeFhLVkluS1JvakJfMFFXUkJvWUZEcFVJbmpTY1lFY3JLNEtpd2J3M0ZCek05QmQyY1RhTg?oc=5"
     },
     {
       "rank": 3,
       "origin_tab": "latest_research",
       "category": "Sports Medicine / Orthopedics",
-      "title": "投球障害肩における肩甲骨上方回旋障害と筋活動の関連性",
-      "summary": "野球選手を対象に、投球動作中の肩甲骨上方回旋角度と前鋸筋・僧帽筋の筋電図を測定した。肩甲骨上方回旋が低下している群では、前鋸筋の活動遅延とインピンジメント兆候のリスクが有意に高いことが確認された。",
-      "url": "https://example.com/research/med-001"
+      "title": "大腿四頭筋腱自家腱を用いたオールインサイド前十字靭帯（ACL）再建術の技術的ポイントと解決策",
+      "summary": "大腿四頭筋腱自家腱を用いたオールインサイド法によるACL再建術の手技と臨床的知見をまとめた。採取部位の負担軽減と強度の高い固定を両立させるための具体的な手技上の工夫が解説されている。術後の早期リハビリテーションと安定した膝関節機能の回復に寄与する内容である。",
+      "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQeEJqd0ltSFdlOXU3NW40SklYLUFNdEJtd0dORHpGcTc5Q1VQRWJESmZwV1NsOFYwNFNSZVlrRHZFTm04eWtjbFNvdG9hRkdwNU1xNVRMcWhMSzVNcXpMSTE2MjQ5SjR4cWNjVXk2M1dWSTN0M21QNW1OVmxMZ3RCYndMRFdGamUtYktwdTJUOW4wLXVMZkJCSGRDbV9hakUxUmI2MXA2Q2JsMXVUNUkyaWdhT2JfcllQSDBCdURxU2U1TWxReGNsdnlWd284QjVpOGlhWVJGZUJ3bURibS1mNE1BTTJqTVdlWG5MdE9YZ2QzczBod2JJ?oc=5"
     },
     {
       "rank": 4,
       "origin_tab": "latest_research",
       "category": "Rehabilitation / Physical Therapy",
-      "title": "アキレス腱断裂術後早期における漸進的負荷荷重プロトコルの安全性",
-      "summary": "アキレス腱断裂術後の患者を対象に、早期からの漸進的ウェイトベアリングと可動域訓練の効果を比較した。早期負荷群は、従来の免荷期間が長い群と比較して早期の歩行自立を達成し、腱の過剰延長も認められなかった。",
-      "url": "https://example.com/research/rehab-001"
+      "title": "急性ハムストリング肉離れを受傷したアスリートにおけるリハビリ介入が復帰までの時間と再受傷率に与える影響",
+      "summary": "急性ハムストリング肉離れに対する様々なリハビリテーション介入の効果を調査した。早期復帰を促しつつ再受傷率を低減するためのトレーニング負荷管理やプロトコルの有効性が比較検証された。段階的な負荷漸進の重要性が科学的データによって裏付けられている。",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1iYVAxSTRnN05zRUd5U3ZNem1WOGQtTG1LSmU4T3B3cWJ1dVlRY3VIcXoxTlQ1b3d5djQ5dWJJeVlxdHdRcHBYY3RJQWRaSW9Mc0E2Yzl0MHQwWWtVc3ZB?oc=5"
     },
     {
       "rank": 5,
       "origin_tab": "latest_research",
       "category": "Oriental Medicine / Acupuncture",
-      "title": "遅発性筋肉痛に対する鍼治療の即時的鎮痛効果と筋硬度に与える影響",
-      "summary": "強度の遠心性収縮によって誘発された遅発性筋肉痛（DOMS）に対し、鍼治療が疼痛閾値および筋硬度に及ぼす影響を検証した。介入群では対照群に比べ、施術直後から有意な疼痛軽減と筋硬度の低下が認められた。",
-      "url": "https://example.com/research/acupuncture-001"
+      "title": "アスリートの疼痛管理における西洋医学的鍼治療の系統的レビューとメタ分析",
+      "summary": "アスリートの慢性および急性の疼痛管理に対する西洋医学的鍼治療のエビデンスを網羅的に分析した。メタ分析の結果、鎮痛効果や機能回復補助において一定の有意な改善が認められ、スポーツ現場における補助療法としての有効性が示された。",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNQkRoT05aLS1kYXNsSzlTUGRFLW5wbXpWSGZoRUFyOEs0VDRIaVFGVG1CSjg4WkZJTG9IeFZjckZxaVcwMjk5eGdrNm9jMkk4Y3ZIY0pGcWpULUVhWERjOW9OejJFZHpXT0VfbGN4WkNXZUNsVGtNTzdOM0JIYzhJSnkzbjlDdlV6NlpFYlJn?oc=5"
     },
     {
       "rank": 6,
       "origin_tab": "latest_research",
       "category": "Nutrition / Supplements / Recovery",
-      "title": "持久系アスリートにおける高用量ホエイプロテイン摂取の筋グリコーゲン再合成への影響",
-      "summary": "持久力運動後の糖質にタンパク質を同時摂取した際の効果を検証した。炭水化物単独と比較して、炭水化物とホエイプロテインの併用は、筋グリコーゲン再合成速度を損なうことなく、筋タンパク質合成率を大幅に向上させることが示された。",
-      "url": "https://example.com/research/nutrition-001"
+      "title": "冬季の健康維持に最適なサプリメント：クレアチン、カフェイン、ジェル、L-カルニチンのガイド",
+      "summary": "冬期のトレーニングや体調管理において有効なサプリメントの活用法を整理している。クレアチンやカフェイン、エネルギーゲル、L-カルニチンが持久系・パワー系アスリートのパフォーマンスや免疫維持に果たす役割について解説された。",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOYnZNT09QOUpPdlR2dGNSUURGbjkxQU1sNlZQRnVLdTlvZ2swcnF6S2dMUWdNeFRsYXFhZUtMTTg0cnZycVFzam5vTm1PNFJISzkzY3dxRkRvSTQzWWN1MnU2LWlsZkl4a0VTdTJ4VXZ1UXBvMnpRRGtUUW5JWG9BSUp4UTJjNVpPRWpEMg?oc=5"
     },
     {
       "rank": 7,
       "origin_tab": "latest_research",
       "category": "Pediatric Exercise / Youth Development",
-      "title": "思春期アスリートのコーディネーション能力と発育期特異的障害の関連",
-      "summary": "発育急進期（アロセシス）にあるジュニアアスリートを対象に、神経筋協調性とオスグッド病等の成長痛発症率を追跡調査した。バランス能力や空間認知能力の低い群で障害発生リスクが高く、神経筋トレーニングの導入が予防に有効であった。",
-      "url": "https://example.com/research/youth-001"
+      "title": "若年アスリートにおける横紋筋溶解症：保護者が無視してはならない警告サイン",
+      "summary": "過度な運動や環境要因によって若年アスリートに発生する横紋筋溶解症のリスクと初期症状について警鐘を鳴らしている。保護者や指導者が早期に気づくべき兆候と、安全なトレーニング強度の重要性が強調されている。",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1ndlZ2cG1sMFVTN3A2RnhpajQzOVBkbUt2elZNX3E3RnhVeWY0WDNNS1NRdTJlZjR5MzlKeXllUk15VTFtYVdLbVpuVHF5b05JbUFoZUdGbjRocXljc05jRGgwbl9VUkwy?oc=5"
     },
     {
       "rank": 8,
       "origin_tab": "latest_research",
       "category": "Sleep Science / Mental Performance",
-      "title": "睡眠不足がチームスポーツ選手の意思決定スピードと正確性に与える影響",
-      "summary": "大学チームスポーツ選手を対象に、4時間の睡眠制限が戦術的判断力と反応時間に与える影響を実験室環境で評価した。睡眠不足により、パス選択の正確性が著しく低下し、状況判断のリアクションタイムが遅延することが判明した。",
-      "url": "https://example.com/research/sleep-001"
+      "title": "ソーシャルメディアが若年アスリートのメンタルヘルスに与える影響：横断的研究",
+      "summary": "若年アスリートを対象に、SNSの利用がメンタルヘルスに及ぼす影響を横断的に調査した。オンライン上のプレッシャーや比較が睡眠の質や精神的疲労に深く関与していることが示され、デジタルデトックスやメンタルサポートの必要性が指摘されている。",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQeGJWSGg4RkpQaGthbXd1VzhQVDJwZGhQaU5NWkJNcEdJZXFvbDd4Z2dtQnVvSklxUW16dHN4eEtpUFVvVmFPVkdMTHNxdFhwVklaeDlnWng1Z041bl80UU5tcXlvSmZmWkdSamV2d2Vac1dsMmkwOGJjT0VIM2NpaGt6UnhXa1d0ci1wWWVyb3NDZw?oc=5"
     },
     {
       "rank": 9,
-      "origin_tab": "latest_research",
-      "category": "Athletic Training / ACL Prevention",
-      "title": "バスケットボール選手におけるバーチャルリアリティを活用した神経筋トレーニングのアジリティおよび傷害予防への効果",
-      "summary": "本研究では、バスケットボール選手を対象にVR（仮想現実）技術を統合した神経筋トレーニングを実施し、アジリティパフォーマンスや下肢の傷害予防に対する影響を検証した。管理された実験の結果、VRを用いたトレーニング群において、動作の俊敏性の向上と非接触型膝関節傷害のリスク低減に寄与する有意な改善が確認された。",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFB4M0hOcEJkQy1jbWFQeXNkeUt2RzhUMFNHa0RQZUI4VFhCUEpfb2RJcDJCcWlUOHlPVzJiS19Hd0owOTVfb3B1YUUtbWVVdnBFbGZLUkoyTDJTT3lzZUFR?oc=5"
+      "origin_tab": "japan_news",
+      "category": "国際",
+      "title": "キューバが米大統領の私邸標的に トランプ氏「われわれは知っていた」と米メディアに説明（産経新聞）",
+      "summary": "米メディアの報道によると、トランプ米大統領の私邸がキューバによって標的にされていたことが明らかになった。トランプ氏は事前に情報を把握していたと語っており、今後の動向が注目される。",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5BVXZHRk0xYm1VOXEyMEpWb2IwRkt0MV9fblN1NXBqTkpjbzdzLS1nblJRNThyclRfZFpDWXFSeXlaeEFnWEF4dUFRUHdVd3F3d19aUHJ6SXQ5elNMUGxBdlBVc0ktczNJdzZTdmJwXzZXaHpGaVF2WV9yUldvWlk?oc=5"
     },
     {
       "rank": 10,
-      "origin_tab": "latest_research",
-      "category": "Biomechanics / Exercise Science",
-      "title": "エリートランナーのような効率的で速い走りを実現する4つのシンプルな動作改善",
-      "summary": "トップランナーが示す「無駄のないスムーズな走り方」のバイオメカニクス的特徴を分析し、一般ランナーでも実践可能な4つのシンプルな動作修正法を紹介している。接地時のフォーム効率化やエネルギーロスの削減を通じて、走行スピードとランニングエコノミーの向上を図る内容となっている。",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPY2s1R0o0d0ZEX254akVyUnZjRDlEX1FaQjBsMTdMWDFFOU5LRV9SakVQUTRwUnpqcjFwcEcwZ3FhOVB6SVJ1OTFBS0FzY2g2VFJLS0tORmoxT1dnMEFZcWtQVWprcW0zUTNYTENOVlR6elhlUlg1TXpiaktSeGdqbU9PcUZhNTU2VWNN?oc=5"
+      "origin_tab": "japan_news",
+      "category": "環境・気候",
+      "title": "【大雪情報】関東甲信 元日から「警報級」の恐れ 3日頃にかけて長野県と関東地方北部では大雪となる所がある見込み 24時間予想降雪量は関東地方北部・甲信50センチ（1日午後6時から2日午後6時まで 多い所で）",
+      "summary": "関東甲信地方では元日から3日頃にかけて、長野県や関東北部を中心に警報級の大雪となる恐れがある。気象庁などは交通障害や路面の凍結への警戒を呼びかけている。",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5sMElhRmV2UVdQRmNfYVVzZWJSUkdRMzlfTnM1c0tybHR4U2VJb0pQdXh3Wk1ZLVVBN2dROTlURnpQMVJmdVhvOVBGVWJSQQ?oc=5"
     },
     {
       "rank": 11,
-      "origin_tab": "latest_research",
-      "category": "Sports Medicine / Orthopedics",
-      "title": "膝の怪我は自然治癒するのか？整形外科医による解説",
-      "summary": "スポーツ現場や日常生活で頻発する膝関節の損傷について、自然治癒が期待できるケースと外科的介入や専門的な治療が必要になるケースの基準を解説している。半月板や靭帯などの組織の血流供給の違いや、受傷からの経過時間が治療方針の決定に果たす重要性について述べられている。",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOTWxUTjNyZ3ViUUY2TUd6WmZkMVhqNzRaeHNaZ0U2MjJnZ0c0SDQycUtLVlgwQXBrenFoU2Y5cFNPYUpqNzJOeEVxeXJqNzlOWDQtWnBJV1AySE1mVHV3SmNza3RrVnVCWXRXREJORmNqbVl1NG11Z1paN2ZiXzJ3OE5HcDRNb3l5Qm01dFNEY1hrbVV4UUtVZFdR?oc=5"
+      "origin_tab": "japan_news",
+      "category": "社会",
+      "title": "「非公表」の海外視察4件 議長決裁で「秘密裏」に 福岡県議会",
+      "summary": "福岡県議会において、非公表とされた海外視察が議長決裁によって秘密裏に行われていたことが判明した。情報の公開度や透明性を巡る議論が引き起こされている。",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFB0Qkc0V1RkV3FyazduYm90Rk5YbTFWT3U2OFBaTlNPWnE0a2lNYTl4bjRaamd0MUpEQnRFaWhtMnBVNWVuc0JLaEtQRGZTYWFWeGZURmpTbVl5VHRoQlI4Wk5kS2JfU3B1?oc=5"
     },
     {
       "rank": 12,
-      "origin_tab": "latest_research",
-      "category": "Rehabilitation / Physical Therapy",
-      "title": "急性ハムストリング肉離れ選手のリハビリテーション介入が競技復帰までの期間と再受傷率に与える影響",
-      "summary": "急性ハムストリング肉離れを受傷したアスリートを対象に、異なるリハビリテーションプログラムが競技復帰（RTP）までの期間および再受傷率に及ぼす影響を科学的に比較・検証した。特定の負荷管理とエキセントリック強化を取り入れたプロトコルが、安全かつ迅速な現場復帰に有効であることが示された。",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1iYVAxSTRnN05zRUd5U3ZNem1WOGQtTG1LSmU4T3B3cWJ1dVlRY3VIcXoxTlQ1b3d5djQ5dWJJeVlxdHdRcHBYY3RJQWRaSW9Mc0E2Yzl0MHQwWWtVc3ZB?oc=5"
+      "origin_tab": "japan_news",
+      "category": "医療・健康",
+      "title": "能登半島地震から３年、店舗再建進み仮設商店街も開業予定…災害関連死は７２人増の５４２人",
+      "summary": "能登半島地震の発生から3年が経過し、地域の店舗再建や仮設商店街の開業など復興が進む一方で、災害関連死が新たに72人増加し計542人に達したことが報じられた。",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1yd2hZMTdaMmlaRjRzSlBEY2t2Z3l1c0pqMHBqWGotT0lnYWZiTkNxS0ZpekgwR0RUNHhiOE5ub2ZBRmdlNWRDTHExamprZlRqMVB4RHMwNEtEd3Y4YnVWaDZWMm1Fdw?oc=5"
     },
     {
       "rank": 13,
-      "origin_tab": "latest_research",
-      "category": "Oriental Medicine / Acupuncture",
-      "title": "女子サッカー選手における反復性肩関節脱臼に伴う疼痛管理への鍼灸併用療法：症例報告",
-      "summary": "反復性の後方肩関節脱臼に悩む女子サッカー選手に対し、西洋医学的リハビリテーションに加えて鍼治療と灸治療を施した臨床例について報告している。局所の除痛、筋緊張の緩和、および関節安定性の向上において、鍼灸治療が優れた補完的効果を発揮したことが示されている。",
-      "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxOY2lQZlNDVE1DYUpSM1B5RGlpTHFoT1A2OGVsek9HM3dDc2R0b1pHSm1mWGEzWnhLYmdydmxBeGdURk5FN0h2TGxmOWlsdjFueEFYa2QwazdkYWVtTHpGT3NBLU9VMmh4b296RU1OTi1acnBQNkxCQnl2ZXlFQVgyZFZqUGZDaXFxWU13X3R0SlpEd1hnTzROa1FDakNRTFI0TEhZaEhFM0U4ZHVrb05XWHhTQTJaejBucmE2SGJiQVZxdUxQcndhSGw3WndjTVZhRHBOam5qQnZfMm0xWUt3X0c5blhadjVXcnNoRmNadDZJTnI0dkpjNXNzY29uWVJHYWduQmFKcEoyR2xBQjRv?oc=5"
+      "origin_tab": "japan_news",
+      "category": "社会",
+      "title": "【独自】「私的訓練」逮捕の陸自ＯＢ、隊員ら５０人グループ化…７年前から活動・「駐屯地で訓練」証言も（読売新聞オンライン）",
+      "summary": "私的訓練の疑いで逮捕された陸上自衛隊OBが、隊員ら約50人を巻き込んだグループを形成し、約7年前から活動していたことが分かった。駐屯地内での訓練が行われていたとの証言もある。",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5TYTFMSlBnaE4ycHRORHNVM0FNNUVTYTVVUmZveWFhUTRYWG5LUkhBRG1wT1FZMjVkc1BtTjNoZlF5eDRCbG93MXBpdXBNRWZOcjA2Q2dVSVptMkQyc04weGtiX3hOOTRrRS1kdUFCeEI4RmotdjdvNDRWNXNMelE?oc=5"
     },
     {
       "rank": 14,
-      "origin_tab": "latest_research",
-      "category": "Nutrition / Supplements / Recovery",
-      "title": "ランナーのリカバリーに実際に効果のあるサプリメントとは？",
-      "summary": "長距離ランナーや持久系アスリートの間で利用される数々のサプリメントの中から、科学的エビデンスに基づいてリカバリー促進や疲労軽減に本当に寄与する成分を精査・解説している。グリコーゲン回復や筋肉の炎症抑制に有効な摂取タイミングや栄養素の選び方がまとめられている。",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOOHkxZ2QxbGRocnFGTWo0QW8taTZBSFZLa2NzbTNlbFZsWVpEYWk1VGpZNGdlZW05cWlRRlU4SDUzNmZZSlJEdVYzZE5KOUNyU1dWaTJIV2lxek51NGJuUEl5V2tZd0NrTEtuMERQLTRvNnRfOTJNVXNYT0NyQ21KTHdQUQ?oc=5"
+      "origin_tab": "global_news",
+      "category": "Politics",
+      "title": "連邦計画委員会がトランプ氏のワシントンDCゴルフ場計画を承認、ただし法的ハードルは残る",
+      "summary": "米連邦計画委員会はトランプ前大統領（現大統領）側が提案するワシントンDCのゴルフ場建設計画を承認した。しかし、依然として複数の法的課題がクリアされていない状態である。",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQbUs1Q2huSGxWb1FWb29qMmJwWUdqREZpSkVqaUlCUEFIeDI2MzJJbnBiZUpTN043UTE1T2wwYV9XTTE1VHhsQ2U1c2U2X3dHbm1fRDkwczBzYWdUZmY5T3dBNFNYR0xYY0tHalRSTm8wbHdBWGhHeFZsZjdDX3NkemhQRHdpcy12WmswWVJweHNCWE9OaVNIUm5B?oc=5"
     },
     {
       "rank": 15,
-      "origin_tab": "latest_research",
-      "category": "Pediatric Exercise / Youth Development",
-      "title": "若年アスリートにおける横紋筋融解症：親や指導者が無視してはならない危険信号",
-      "summary": "過度なトレーニングや急激な負荷の増加によって若年アスリートに発症する「横紋筋融解症」について、その早期発見の重要性と見逃してはならない初期症状（極度の筋肉痛、尿の色素変化など）を警鐘している。ジュニア世代の安全な指導管理に向けた保護者向けのガイドラインを提示している。",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1ndlZ2cG1sMFVTN3A2RnhpajQzOVBkbUt2elZNX3E3RnhVeWY0WDNNS1NRdTJlZjR5MzlKeXllUk15VTFtYVdLbVpuVHF5b05JbUFoZUdGbjRocXljc05jRGgwbl9VUkwy?oc=5"
+      "origin_tab": "global_news",
+      "category": "Economy",
+      "title": "トランプ氏、カナダ製自動車および自動車部品に35%の関税を課す方針",
+      "summary": "トランプ米大統領は、カナダから輸入される自動車および関連部品に対して35%の関税を課す方針を表明した。北米間の貿易関係に重大な影響を及ぼす可能性がある。",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQQ2ZNNGdobHdHRHFsSGp0YjN4OXRkX2xBcmZhVm5HdWdNazFiOEhwaEFfZ2FtbFI1UjVDY25WM3NuYmtiV0tjRndmMVFXeVNWeUtaNjQxdkJTT3FSVVV3SUVxX0VZUWJXNWt3eDltRmR2S1pvb3Bzcm54c1RsYm0zM0JJbWtfaXdVTFp3bUg5TUt4RnFuYndUb211LUk?oc=5"
     },
     {
       "rank": 16,
-      "origin_tab": "latest_research",
-      "category": "Sleep Science / Mental Performance",
-      "title": "アスリートと睡眠：睡眠がアスリートのパフォーマンスに及ぼす影響",
-      "summary": "アスリートの競技力向上や怪我予防、免疫機能維持において睡眠が果たす不可欠な役割について包括的に解説している。睡眠不足が反応速度、持久力、および精神的レジリエンスに与える悪影響をデータとともに示し、良質な睡眠習慣の確立を促している。",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQODQydjRaaGJOdERraVljNk5QV010dGZrc0JPYWkxdkpXRnVaenBib2FPVEpISXFkQUhSZHZhakZaS1A4d1M2VVJubHRaSU9iZUhTeklncmFXN3ZJYnRkUWR2N0JEbVVIRHZpTFFVWmlNOS1vY1FzMlN6dXJMQ0pvYzAxMGRlUGs?oc=5"
+      "origin_tab": "global_news",
+      "category": "Conflict",
+      "title": "イラン、トランプ氏による攻撃再開の検討を受け「新たな戦争への準備ができている」と表明",
+      "summary": "イラン政府は、米国による軍事攻撃再開の動きが検討されている事態を受け、いかなる新たな紛争に対しても徹底抗戦する準備が整っているとの見解を示した。",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQaU9LTlZxU2dmdEZLRnZBTWJ2RlgwZ1R4YllhUzV5NjRVN0tiTVZucGc5NXhtNVpkRjhOay1TOGt2S0d2MmVrdnR4ZHBtU3Iwa1F4MFN4TGY0dEdVWVdSV0I0Snh6UWxFR3c0Z1c3QzQ2R3BuYVMyWjYwN05BQlRjaE1DWE93SzQwUE42NnFFWE41ZlFtNzhUTTR3X3lJbkN6ZGx5NG9zUm4?oc=5"
     },
     {
       "rank": 17,
-      "origin_tab": "japan_news",
-      "category": "国際",
-      "title": "米国のキューバ攻撃を各国批判、マクロン氏は「国際法違反」と明言…「懸念」示しつつ明言避ける国も",
-      "summary": "米国のキューバに対する軍事攻撃を巡り、フランスのマクロン大統領が「国際法違反」と明言するなど各国から批判が相次ぎました。一方で、外交的配慮から懸念を示しつつも明確な批判を避ける国もあり、国際社会の足並みの乱れが浮き彫りになっています。",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFAtWDdBSVdndGx3bC1Qb1lxY0VERFFGcjdLX3c4OFFYQ2lNZ3l3WHBUQXRwM0pESnN1dHBlaG5NM2xrNEJtN1VNRlM0bGZpZ0FXSi1yXzF3MkEzcHhCbHhORXN3?oc=5"
+      "origin_tab": "global_news",
+      "category": "Climate",
+      "title": "エルニーニョ現象がもたらしたスーパー・ストームが南カリフォルニアを直撃、土石流や竜巻の恐れ",
+      "summary": "エルニーニョの影響を受けた強力な暴風雨が南カリフォルニアを襲い、大規模な土石流の発生や竜巻の警戒が発令されるなど大きな被害が出ている。",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5pRXlHM2dJNm51YVZwcFNYRVpKajRpc3lyNHlWbE9PLWMzaE84TG9ZaUtXN1NWdmhjdmRVRGc2aHY4anVhUTFSalJYd0VDMzVMUERGR2ZPbFROdHgyUDVnZ3d1UkZPdnNNZEpuM2swQmJSNE1QNV9ITVBxZXZhdw?oc=5"
     },
     {
       "rank": 18,
-      "origin_tab": "japan_news",
-      "category": "国際",
-      "title": "中国海警船 一部を南シナ海に融通",
-      "summary": "中国海警局の船舶の一部が南シナ海の管轄海域へと配置換え、あるいは運用融通されていることが報じられました。同海域における周辺国との緊張関係や海洋進出の動向に引き続き警戒が集まっています。",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFB1ZjhLOHc1cE9NMU9fSGp2aktZSGlESTBWYVZXb3VBVGpjblJ3T3VNZV9iQWlkRTFNb1d5SkgzalZfMzlCWFROSDFuVlBabndo?oc=5"
+      "origin_tab": "global_news",
+      "category": "Culture",
+      "title": "写真特集：世界各地で華やかな花火と祝祭に包まれながら2027年を迎える",
+      "summary": "世界各国で盛大な花火やカウントダウンイベントが開催され、人々が歓喜に満ちた雰囲気の中で新しい2027年の幕開けを祝った。",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOaDczQ245N3ZKVEdJQ0VmX29Mck9zQU9iV1A3LXdNZVRaSWR0aEFNYVJJVDNiVFdnM3ZzVHQtMDd1MVN0ZkE5dlNzUmtHZWRTd05IeWllVFYwbjBQX0hMdlRwd1JXcFAwSm9YcEM5bXh5TUlzczItVTJtYy1Sc1RkT2ROai1IOHRkUXJ3UUhBYW11WXY4R1NtWl82WGxacHZIWDdRY1VB?oc=5"
     },
     {
       "rank": 19,
-      "origin_tab": "japan_news",
-      "category": "社会",
-      "title": "大阪 生野区の住宅で火事 家族3人と連絡取れず",
-      "summary": "大阪市生野区の住宅で火災が発生し、全焼しました。この火事で住人とみられる家族3人と連絡が取れておらず、警察と消防が安否の確認と詳しい出火原因の調査を進めています。",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1leGs3dzFiMzUyaWZYSHQxNDJ2RWVoX1Bqb3U2NUJHSlJKcFF3YlNGWWd2VUV5U0lJSFR5aDB0aWJFd1dyT1dPVkl5SmptQzBFVVpCMmNoR21RcTVuNWVF?oc=5"
+      "origin_tab": "global_news",
+      "category": "Economy",
+      "title": "北米の自動車関税問題がグローバル市場に波紋",
+      "summary": "米国の対カナダ自動車関税引き上げの動きを受け、世界の自動車産業およびサプライチェーン全体への経済的影響に対する懸念が高まっている。",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQQ2ZNNGdobHdHRHFsSGp0YjN4OXRkX2xBcmZhVm5HdWdNazFiOEhwaEFfZ2FtbFI1UjVDY25WM3NuYmtiV0tjRndmMVFXeVNWeUtaNjQxdkJTT3FSVVV3SUVxX0VZUWJXNWt3eDltRmR2S1pvb3Bzcm54c1RsYm0zM0JJbWtfaXdVTFp3bUg5TUt4RnFuYndUb211LUk?oc=5"
     },
     {
       "rank": 20,
-      "origin_tab": "japan_news",
-      "category": "政治",
-      "title": "宮崎県知事返り咲きの東国原氏、県議会の海外視察は費用や行程を「フルオープンにすべきだ」",
-      "summary": "宮崎県知事に返り咲いた東国原氏が、県議会による海外視察のあり方について言及しました。税金を用いた活動の透明性を高めるため、費用や行程の全容を「フルオープンにすべきだ」と強い姿勢を示しています。",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE80UnRhR0VMbWNsdktSQTNPek9LVjdlbDVReFZ5WmJGbko4XzlvMUpiWF9hR3hhVDRVSVhTOGNkMERNRFZ2WTVRalJTcExkWENLZUM3ZzN2OEFlc3lHbjZacVJQNlZxdw?oc=5"
+      "origin_tab": "global_news",
+      "category": "Energy",
+      "title": "中東の緊張高まりによるエネルギー市場への影響懸念",
+      "summary": "米イラン間の対立再燃の懸念から、中東情勢の緊迫化が原油市場をはじめとするエネルギー供給にどのような影響を与えるか注視されている。",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQaU9LTlZxU2dmdEZLRnZBTWJ2RlgwZ1R4YllhUzV5NjRVN0tiTVZucGc5NXhtNVpkRjhOay1TOGt2S0d2MmVrdnR4ZHBtU3Iwa1F4MFN4TGY0dEdVWVdSV0I0Snh6UWxFR3c0Z1c3QzQ2R3BuYVMyWjYwN05BQlRjaE1DWE93SzQwUE42NnFFWE41ZlFtNzhUTTR3X3lJbkN6ZGx5NG9zUm4?oc=5"
     }
   ]
 };
